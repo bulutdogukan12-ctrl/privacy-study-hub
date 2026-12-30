@@ -1,0 +1,573 @@
+[
+  {
+    "id": "bok",
+    "title": "CIPP/E Body of Knowledge & Blueprint",
+    "publisher": "IAPP",
+    "url": "https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blte39ae9567661b3d2/IAPP_Training-CIPPE_BOK.pdf",
+    "version": "1.3.3 \u00b7 effective 2025-09-01",
+    "status": "Current linked syllabus",
+    "competencies": [
+      "ALL"
+    ],
+    "focus": "All five domains and all performance indicators; the syllabus determines coverage, rather than a textbook table of contents.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed Personal PDF supplied 19 October 2026; available only on the local server.",
+    "localUrl": "/personal/bok.pdf"
+  },
+  {
+    "id": "handbook",
+    "title": "Certification Candidate Handbook",
+    "publisher": "IAPP",
+    "url": "https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blteb8b5d531fd78971/IAPP-Certification_Handbook.pdf",
+    "version": "5.3.2 \u00b7 effective 2026-06-01",
+    "status": "Current linked handbook",
+    "competencies": [
+      "ALL"
+    ],
+    "focus": "Exam structure, two timed halves, optional break, irreversible first-half submission, scaled scoring and confidentiality.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "gdpr",
+    "title": "General Data Protection Regulation",
+    "publisher": "EUR-Lex",
+    "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+    "version": "Regulation (EU) 2016/679",
+    "status": "Binding legislation",
+    "competencies": [
+      "II.A",
+      "II.B",
+      "II.C",
+      "III.A",
+      "III.B",
+      "III.C",
+      "III.D",
+      "IV.A",
+      "IV.B",
+      "IV.C",
+      "IV.D",
+      "V.A",
+      "V.B",
+      "V.C",
+      "V.D"
+    ],
+    "focus": "Articles 2\u20136, 7\u201310, 12\u201323, 24\u201339, 44\u201350, 51\u201365, 77\u201384 and 88\u201389. Recitals explain context but do not replace operative provisions.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed Personal PDF supplied 19 October 2026; available only on the local server.",
+    "localUrl": "/personal/gdpr.pdf"
+  },
+  {
+    "id": "eprivacy",
+    "title": "Privacy and Electronic Communications Directive",
+    "publisher": "EUR-Lex",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02002L0058-20091219",
+    "version": "2002/58/EC \u00b7 amended by 2009/136/EC",
+    "status": "Binding directive; national implementation matters",
+    "competencies": [
+      "I.C",
+      "V.B",
+      "V.C",
+      "V.D"
+    ],
+    "focus": "Articles 5, 6, 9 and 13: confidentiality, terminal equipment, traffic/location data and unsolicited communications. Read amended text, not only the 2002 original.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "charter",
+    "title": "Charter of Fundamental Rights of the EU",
+    "publisher": "EUR-Lex",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12012P/TXT",
+    "version": "2012/C 326/02",
+    "status": "Primary EU law",
+    "competencies": [
+      "I.A",
+      "I.B",
+      "IV.A"
+    ],
+    "focus": "Articles 7 and 8 distinguish private life and personal data protection; Article 47 provides effective remedy; Article 52 governs limitations.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "coe",
+    "title": "Convention 108 and modernisation",
+    "publisher": "Council of Europe",
+    "url": "https://www.coe.int/en/web/data-protection/convention108-and-protocol",
+    "version": "108 / modernising Protocol CETS 223",
+    "status": "Treaty framework; applicability depends on ratification",
+    "competencies": [
+      "I.A",
+      "I.C"
+    ],
+    "focus": "Council of Europe framework predates GDPR and is distinct from EU institutions. Convention 108+ strengthens accountability and supervisory independence.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Institutional resource identified; current ratifications not independently audited"
+  },
+  {
+    "id": "oecd",
+    "title": "OECD Privacy Guidelines",
+    "publisher": "OECD",
+    "url": "https://www.oecd.org/en/topics/sub-issues/privacy-and-data-protection.html",
+    "version": "1980; revised 2013",
+    "status": "Non-binding policy framework",
+    "competencies": [
+      "I.A"
+    ],
+    "focus": "Collection limitation, data quality, purpose specification, use limitation, security safeguards, openness, individual participation and accountability.",
+    "priority": "Further",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Background reference identified"
+  },
+  {
+    "id": "history",
+    "title": "Handbook on European Data Protection Law",
+    "publisher": "Council of Europe / FRA / EDPS",
+    "url": "https://www.coe.int/en/web/data-protection/resources",
+    "version": "2018",
+    "status": "Historical secondary institutional explanation",
+    "competencies": [
+      "I.A",
+      "I.B",
+      "I.C",
+      "V.A",
+      "V.B"
+    ],
+    "focus": "Useful for institutional history and ECHR/CJEU contrasts; subsequent legislation and judgments must be checked separately.",
+    "priority": "Further",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "roles",
+    "title": "Controller and processor concepts",
+    "publisher": "EDPB",
+    "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-072020-on-the-concepts-of-controller-and-processor-in-the-gdpr_en",
+    "version": "07/2020 \u00b7 v2.1",
+    "status": "Final guidance",
+    "competencies": [
+      "II.A",
+      "II.B",
+      "IV.B"
+    ],
+    "focus": "Executive summary and Parts I\u2013II: roles follow actual decisions; practical means can be delegated; Article 28 contracts must describe actual safeguards.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "consent",
+    "title": "Consent under the GDPR",
+    "publisher": "EDPB",
+    "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-052020-on-consent-under-regulation-2016679_en",
+    "version": "05/2020 \u00b7 v1.1",
+    "status": "Adopted guidance",
+    "competencies": [
+      "II.C",
+      "III.B",
+      "V.A",
+      "V.C",
+      "V.D"
+    ],
+    "focus": "Sections 2\u20135: genuine choice, granularity, affirmative action, withdrawal and power imbalance. Consent does not remove other processing obligations.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "access",
+    "title": "Right of access",
+    "publisher": "EDPB",
+    "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-012022-on-data-subject-rights-right-of-access_en",
+    "version": "01/2022 \u00b7 v2.1 (corrections 2024-05-30)",
+    "status": "Final guidance",
+    "competencies": [
+      "II.C"
+    ],
+    "focus": "Executive summary: confirmation, personal data and processing information; no mandatory reason; proportionate identity verification and intelligible copies.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "breach",
+    "title": "Personal data breach notification",
+    "publisher": "EDPB",
+    "url": "https://www.edpb.europa.eu/documents/guideline/guidelines-92022-on-personal-data-breach-notification-under-gdpr_en",
+    "version": "09/2022 \u00b7 v2.0",
+    "status": "Final guidance",
+    "competencies": [
+      "II.B"
+    ],
+    "focus": "Sections I\u2013IV: confidentiality, integrity and availability; controller awareness; distinct authority and individual risk thresholds; phased reporting.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "transfers",
+    "title": "Supplementary transfer measures",
+    "publisher": "EDPB",
+    "url": "https://www.edpb.europa.eu/documents/recommendation/recommendations-012020-on-measures-that-supplement-transfer-tools-to_en",
+    "version": "01/2020 \u00b7 v2.0",
+    "status": "Final recommendations",
+    "competencies": [
+      "III.D"
+    ],
+    "focus": "Executive summary and six-step process: map transfers, choose tool, assess destination law/practice, adopt effective measures, formalities, reassessment.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "scope",
+    "title": "Territorial scope of the GDPR",
+    "publisher": "EDPB",
+    "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-32018-territorial-scope-gdpr-article-3-version_en",
+    "version": "03/2018 \u00b7 final 2019",
+    "status": "Final guidance",
+    "competencies": [
+      "IV.A"
+    ],
+    "focus": "Establishment, targeting and monitoring must be analysed separately; physical server location is not the test.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Final publication and topic verified; statutory rules cross-checked against Article 3"
+  },
+  {
+    "id": "design",
+    "title": "Data protection by design and default",
+    "publisher": "EDPB",
+    "url": "https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_201904_dataprotection_by_design_and_by_default_v2.0_en.pdf",
+    "version": "04/2019 \u00b7 v2.0",
+    "status": "Final guidance",
+    "competencies": [
+      "IV.B",
+      "V.D"
+    ],
+    "focus": "Effective safeguards throughout the lifecycle and restrictive defaults; implementation must be demonstrable.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Version verified; Article 25 used as primary teaching authority"
+  },
+  {
+    "id": "transparency",
+    "title": "Transparency guidelines",
+    "publisher": "WP29 / EDPB",
+    "url": "https://www.edpb.europa.eu/system/files/2023-09/wp260rev01_en.pdf",
+    "version": "WP260 rev.01",
+    "status": "WP29 guidance endorsed by EDPB",
+    "competencies": [
+      "III.C"
+    ],
+    "focus": "Clear language, accessibility, layered information and Article 13/14 timing. Layering cannot conceal material information.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant introduction reviewed; Articles 12\u201314 are primary teaching authority"
+  },
+  {
+    "id": "scc",
+    "title": "Standard Contractual Clauses: questions and answers",
+    "publisher": "European Commission",
+    "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/new-standard-contractual-clauses-questions-and-answers-overview_en",
+    "version": "2021 transfer clauses \u00b7 Decision 2021/914",
+    "status": "Institutional explanation",
+    "competencies": [
+      "III.D",
+      "II.B"
+    ],
+    "focus": "Distinguish Article 28 processing terms from Chapter V transfer clauses; choose the appropriate transfer module and assess actual protection.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "adequacy",
+    "title": "Adequacy decisions and EU\u2013US DPF",
+    "publisher": "European Commission",
+    "url": "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en",
+    "version": "Live Commission register",
+    "status": "Current institutional register",
+    "competencies": [
+      "III.D"
+    ],
+    "focus": "Check current decision and scope, recipient certification and onward transfers. Do not treat all US recipients as covered.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "schrems1",
+    "title": "Schrems I \u00b7 C-362/14",
+    "publisher": "CJEU / EUR-Lex",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62014CJ0362",
+    "version": "2015-10-06",
+    "status": "Judgment",
+    "competencies": [
+      "III.D"
+    ],
+    "focus": "Facebook transfers challenged; Safe Harbor invalidated. Independent authorities retain complaint-investigation powers. Historic mechanism, not a current transfer option.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "schrems2",
+    "title": "Schrems II \u00b7 C-311/18",
+    "publisher": "CJEU / EUR-Lex",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0311",
+    "version": "2020-07-16",
+    "status": "Judgment",
+    "competencies": [
+      "III.D"
+    ],
+    "focus": "Facebook transfers challenged again; Privacy Shield invalidated, SCC decision upheld subject to effective protection. Destination law and remedies matter.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "google",
+    "title": "Google Spain \u00b7 C-131/12",
+    "publisher": "CJEU / EUR-Lex",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CJ0131",
+    "version": "2014-05-13",
+    "status": "Judgment under predecessor directive",
+    "competencies": [
+      "II.C",
+      "V.D"
+    ],
+    "focus": "Search results linked old debt information. Search-engine processing has its own controller obligations; delisting requires balancing, not automatic deletion at source.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "planet",
+    "title": "Planet49 \u00b7 C-673/17",
+    "publisher": "CJEU / EUR-Lex",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62017CJ0673",
+    "version": "2019-10-01",
+    "status": "Judgment",
+    "competencies": [
+      "V.C",
+      "V.D"
+    ],
+    "focus": "Lottery site used a preselected cookie box. Terminal-equipment consent requires active choice, including for non-personal information; disclose duration and third-party access.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "schufa",
+    "title": "SCHUFA \u00b7 C-634/21",
+    "publisher": "CJEU",
+    "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2023-12/cp230186en.pdf",
+    "version": "2023-12-07",
+    "status": "Court press summary; judgment is authoritative",
+    "competencies": [
+      "II.C",
+      "V.D"
+    ],
+    "focus": "Credit scoring may itself qualify as automated decision-making when the recipient gives it a determining role. Examine real effect rather than who formally signs.",
+    "priority": "Further",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "damages",
+    "title": "\u00d6sterreichische Post \u00b7 C-300/21",
+    "publisher": "CJEU",
+    "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2023-05/cp230072en.pdf",
+    "version": "2023-05-04",
+    "status": "Court press summary; judgment is authoritative",
+    "competencies": [
+      "IV.D"
+    ],
+    "focus": "Infringement, damage and causal link are required. Mere infringement is insufficient, but non-material harm has no minimum seriousness threshold.",
+    "priority": "Further",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "workplace",
+    "title": "B\u0103rbulescu v Romania \u00b7 61496/08",
+    "publisher": "ECtHR / HUDOC",
+    "url": "https://hudoc.echr.coe.int/eng?i=002-11675",
+    "version": "Grand Chamber \u00b7 2017-09-05",
+    "status": "Court legal summary",
+    "competencies": [
+      "V.A",
+      "V.B"
+    ],
+    "focus": "Employer monitored messages; domestic balancing was inadequate. Prior notice, intrusion, justification, alternatives, consequences and safeguards matter.",
+    "priority": "Further",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "ai",
+    "title": "Artificial Intelligence Act",
+    "publisher": "EUR-Lex",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+    "version": "Regulation (EU) 2024/1689",
+    "status": "Binding legislation with phased application",
+    "competencies": [
+      "I.C",
+      "V.D"
+    ],
+    "focus": "Relationship to GDPR and risk-based AI obligations. AI Act compliance does not supply a GDPR lawful basis or replace individual rights.",
+    "priority": "Core",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Instrument and scope identified; article-level applicability dates require checking before operational advice"
+  },
+  {
+    "id": "nis",
+    "title": "NIS2 Directive",
+    "publisher": "EUR-Lex",
+    "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng",
+    "version": "Directive (EU) 2022/2555",
+    "status": "Binding directive; national transposition matters",
+    "competencies": [
+      "I.C",
+      "II.B"
+    ],
+    "focus": "Cybersecurity risk management and incident reporting overlap with, but do not replace, GDPR breach duties.",
+    "priority": "Further",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Instrument identified; country-specific transposition not audited"
+  },
+  {
+    "id": "aimodel",
+    "title": "AI models and data protection",
+    "publisher": "EDPB",
+    "url": "https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-282024-on-certain-data-protection-aspects-related-to_en",
+    "version": "Opinion 28/2024",
+    "status": "Adopted opinion",
+    "competencies": [
+      "V.D"
+    ],
+    "focus": "Anonymity requires a contextual assessment of extraction and query-based identification risks; a model is not automatically anonymous.",
+    "priority": "Further",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Relevant sections reviewed"
+  },
+  {
+    "id": "cookies",
+    "title": "Technical scope of ePrivacy Article 5(3)",
+    "publisher": "EDPB",
+    "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-22023-technical-scope-art-53-eprivacy-directive_en",
+    "version": "02/2023 \u00b7 v2.0",
+    "status": "Final guidance",
+    "competencies": [
+      "V.C",
+      "V.D"
+    ],
+    "focus": "Terminal-equipment rules extend beyond conventional cookies. Use final October 2024 text, not the earlier consultation draft.",
+    "priority": "Further",
+    "access": "Free",
+    "verifiedAt": "2026-10-18",
+    "review": "Final version verified; operative ePrivacy provision and Planet49 used for teaching"
+  },
+  {
+    "id": "book",
+    "title": "European Data Protection, Third Edition",
+    "publisher": "IAPP",
+    "url": "https://store.iapp.org/european-data-protection-third-edition-digital/",
+    "version": "Third edition \u00b7 2023",
+    "status": "Official textbook",
+    "competencies": [
+      "ALL"
+    ],
+    "focus": "Useful structured companion; cannot supersede later syllabus, legislation or case law. Contents were not accessed behind payment.",
+    "priority": "Optional",
+    "access": "Paid",
+    "verifiedAt": "2026-10-18",
+    "review": "All 531 pages indexed by text extraction. Selected passages and section headings reviewed. See the chapter search and case workshops. Historical proposals need current-law checks.",
+    "localUrl": "/personal/book.pdf"
+  },
+  {
+    "id": "officialmock",
+    "title": "Official CIPP/E Practice Exam",
+    "publisher": "IAPP",
+    "url": "https://store.iapp.org/cipp-e-practice-exam-digital/",
+    "version": "Public product listing checked 2026-10-18",
+    "status": "Official practice resource",
+    "competencies": [
+      "ALL"
+    ],
+    "focus": "90 official practice questions with explanations; optional external calibration. No paid questions reproduced.",
+    "priority": "Optional",
+    "access": "Paid",
+    "verifiedAt": "2026-10-18",
+    "review": "All 90 keys matched against the printed rationales. Six shared scenarios. See Practice for the interactive personal copy and selected legal corrections.",
+    "localUrl": "/personal/officialmock.pdf"
+  },
+  {
+    "id": "guide",
+    "title": "Free study guide",
+    "publisher": "IAPP",
+    "url": "https://pages.iapp.org/Free-Study-Guides_CIPPE-FSG.html",
+    "version": "Registration-gated guide",
+    "status": "Official preparation resource",
+    "competencies": [
+      "ALL"
+    ],
+    "focus": "Preparation approach and example questions; access may require registration.",
+    "priority": "Further",
+    "access": "Registration",
+    "verifiedAt": "2026-10-18",
+    "review": "Public landing page only"
+  },
+  {
+    "id": "thirdparty",
+    "title": "CIPP/E study guide and preparation course",
+    "publisher": "22Academy",
+    "url": "https://22academy.com/cipp-e/",
+    "version": "Provider page checked 2026-10-18",
+    "status": "Commercial supplementary resource",
+    "competencies": [
+      "ALL"
+    ],
+    "focus": "Public study approach and assessment offer reviewed. Provider claims are not independent evidence of effectiveness or official exam rules.",
+    "priority": "Optional",
+    "access": "Mixed",
+    "verifiedAt": "2026-10-18",
+    "review": "Public page only; course not accessed"
+  }
+]

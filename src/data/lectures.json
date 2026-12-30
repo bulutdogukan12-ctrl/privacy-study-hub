@@ -1,0 +1,1190 @@
+{
+  "lesson-I.A-1": {
+    "turns": [
+      [
+        "Teacher",
+        "Privacy and personal data protection are related but distinct fundamental rights. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A charity publishes its donor list with permission. A bank later matches those names to applications. What question should I ask before deciding if this is fair?"
+      ],
+      [
+        "Teacher",
+        "Start with the change in power. A donor expected recognition, while the bank is using the same detail to predict behaviour. Ask who decides the new purpose, which lawful basis could support it, and how a person could challenge an error. Confidentiality alone would miss the whole problem."
+      ],
+      [
+        "Student",
+        "Would that answer change if the list contained only broad donation totals?"
+      ],
+      [
+        "Teacher",
+        "It could. Totals for a large region may reveal nothing about a person. A single donor in a named village is different. Test whether a person can reasonably be singled out. Now separate the instruments. The OECD principles provide a policy framework, Convention one hundred and eight creates treaty obligations for its parties, and the European Union Charter expressly protects personal data."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A cross-border policy seeks a common international starting point. Give yourself a moment to decide. The OECD privacy principles include purpose specification, use limitation and accountability. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "17\u201331"
+  },
+  "lesson-I.A-2": {
+    "turns": [
+      [
+        "Teacher",
+        "The Lisbon framework strengthened the EU legal basis for data protection and the Charter's legal standing. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A public agency says that having a statute settles every challenge to a new database. Where do I start?"
+      ],
+      [
+        "Teacher",
+        "Read the statute for its limits. Which people are covered, who can search, and when are entries removed? Under the Charter, a limitation must respect the essence of the right, pursue a recognised objective and be proportionate. Listing a worthwhile purpose answers only part of that enquiry."
+      ],
+      [
+        "Student",
+        "Why did Europe move from a directive to a regulation if local differences remain?"
+      ],
+      [
+        "Teacher",
+        "A regulation applies directly. A directive binds states as to the result and leaves implementation choices. The general regulation harmonises core duties while still allowing specified national rules, including in employment. For a British organisation, distinguish domestic law from the separate question of whether its activities also fall within European Union territorial scope."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. An authority invokes convenience alone to justify intrusive processing. Give yourself a moment to decide. Limitations must have a legal foundation and satisfy necessity and proportionality. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "32\u201345"
+  },
+  "lesson-I.B-1": {
+    "turns": [
+      [
+        "Teacher",
+        "The Council of Europe is a separate international organisation associated with the ECHR and Convention 108. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A newspaper says that the Council of Europe directed the Commission to pass a new privacy law. Can I spot the mistake without memorising every institution?"
+      ],
+      [
+        "Teacher",
+        "Trace the action. The Council of Europe is associated with the European Convention on Human Rights. Within the European Union, the Commission generally proposes legislation. Parliament represents voters and normally legislates with ministers in the Council of the European Union. The European Council brings together national leaders to set broad priorities."
+      ],
+      [
+        "Student",
+        "Where would a challenge to state interception go?"
+      ],
+      [
+        "Teacher",
+        "Identify the right invoked. For a Convention complaint against a state, examine domestic remedies and admissibility before thinking of Strasbourg. For an interpretation of Union law, a national court can refer a question to Luxembourg. The same facts can raise both systems. The route depends on what the applicant is asking the court to decide."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A memo confuses strategic political leadership with the ordinary legislative process. Give yourself a moment to decide. The European Council sets the EU's broad political direction and priorities. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "46\u201355"
+  },
+  "lesson-I.B-2": {
+    "turns": [
+      [
+        "Teacher",
+        "Member State ministers in the Council of the EU share legislative functions with Parliament. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A national judge is uncertain what a European data protection rule means. Does the judge ask the local regulator to settle the meaning across Europe?"
+      ],
+      [
+        "Teacher",
+        "The judge can request a preliminary ruling from the Court of Justice. The European court interprets Union law and the referring court resolves the dispute using that interpretation. A regulator can investigate the organisation and use corrective powers, but the regulator\u2019s decision has a separate route of judicial review."
+      ],
+      [
+        "Student",
+        "And if two national regulators disagree about a cross-border draft decision?"
+      ],
+      [
+        "Teacher",
+        "Now we are inside administrative cooperation. Examine whether a relevant and reasoned objection remains unresolved. The European Data Protection Board can settle specified disputes through a binding decision. Contrast that with ordinary guidance and with a Commission decision recognising adequate protection abroad. All three involve European institutions, but their effects differ."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A transfer checklist assigns adequacy decisions solely to the EDPB. Give yourself a moment to decide. The Commission adopts adequacy decisions; the EDPB promotes consistent GDPR application. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "56\u201364"
+  },
+  "lesson-I.C-1": {
+    "turns": [
+      [
+        "Teacher",
+        "A regulation is directly applicable, though GDPR leaves specified areas to Member State law. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A designer wants to use one consent screen for analytics, login and email offers. How should we take that apart?"
+      ],
+      [
+        "Teacher",
+        "Begin with the technical action. Storing or reading information on a device can engage national rules implementing the electronic privacy directive. Test each purpose separately. Keeping a signed-in session alive may be strictly necessary for a service the visitor requested. Advertising usually serves a separate objective."
+      ],
+      [
+        "Student",
+        "If the identifier contains no name, can I skip that step?"
+      ],
+      [
+        "Teacher",
+        "No. Device access rules protect information on the device. For the next step, ask whether the identifier allows a person to be distinguished or linked to a profile. If it does, assess the legal basis, fairness and notice for that processing. Finally examine the rules for sending electronic messages. One interface can involve several separate legal tests."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. An online seller claims its service-provider status removes data protection duties. Give yourself a moment to decide. The eCommerce Directive addresses information-society services and does not replace GDPR obligations. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "65\u201386"
+  },
+  "lesson-I.C-2": {
+    "turns": [
+      [
+        "Teacher",
+        "NIS2 cybersecurity duties and GDPR personal data duties can apply to the same incident. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A public hospital uses software to prioritise patients. Then an outage interrupts treatment. Which law should I reach for first?"
+      ],
+      [
+        "Teacher",
+        "Make a list of operations. Patient records raise confidentiality, accuracy, special category and availability issues. The software may attract separate artificial intelligence obligations depending on its purpose and classification. The outage may also trigger sector security duties. Check the applicable national implementation and the particular incident threshold for each regime."
+      ],
+      [
+        "Student",
+        "How can I avoid treating the historical textbook as a list of current obligations?"
+      ],
+      [
+        "Teacher",
+        "Look at the status of the instrument. A proposal describes what legislators were considering. An adopted act can still have provisions with different application dates. Distinguish the original network security directive from its successor. For police investigations and European Union institutions, test their specific regimes before assuming the general regulation governs every operation."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A study note presents a proposed rule as already enforceable. Give yourself a moment to decide. An unadopted proposal or consultation draft must not be taught as binding current legislation. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "87\u201396"
+  },
+  "lesson-II.A-1": {
+    "turns": [
+      [
+        "Teacher",
+        "Personal data relates to an identified or reasonably identifiable natural person. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A platform removes names from a table of journeys but keeps exact routes and times. What could go wrong?"
+      ],
+      [
+        "Teacher",
+        "A repeated trip from a particular home to a particular workplace can single someone out. Consider what other information can reasonably be combined with it, how much effort that takes and who can obtain it. Removing direct identifiers reduces risk without necessarily ending identifiability."
+      ],
+      [
+        "Student",
+        "Is a visit to a hospital automatically health information?"
+      ],
+      [
+        "Teacher",
+        "Consider the context. A person could work there or be visiting a friend. A record of their diagnosis is different, as is an inference intended to reveal their medical condition. Once you identify a special category, check both the ordinary lawful basis and an applicable additional condition. Criminal conviction records have a separate regime and should not be folded into that list."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. An employer treats a criminal-record database as unrestricted ordinary data. Give yourself a moment to decide. Criminal convictions and offences are subject to Article 10's separate safeguards. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "97\u2013105"
+  },
+  "lesson-II.A-2": {
+    "turns": [
+      [
+        "Teacher",
+        "A controller determines purposes and essential means of processing in substance. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A university hires a survey company. The company chooses its servers and backup schedule. Has it become a controller?"
+      ],
+      [
+        "Teacher",
+        "Technical discretion alone need not settle the role. Ask who selects the research objective, the population, the fields and the recipients. A provider may choose practical technical measures while processing on instructions. Record which decisions actually matter to the purpose and essential means."
+      ],
+      [
+        "Student",
+        "What if the company retains responses for its own benchmarking product?"
+      ],
+      [
+        "Teacher",
+        "Analyse the new use separately. Choosing a commercial purpose can make the company a controller for that operation. Joint control requires participation in determining purposes and means, which can arise through converging decisions. Equal influence and access to every record are unnecessary. Explain the allocation to people and remember that internal arrangements cannot remove their rights."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A business obtains consent but retains irrelevant records indefinitely. Give yourself a moment to decide. A lawful basis does not dispense with fairness, transparency, minimisation and other principles. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "106\u2013123"
+  },
+  "lesson-II.B-1": {
+    "turns": [
+      [
+        "Teacher",
+        "Security measures must be appropriate to risks, context, state of the art and implementation costs. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A technician restores an encrypted patient database from backup in twenty minutes. Is the incident over?"
+      ],
+      [
+        "Teacher",
+        "First distinguish the event from its consequences. Check for unauthorised access, alteration and unavailability. Establish whether urgent treatment was delayed, whether the key was exposed and whether restored records are complete. A successful restore is evidence about impact. It does not establish that nobody copied a file."
+      ],
+      [
+        "Student",
+        "Which deadline should the incident team put on its timeline?"
+      ],
+      [
+        "Teacher",
+        "Record when the processor knew, when it escalated, and when the controller became aware. Authority notification is generally required unless risk is unlikely. Where feasible it should happen within seventy two hours of controller awareness. High risk raises communication to people without undue delay, subject to exceptions. Document the facts, likely effects and response even when notification is unnecessary."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A hosting processor detects a customer-data breach and waits for its weekly meeting. Give yourself a moment to decide. A processor must notify its controller without undue delay after becoming aware of a breach. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "233\u2013249"
+  },
+  "lesson-II.B-2": {
+    "turns": [
+      [
+        "Teacher",
+        "Document all personal data breaches, including facts, effects and remedial action. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "Our supplier has a security certificate and a standard contract. What evidence is still missing?"
+      ],
+      [
+        "Teacher",
+        "Match the assurances to the actual service. Check which locations, staff and systems the certificate covers. Look for restoration tests, access reviews and the handling of previous incidents. The contract should specify the processing, instructions, confidentiality, security, assistance, audit arrangements and what happens to copies at the end."
+      ],
+      [
+        "Student",
+        "What changes when the supplier appoints someone else?"
+      ],
+      [
+        "Teacher",
+        "Check written authorisation. With general authorisation, advance information gives the controller a real opportunity to object. Relevant obligations must flow to the next processor. Map any overseas access separately. If the recipient determines its own purposes, reconsider the role before reaching for another processor contract. That distinction changes what each party must explain to individuals."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A retailer shares a list with an independent advertiser and relies only on an Article 28 form. Give yourself a moment to decide. Controller-to-controller sharing needs its own lawful basis, transparency and relevant safeguards. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "250\u2013271, 485\u2013499"
+  },
+  "lesson-II.C-1": {
+    "turns": [
+      [
+        "Teacher",
+        "A person generally need not justify why they seek access to their own data. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A customer disputes a debt, wants a copy of the file and asks us to stop using it. Which right wins?"
+      ],
+      [
+        "Teacher",
+        "Treat the message as several requests. Access lets the person understand the data and its use. A contested factual entry calls for verification and possible rectification. Restriction can preserve the record while accuracy is checked. It may therefore meet the immediate need better than irreversible deletion."
+      ],
+      [
+        "Student",
+        "Can the business continue sending offers while it investigates?"
+      ],
+      [
+        "Teacher",
+        "An objection to direct marketing ends processing for that purpose, including related profiling. Keep the minimum suppression information needed to respect the choice. Separately identify records required by law or needed for legal claims. Where relevant, notify recipients of correction, erasure or restriction, subject to the statutory limits. Explain each decision in the response."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. An advertiser wants to balance its commercial interest against an opt-out. Give yourself a moment to decide. An objection to processing for direct marketing must stop that processing, including related profiling. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "213\u2013225"
+  },
+  "lesson-II.C-2": {
+    "turns": [
+      [
+        "Teacher",
+        "Withdrawal must be as easy as giving consent and does not retrospectively invalidate earlier lawful processing. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A subscriber wants to move services and also challenges an automated refusal. Is exporting a spreadsheet enough?"
+      ],
+      [
+        "Teacher",
+        "Consider portability first. The right depends on automated processing based on consent or contract and concerns qualifying personal data provided by the person. Observed activity may qualify. A score inferred by the service generally falls outside portability, though access may still cover it. Direct transmission depends on technical feasibility."
+      ],
+      [
+        "Student",
+        "What do I check about the refusal itself?"
+      ],
+      [
+        "Teacher",
+        "Identify the actual decision, its significance and whether a person genuinely reviewed it. Where the automated decision rule applies, examine the specific exception and safeguards. Respond to the rights request without undue delay and generally within one month. A necessary extension of up to two more months requires notice and reasons within that first month."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A company invents an internal policy that suspends all access rights. Give yourself a moment to decide. Restrictions require a qualifying legislative measure respecting necessity, proportionality and safeguards. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "226\u2013232"
+  },
+  "lesson-III.A-1": {
+    "turns": [
+      [
+        "Teacher",
+        "Processing should not mislead people or exploit unexpected adverse consequences. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A delivery company asks every buyer for a full date of birth. The form explains why the company likes demographic statistics. Is that sufficient?"
+      ],
+      [
+        "Teacher",
+        "A clear explanation helps transparency. Necessity remains a separate question. For ordinary delivery, a birth date is unlikely to be required. For age-restricted goods, proof that a threshold is met may suffice. Test alternatives by asking what the business actually needs to know at the moment of delivery."
+      ],
+      [
+        "Student",
+        "How would you turn that into a design decision?"
+      ],
+      [
+        "Teacher",
+        "Separate optional research from checkout. Record the purpose for each field and remove unnecessary defaults. Allow customers to correct inaccurate delivery details. Give records a deletion trigger tied to the original need. If someone proposes a new use later, assess it on its own facts instead of assuming that the existing database makes it permissible."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A service retains closed accounts forever without a defined reason. Give yourself a moment to decide. Keep identifiable data no longer than necessary, subject to lawful exceptions and safeguards. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "140\u2013150"
+  },
+  "lesson-III.A-2": {
+    "turns": [
+      [
+        "Teacher",
+        "Protect against unlawful access and accidental loss using appropriate safeguards. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "An archive wants decades of identifiable employee records for a research study. Does the word research settle retention?"
+      ],
+      [
+        "Teacher",
+        "Start with a precise research objective. Ask whether anonymous outputs or coded records can achieve it. Where identification is necessary, limit who can reconnect the key, keep access logs and reassess the need over time. Research safeguards matter both to further processing and to the longer retention analysis."
+      ],
+      [
+        "Student",
+        "What should the project file demonstrate?"
+      ],
+      [
+        "Teacher",
+        "Explain the original context, the proposed use, risks to people and measures reducing them. Identify the lawful basis and any special category condition. Document why less detailed records would fail. A security control can reduce exposure, but it does not justify collecting unnecessary details. Accountability means being able to reconstruct these decisions from evidence."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A project labels every retained dataset research without safeguards. Give yourself a moment to decide. Longer research or archiving retention needs the applicable conditions and Article 89 safeguards. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "151\u2013157"
+  },
+  "lesson-III.B-1": {
+    "turns": [
+      [
+        "Teacher",
+        "Consent must be freely given, specific, informed and unambiguous. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A passenger buys a ticket and the airline asks for agreement to every use of personal information. Where is the first mistake?"
+      ],
+      [
+        "Teacher",
+        "List each purpose. Booking details needed to deliver the flight can fit contractual necessity. A passenger record required by an applicable statute may rest on legal obligation. Promotional profiling requires a separate assessment. Putting it in a contract does not make it necessary to carry a passenger."
+      ],
+      [
+        "Student",
+        "Could an emergency justify sharing information with doctors?"
+      ],
+      [
+        "Teacher",
+        "Vital interests can matter where life or essential interests are at stake. For health data, examine the separate special category condition, including incapacity to consent where that exception is used. Compare a public authority performing a task grounded in law. The strongest answer explains the purpose, legal foundation and limits of that particular operation."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A contractor assumes any socially useful project automatically qualifies. Give yourself a moment to decide. A public-interest task or official authority must have a qualifying basis in law. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "158\u2013171"
+  },
+  "lesson-III.B-2": {
+    "turns": [
+      [
+        "Teacher",
+        "Assess the legitimate purpose, necessity and balance against individuals' interests and rights. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "An app offers a child a free game in exchange for optional personalised ads. Can we rely on legitimate interests or simply ask a parent?"
+      ],
+      [
+        "Teacher",
+        "First identify the use and any applicable device rules. For legitimate interests, state the actual interest, examine necessity and weigh the effects against expectations and rights. Children deserve particular protection. Public authorities cannot use that basis when performing their public tasks."
+      ],
+      [
+        "Student",
+        "When is parental authorisation specifically relevant?"
+      ],
+      [
+        "Teacher",
+        "The special age rule concerns consent for information society services offered directly to children. The default age is sixteen, and national law may lower it to no less than thirteen. Below the applicable age, make reasonable efforts to verify parental authorisation. This does not cure unfair design or remove the need for an additional condition for sensitive information."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A controller starts processing first and plans to invent a justification if challenged. Give yourself a moment to decide. Choose and explain the appropriate basis before processing rather than using consent as a cosmetic fallback. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "172\u2013184"
+  },
+  "lesson-III.C-1": {
+    "turns": [
+      [
+        "Teacher",
+        "Privacy information must be concise, transparent, intelligible and accessible. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A hotel collects a guest\u2019s details at reception and receives travel preferences from a booking site. Should both notices appear at checkout?"
+      ],
+      [
+        "Teacher",
+        "For direct collection, give required information when obtaining the data. For information from elsewhere, identify the source and categories. Consider the reasonable period, the one-month outer limit and any earlier first communication or disclosure. In practice the earliest applicable event determines the timetable."
+      ],
+      [
+        "Student",
+        "What needs to be obvious to the guest?"
+      ],
+      [
+        "Teacher",
+        "Identify the controller and contact route. Explain each actual purpose with its basis and identify legitimate interests when relied on. Include relevant recipients, transfers, retention and rights. For direct collection, explain required fields and consequences of not supplying them. Use clear language where a traveller would reasonably notice it, including on a small screen."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A notice says data may be used for anything permitted by law. Give yourself a moment to decide. Explain the purposes and corresponding legal bases, including legitimate interests where relied upon. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "185\u2013196"
+  },
+  "lesson-III.C-2": {
+    "turns": [
+      [
+        "Teacher",
+        "State retention periods or meaningful criteria where exact periods cannot be given. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A loyalty programme hides a new profiling purpose in an updated policy. Existing members will see the page only if they search for it. What should change?"
+      ],
+      [
+        "Teacher",
+        "Bring the new purpose and relevant information to people before further processing begins. Test compatibility and legal basis separately. Use a first layer that highlights the unexpected consequences and links to practical detail. A version number in the footer gives little help to somebody deciding whether to participate."
+      ],
+      [
+        "Student",
+        "Could the company say members already know about loyalty schemes?"
+      ],
+      [
+        "Teacher",
+        "General familiarity does not show knowledge of these particular facts. Identify what they already know and what remains to be communicated. For indirect collection, document any specific exception and safeguards. Give a real retention period or meaningful criteria and explain how to complain, object and withdraw consent where applicable."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A controller asserts that informing people is inconvenient without analysing the exception. Give yourself a moment to decide. Article 14 exceptions require their actual conditions and, where applicable, appropriate protective measures. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "197\u2013212"
+  },
+  "lesson-III.D-1": {
+    "turns": [
+      [
+        "Teacher",
+        "International transfers require Chapter V compliance in addition to ordinary GDPR processing obligations. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A European retailer wants an overseas support team to resolve customer complaints. Which facts should I collect before choosing a transfer tool?"
+      ],
+      [
+        "Teacher",
+        "Identify the organisation making information available, its role, the separate recipient and where that recipient operates. Remote consultation may matter even if the original server stays in Europe. Establish a lawful basis for the underlying processing and apply minimisation. The transfer rules add a separate layer of protection."
+      ],
+      [
+        "Student",
+        "If the destination has an adequacy decision, is the analysis finished?"
+      ],
+      [
+        "Teacher",
+        "Read its scope. Some decisions cover particular sectors or participating recipients. For a participating American organisation, verify that the recipient and data are covered by the applicable framework when the transfer occurs. Safe Harbor and Privacy Shield belong to the history of invalidated decisions. If the recipient is outside coverage, identify another valid route before granting access."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. An exporter assumes any US business is covered by the DPF. Give yourself a moment to decide. Check the current decision's scope and the recipient's active certification for covered EU\u2013US DPF transfers. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "296\u2013305"
+  },
+  "lesson-III.D-2": {
+    "turns": [
+      [
+        "Teacher",
+        "Choose the SCC module matching the parties' actual controller and processor roles. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A service provider sends encrypted backups abroad. A second provider abroad needs readable data for customer support. Can we reuse one assessment?"
+      ],
+      [
+        "Teacher",
+        "Compare the processing and the parties. Select the appropriate contractual module for the actual roles. Then examine local powers of access, practical experience, available remedies and what an authority could obtain. Encryption with keys held solely by the exporter can matter for storage. Support requiring readable records presents a different exposure."
+      ],
+      [
+        "Student",
+        "What if the contract cannot solve that exposure?"
+      ],
+      [
+        "Teacher",
+        "Consider minimisation, separation of identifiers, technical redesign or a different recipient. If effective protection cannot be ensured, stop or avoid the transfer. Binding corporate rules may support approved internal arrangements. A derogation needs its own exact conditions. Routine outsourcing is a poor fit for exceptional routes designed for particular situations."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. An importer faces problematic authority access and contractual promises alone cannot fix it. Give yourself a moment to decide. Assess destination law and practice and adopt effective supplementary measures where necessary. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "306\u2013318"
+  },
+  "lesson-IV.A-1": {
+    "turns": [
+      [
+        "Teacher",
+        "GDPR covers automated processing and non-automated processing forming or intended to form part of a filing system. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A foreign online shop has a small sales office in Europe, but the main database and engineers are overseas. Does the database location decide scope?"
+      ],
+      [
+        "Teacher",
+        "Start with the nature of the processing. Automated operations and structured manual files can qualify. Then examine whether the processing occurs in the context of an establishment\u2019s activities. Work out what the office actually does and how its activities connect to the overseas operation. A formal corporate label alone cannot answer that."
+      ],
+      [
+        "Student",
+        "Suppose the sales office closes. Do we stop there?"
+      ],
+      [
+        "Teacher",
+        "Test whether the organisation intentionally offers goods or services to people in the Union or monitors their behaviour there. Delivery areas, advertising and local references can support targeting. Tracking to analyse or predict behaviour can support monitoring. Identify the person\u2019s location at the relevant time. Citizenship by itself does not determine this test."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. An EU citizen uses a local service while abroad with no EU targeting or establishment nexus stated. Give yourself a moment to decide. Territorial scope is not a universal citizenship-based rule. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "124\u2013132"
+  },
+  "lesson-IV.A-2": {
+    "turns": [
+      [
+        "Teacher",
+        "A website being accessible in the EU does not alone establish intentional offering to people there. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A photographer keeps a family album and also sells portraits through a website. Which activity belongs in the household exception?"
+      ],
+      [
+        "Teacher",
+        "Look at each activity and audience separately. Sharing a private family album with close relatives may fit. Running a commercial portrait business changes the context. Public dissemination to an indefinite audience can also take an activity outside a purely personal setting. Do not assume the platform inherits a user\u2019s household exception."
+      ],
+      [
+        "Student",
+        "What if a foreign studio simply has a web page visible in Europe?"
+      ],
+      [
+        "Teacher",
+        "Accessibility alone is weak evidence of intentional targeting. Examine orders, advertising and local delivery. If the targeting or monitoring route applies, assess the representative requirement and its narrow exceptions. A representative is a contact point and does not create an establishment by appointment alone. Analyse each processor\u2019s own activities separately."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A non-EU vendor asks whether an EU client's status alone proves its own Article 3 establishment. Give yourself a moment to decide. Assess each entity's territorial position rather than assuming a controller's scope automatically settles the processor's. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "133\u2013139"
+  },
+  "lesson-IV.B-1": {
+    "turns": [
+      [
+        "Teacher",
+        "Build effective safeguards into processing and restrict defaults to necessary data use. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A city plans a trial of sensors that map pedestrians across public squares. What should happen before the first real observation?"
+      ],
+      [
+        "Teacher",
+        "Document the purpose, routes covered, retention and who can follow a person across locations. Assess whether simple counts would work. Systematic large-scale monitoring of a publicly accessible area is a specific impact assessment trigger. Seek the designated officer\u2019s advice and consider people\u2019s views where appropriate."
+      ],
+      [
+        "Student",
+        "If the assessment identifies high risk, do we contact the regulator immediately?"
+      ],
+      [
+        "Teacher",
+        "Design measures first. Reduce resolution, remove identifiers early and restrict access. Evaluate what remains after those measures. Prior consultation is required where the relevant high risk remains unmitigated. Keep the assessment current when the design changes. A record of processing describes operations, while the impact assessment examines necessity, effects and risk reduction."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A team identifies high residual risk and proposes launching immediately. Give yourself a moment to decide. Consult the authority before processing where a DPIA indicates high residual risk without sufficient mitigation. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "272\u2013288"
+  },
+  "lesson-IV.B-2": {
+    "turns": [
+      [
+        "Teacher",
+        "DPO triggers include public bodies and specified core activities involving large-scale monitoring or sensitive processing. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A hospital group wants one privacy officer for several sites. What makes that arrangement workable?"
+      ],
+      [
+        "Teacher",
+        "Check whether the officer is easily accessible from each establishment. Consider languages, availability, reporting routes and resources. Core activities involving large-scale health data can require designation. The officer advises, monitors and cooperates with the authority. Management remains responsible for deciding and demonstrating compliance."
+      ],
+      [
+        "Student",
+        "Could the officer also run the department that chooses how records are shared?"
+      ],
+      [
+        "Teacher",
+        "Look for conflicting decisions. An officer cannot independently monitor their own determination of purposes and means. Document responsibilities and provide direct access to senior management. Where organisations jointly decide the activity, agree how notices and requests will be handled. Make the essence available and preserve the person\u2019s ability to exercise rights against each controller."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A processor assumes only its controller ever needs to cooperate. Give yourself a moment to decide. Controllers and processors must cooperate with supervisory authorities on request. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "289\u2013295"
+  },
+  "lesson-IV.C-1": {
+    "turns": [
+      [
+        "Teacher",
+        "Member States provide independent supervisory authorities with tasks and powers under GDPR. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "An international platform receives a complaint in Italy even though headquarters is in another country. Can the local authority receive it?"
+      ],
+      [
+        "Teacher",
+        "People can approach an authority where they habitually reside, work or where the alleged infringement occurred. Receiving the complaint and leading a cross-border investigation are separate functions. Trace the actual decision centre for this activity and the power to implement those decisions before identifying a main establishment."
+      ],
+      [
+        "Student",
+        "Does the lead authority have the final word on every dispute?"
+      ],
+      [
+        "Teacher",
+        "Other concerned authorities participate in cooperation. Relevant and reasoned objections can trigger the consistency process. The board can resolve specified disputes through binding decisions. Local matters and urgent measures have their own rules. If the organisation under examination is an institution of the European Union, consider the separate supervisory role of the European Data Protection Supervisor."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A controller tells every concerned authority that only the lead authority may ever be involved. Give yourself a moment to decide. The cooperation mechanism has conditions and does not erase other authorities' roles. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "319\u2013334"
+  },
+  "lesson-IV.C-2": {
+    "turns": [
+      [
+        "Teacher",
+        "Authorities can obtain information and conduct investigations within their legal powers. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A regulator first requests records, later orders a change and then imposes a fine. How do I classify the steps?"
+      ],
+      [
+        "Teacher",
+        "The request gathers evidence. An investigation may involve access to information and premises subject to safeguards. An order to bring processing into compliance changes the organisation\u2019s obligations in practice. A fine can accompany another measure. Advice to lawmakers or authorisation of certain arrangements serves a different purpose."
+      ],
+      [
+        "Student",
+        "Where does cooperation enter the picture?"
+      ],
+      [
+        "Teacher",
+        "Suppose relevant records are held in another member state. Authorities can request assistance and undertake joint operations. A draft decision in a cross-border case is shared through the cooperation procedure. Distinguish a regulator exchanging evidence from the board resolving a dispute. Neither procedure gives the board power to rewrite the regulation."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A compliance manual treats every guideline as a new legislative act. Give yourself a moment to decide. EDPB guidance assists interpretation but is not the same legal instrument as an EU regulation. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "335\u2013343"
+  },
+  "lesson-IV.D-1": {
+    "turns": [
+      [
+        "Teacher",
+        "Article 83 distinguishes maximum fine tiers linked to the infringed provisions. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A company faces a breach investigation and a compensation claim from a customer. Should we estimate both from the turnover percentage?"
+      ],
+      [
+        "Teacher",
+        "Begin with the administrative infringement. Identify the obligation involved and the applicable maximum tier. The lower tier generally compares ten million euros with two percent of worldwide annual turnover for an undertaking. The higher compares twenty million with four percent. Use the higher applicable amount in that tier and the preceding financial year."
+      ],
+      [
+        "Student",
+        "What determines the actual outcome?"
+      ],
+      [
+        "Teacher",
+        "Consider gravity, duration, intent or negligence, mitigation, affected categories and previous conduct. A ceiling is not a tariff. For the same or linked processing operations the statutory cap for the gravest infringement matters. A person seeking damages must separately show infringement, damage and causation. A penalty paid to an authority does not compensate that person."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A claimant asserts an infringement automatically proves compensable harm. Give yourself a moment to decide. Compensation requires infringement, damage and causal connection; infringement alone is insufficient. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "344\u2013352"
+  },
+  "lesson-IV.D-2": {
+    "turns": [
+      [
+        "Teacher",
+        "Non-material damage has no minimum seriousness threshold, but actual harm must still be established. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A processor ignores written instructions and releases records. A customer is distressed but cannot show a financial loss. Is a claim possible?"
+      ],
+      [
+        "Teacher",
+        "Non-material damage can qualify. There is no minimum seriousness threshold, but an infringement alone does not establish actual damage. Ask what happened to this claimant and how it followed from the infringement. A processor can be liable for breaching duties aimed specifically at processors or acting outside or contrary to lawful instructions."
+      ],
+      [
+        "Student",
+        "What if both the controller and the processor contributed?"
+      ],
+      [
+        "Teacher",
+        "Where multiple parties are responsible for the same damage, each may be required to cover the full amount so the person is effectively compensated. Contribution between those parties is a later question. Separate a complaint to the authority from court proceedings. A qualifying organisation may act under a mandate, with additional possibilities depending on national law."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. An injured person is told to divide a qualifying claim among every vendor first. Give yourself a moment to decide. Where conditions apply, a responsible controller or processor can be liable for the entire damage, with contribution between parties. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "353\u2013360"
+  },
+  "lesson-V.A-1": {
+    "turns": [
+      [
+        "Teacher",
+        "Employment power imbalance can undermine freely given consent; assess whether there is genuine choice. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "An employer asks staff to agree to payroll, a team photo and monitoring of outgoing files. Is one signature enough?"
+      ],
+      [
+        "Teacher",
+        "Separate the purposes. Payroll may involve contractual necessity and statutory obligations for different steps. For the photo, ask whether refusal genuinely has no adverse consequences. A workplace power imbalance makes free choice harder to establish. Monitoring demands a defined risk, evidence of necessity and consideration of less intrusive alternatives."
+      ],
+      [
+        "Student",
+        "How would you limit a tool meant to prevent leaks?"
+      ],
+      [
+        "Teacher",
+        "Begin with events such as unusual transfer volumes. Escalate to content only under narrow documented conditions. Restrict viewers, set retention and explain the process before use. Check local labour law and consultation duties. A tool purchased for security should not quietly become a routine performance scoring system."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A leakage-prevention tool collects unrelated private messages by default. Give yourself a moment to decide. DLP should reduce leakage with necessary, proportionate monitoring and access controls. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "361\u2013375"
+  },
+  "lesson-V.A-2": {
+    "turns": [
+      [
+        "Teacher",
+        "BYOD requires safeguards separating organisational needs from employees' personal data. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A whistleblower submits a report from a personal phone and includes a colleague\u2019s medical details. Who should see the report?"
+      ],
+      [
+        "Teacher",
+        "Restrict access to authorised investigators with a need to know. Confidentiality means identity may be known within safeguards, while anonymity means identity is unknown. Remove unrelated health information where appropriate. For necessary sensitive details, identify both the ordinary basis and the applicable special category condition."
+      ],
+      [
+        "Student",
+        "What happens when the employee leaves?"
+      ],
+      [
+        "Teacher",
+        "Separate corporate files from private content using a managed space and selective deletion. Preserve evidence subject to a valid investigation hold, with a review date. Local reporting and employment rules can affect disclosure and retention. Apply the same discipline to hiring checks. Ask which facts are genuinely necessary for this role before collecting broad background information."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. An automated hiring tool rejects applicants without meaningful human review. Give yourself a moment to decide. Recruitment analytics need accuracy, minimisation and safeguards for qualifying automated decisions. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "376\u2013382"
+  },
+  "lesson-V.B-1": {
+    "turns": [
+      [
+        "Teacher",
+        "Public-authority surveillance requires a lawful framework and necessity and proportionality analysis. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A shop installs cameras after repeated theft and later wants audio recording at every counter. Does the original justification cover that?"
+      ],
+      [
+        "Teacher",
+        "Describe the specific risk and the evidence behind it. Compare camera placement, restricted operating times, physical controls and staff procedures. Recording conversations exposes additional information about customers and employees. Check communications and national rules separately. Making a sign larger does not establish the need to capture sound."
+      ],
+      [
+        "Student",
+        "How long should footage remain available?"
+      ],
+      [
+        "Teacher",
+        "Tie the period to how quickly incidents are discovered. Isolate relevant evidence where a specific incident requires longer preservation. Log who views and exports recordings. For location tracking, examine accuracy, frequency and the ability to infer routines. A single position and a continuous trail can create very different risks."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A fleet system tracks employees continuously during private weekends. Give yourself a moment to decide. Location histories can reveal sensitive patterns and require careful necessity and access analysis. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "383\u2013397"
+  },
+  "lesson-V.B-2": {
+    "turns": [
+      [
+        "Teacher",
+        "Biometric data processed to uniquely identify a person falls within Article 9 special categories. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A stadium could use a ticket code or a face template to admit returning visitors. Which facts make the face option different?"
+      ],
+      [
+        "Teacher",
+        "A photograph can be personal data. Specific technical processing of physical features to uniquely identify someone raises a special category issue. Identify the ordinary lawful basis and additional condition. Compare a ticket code against the actual security objective. A faster queue alone gives a weak explanation for collecting persistent identifiers."
+      ],
+      [
+        "Student",
+        "What could make an optional face lane problematic?"
+      ],
+      [
+        "Teacher",
+        "Consider whether the alternative works in practice. A long delay or extra fee can undermine free choice. Assess false matches, people wrongly refused entry, retention of templates and how someone challenges a decision. Check high-risk assessment triggers before launch. Explain the process before capture and limit access to matching records."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. An employer assumes a brief notice allows unrestricted message-content monitoring. Give yourself a moment to decide. Notice is one safeguard; justification, scope, consequences and remedies also matter. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "398\u2013404"
+  },
+  "lesson-V.C-1": {
+    "turns": [
+      [
+        "Teacher",
+        "Assess both the GDPR basis for personal-data use and ePrivacy or national communication rules. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A shop offers past customers a discount by email. The owner says legitimate interests covers marketing. What should I check first?"
+      ],
+      [
+        "Teacher",
+        "Separate channel permission from the basis for using customer information. Check national electronic marketing rules and the type of recipient. For the existing customer exception, examine whether the same seller obtained contact details during a sale and promotes its own similar products or services. A group relationship alone cannot supply these facts."
+      ],
+      [
+        "Student",
+        "What should the customer have been offered?"
+      ],
+      [
+        "Teacher",
+        "A clear and easy opportunity to object at collection and in each message, free of charge apart from transmission costs where applicable. Once someone objects to direct marketing, stop using their data for that purpose, including related profiling. Consider keeping a narrow suppression record so a later import does not restart contact."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. An ad platform quietly combines browsing histories across services. Give yourself a moment to decide. Targeting profiles require lawful processing, meaningful transparency and compliance with relevant tracking rules. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "405\u2013421"
+  },
+  "lesson-V.C-2": {
+    "turns": [
+      [
+        "Teacher",
+        "A preselected optional tracking checkbox does not establish the active consent required. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "An agency buys an audience list labelled consent verified. It contains people inferred to have a medical condition. Can the campaign launch?"
+      ],
+      [
+        "Teacher",
+        "Ask for evidence of what people saw, the purposes, named recipients or clearly identified controllers, channel, time and method of choice. A contract promising compliant data cannot show that an individual agreed to this campaign. Assess indirect collection notices and the additional conditions for information revealing health."
+      ],
+      [
+        "Student",
+        "What about the tracking pixels used to build the list?"
+      ],
+      [
+        "Teacher",
+        "Check access to terminal equipment separately from later profiling. Where permission is needed, provide real prior choice without preselected options. Ensure withdrawal stops future tracking. Honour marketing objections throughout the chain and limit suppression data to what is needed. Removing a person from one mailing file may leave several active audience segments."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A company deletes the opt-out flag and later reimports the same contact into campaigns. Give yourself a moment to decide. A minimal suppression record can help honour an objection while avoiding further marketing use. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "422\u2013431"
+  },
+  "lesson-V.D-1": {
+    "turns": [
+      [
+        "Teacher",
+        "Cloud outsourcing does not remove the customer's controller obligations; assess roles and processor terms. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "An app developer says its cloud supplier operates entirely in Europe. What evidence would you request before accepting that?"
+      ],
+      [
+        "Teacher",
+        "Map production, logs, backups and support. Ask which separate recipients can access each copy, including subcontractors abroad. Identify instructions, security guarantees, return or deletion obligations and the ability to audit. If a supplier uses records for an independent purpose, analyse that activity independently of the hosting arrangement."
+      ],
+      [
+        "Student",
+        "How does the same reasoning apply to device features?"
+      ],
+      [
+        "Teacher",
+        "Separate the session identifier required for a requested login from an analytics tracker. Test necessity by function. Explain choices before optional access and avoid designs that obscure refusal. Then trace the resulting information into the cloud. A user interface choice, a processing basis and an international transfer safeguard answer different questions."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A service hides refusal behind several confusing screens while making acceptance immediate. Give yourself a moment to decide. Interfaces should support informed, freely exercised choices rather than manipulate privacy decisions. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "432\u2013451"
+  },
+  "lesson-V.D-2": {
+    "turns": [
+      [
+        "Teacher",
+        "Limit default exposure and processing to what is necessary for each specified purpose. Let\u2019s see what happens when we put that idea into practice."
+      ],
+      [
+        "Student",
+        "A platform indexes a public article and later wants to use it to train a ranking model. Does the original publication answer every question?"
+      ],
+      [
+        "Teacher",
+        "Distinguish the publisher, the search index and the training operation. Each has a purpose and potential controller. A request to delist a name search involves balancing interests and may leave the source online. For training, examine provenance, lawful basis, reasonable expectations, minimisation and the handling of rights."
+      ],
+      [
+        "Student",
+        "Can the operator declare the trained model anonymous after deleting the examples?"
+      ],
+      [
+        "Teacher",
+        "Assess the actual likelihood of extracting personal details or linking outputs to people using reasonably available means. Test safeguards and document evidence. If ranking drives significant decisions, examine who can meaningfully challenge and change them. Separate general data protection duties from the artificial intelligence framework. Historical proposals in older reading should be checked against adopted legislation."
+      ],
+      [
+        "Student",
+        "What should I test myself on before moving on?"
+      ],
+      [
+        "Teacher",
+        "Consider this situation. A model can reveal identifiable training examples when prompted. Give yourself a moment to decide. Evaluate identification risks, bias and meaningful oversight; an AI label does not prove anonymity or fairness. Explain which fact supports that conclusion, and which fact you would need to check next."
+      ]
+    ],
+    "pages": "452\u2013484"
+  }
+}

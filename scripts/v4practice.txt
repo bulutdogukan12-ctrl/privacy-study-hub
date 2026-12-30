@@ -1,0 +1,198 @@
+Charter Article 7|Charter Article 8|ECHR Article 8|Charter Article 52|Convention 108|OECD Guidelines|Treaty of Lisbon|Directive 95/46|GDPR Article 3|GDPR Article 44
+2 A municipality argues that fair processing and independent oversight are merely aspects of respect for the home. Which Charter provision expressly guarantees both safeguards?
+1 A search concerns a family home and private correspondence. Counsel needs the Charter provision expressly naming both interests. Which applies?
+5 A state outside the EU seeks a binding Council of Europe instrument specifically governing automated personal data processing. Which instrument fits?
+6 An archive cites the 1980 principles of individual participation and openness. Which instrument introduced this voluntary framework?
+7 A brief distinguishes the proclamation of the Charter from the reform giving it the same legal value as the Treaties. Identify the latter.
+8 National implementations once differed under an EU measure that required transposition and was subsequently repealed by the GDPR. Which measure?
+4 A court accepts that a Charter right is engaged. Which provision supplies the general test for limiting that right while respecting its essence?
+3 A litigant invokes a Convention right in Strasbourg concerning interception of private calls. Which provision is the direct basis?
+9 A UK publisher must determine whether monitoring readers in Spain brings its analytics within the EU regulation. Which provision resolves this threshold question?
+10 An EU exporter has established territorial scope. Which provision sets the general Chapter V principle for disclosure to a separate overseas recipient?
+European Council|Council of the EU|Council of Europe|European Commission|European Parliament|Court of Justice of the EU|European Court of Human Rights|European Data Protection Board|European Data Protection Supervisor|National supervisory authority
+3 Which organisation developed the treaty opened for signature in Strasbourg in 1981 specifically on automated processing?
+7 A resident has exhausted effective domestic remedies and alleges that a contracting state failed to protect correspondence under the Convention. Which forum?
+5 A legislative file moves from an elected assembly’s civil liberties committee to a plenary vote. Which institution holds that vote?
+4 Which actor formally adopts a third-country adequacy decision after the applicable opinion and committee procedure?
+1 A summit of national leaders fixes strategic priorities but does not exercise the legislative function. Which body convened?
+2 National justice ministers agree a negotiating position on a draft EU regulation under the ordinary procedure. Which body adopted the position?
+6 A judge seeks an authoritative interpretation of an EU regulation under Article 267 TFEU. Which court answers?
+9 An EU agency’s staff challenge how their occupational files are handled under Regulation 2018/1725. Who exercises independent administrative supervision?
+10 A local retailer has ignored an access request. Which administrative body can directly order compliance under Article 58?
+8 A lead authority rejects a relevant and reasoned objection. Which body can settle the resulting Article 65 dispute?
+GDPR|Directive 95/46/EC|ePrivacy Article 5(3)|ePrivacy Article 13|Law Enforcement Directive|Regulation 2018/1725|NIS2 Directive|EU AI Act|TFEU Article 288|Charter Article 8
+9 A transposition dispute turns on whether a directive binds states as to the result while leaving form and methods open. Which provision defines that effect?
+2 A historical enforcement file cites the EU general privacy instrument replaced in May 2018. Which instrument was it?
+3 A publisher accesses a device identifier without sending a message. Which specific provision first governs that technical action?
+4 A merchant already has email addresses and wants to rely on the similar-products exception. Where is that channel-specific exception found?
+1 A police department calculates ordinary staff pensions unrelated to investigations. Which general Union framework normally applies alongside employment law?
+7 A covered operator faces a serious disruption with no personal data breach. Which EU measure specifically establishes the successor network security regime?
+8 A product team must classify an AI system by intended purpose under the Union’s horizontal AI framework. Which act?
+5 A competent authority processes witness statements exclusively to prosecute an offence. Which instrument directs national implementation for that activity?
+6 A Union institution manages its own visitor registrations in its official capacity. Which specific regime applies?
+10 Which primary-law provision expressly recognises the right to rectification and independent control of personal data?
+Pseudonymisation|Effective anonymisation|Processing of special category data|Processing under Article 10|Sole controllership|Joint controllership|Processing on instructions|Identifiability through indirect means|Processing by disclosure|Processing by storage
+8 A geolocation table contains no names. Public race results allow a researcher to match a unique route to one runner without a key. What defeats the anonymity claim?
+1 A laboratory replaces identifiers with codes and keeps the link table separately under strict controls for follow-up. Which safeguard describes this reversible design?
+2 A statistical office releases large grouped totals after testing linkage, inference and singling out against reasonably likely means. No individual can reasonably be identified. Which outcome?
+3 A venue converts images into templates to identify returning visitors uniquely. Which classification follows from that purpose?
+4 A screening report records a final fraud conviction without medical or political information. Which specific regime applies to that entry?
+5 A provider independently decides to monetise client records for its own project. The client had no involvement in that decision. Which role applies to that project?
+7 A vendor chooses maintenance windows and hardware while the client fixes all essential means and purposes. What best describes the vendor’s activity?
+6 Two sponsors jointly determine the target group and essential collection rules, though only one sees raw records. Which relationship?
+9 A registry sends a named individual’s record to a separate body without changing its contents. Which operation best describes that transmission?
+10 An automated archive keeps identifiable files untouched and inaccessible to ordinary users. Which operation continues even without retrieval?
+Risk-based security assessment|Integrity controls|Availability and resilience|Confidentiality controls|Processor notice to controller|Controller notice to authority|Communication to affected individuals|Internal breach documentation|Prior subprocessor authorisation|Processor due diligence
+1 A board weighs implementation cost, current technology and severity of harm before selecting safeguards. Which exercise is it undertaking?
+2 An attacker changes allergy details without disclosing or disabling the records. Which control objective most directly failed?
+3 A restore exercise measures whether an emergency department can retrieve records promptly after ransomware. Which objective is tested?
+4 A clerk can view unrelated patients but cannot edit records. Which objective is most directly compromised?
+5 A hosted payroll operator acting only on instructions confirms misdelivery. Which breach escalation duty falls directly on it under Article 33(2)?
+6 The controller finds likely risk but no high risk. Which external notification is generally required under the GDPR?
+7 The authority has been informed. High risk remains and no Article 34 exception applies. What additional communication is required?
+8 The controller determines that risk is unlikely after verified containment. Which Article 33 obligation still applies?
+9 A vendor wants to delegate hosting but has neither specific nor general written permission. What must it obtain from the controller?
+10 Before signing, a controller examines the bidder’s tested safeguards and ability to meet rights requests. Which Article 28(1) task?
+Access|Rectification|Erasure|Restriction|Portability|Objection to direct marketing|Objection on grounds relating to a particular situation|Withdrawal of consent|Safeguards against solely automated decisions|Legislative restriction of rights
+1 A claimant seeks an intelligible copy including relevant inferred scores, without requesting machine transfer. Which right has the widest relevant scope?
+2 A borrower accepts a historical late payment but wants subsequent repayment recorded so the current balance is accurate. Which right?
+3 An account is closed, no lawful retention need remains and the customer wants the records removed. Which right?
+4 A person contests accuracy but wants the evidence preserved without ordinary use pending verification. Which right?
+6 A shopper wants promotional profiling to stop regardless of the seller’s claimed overriding grounds. Which right directly produces that effect?
+8 A participant ends permission for an optional study prospectively without disputing earlier processing. Which action?
+9 A lender denies credit without meaningful human intervention. The applicant seeks human reconsideration under a contractual exception. Which protection?
+5 An app user requests direct machine-readable transmission of observed activity provided through automated contractual use. Which right specifically addresses transmission?
+7 A person gives personal safety reasons for opposing non-marketing processing based on legitimate interests. Which right triggers a compelling-grounds assessment?
+10 A ministry relies on a statutory measure narrowing access to protect a qualifying investigation. Which mechanism requires examination of legislative safeguards?
+Fairness|Purpose limitation|Data minimisation|Accuracy|Storage limitation|Integrity and confidentiality|Accountability|Lawfulness|Transparency|Research safeguards under Article 89
+1 A service openly describes a scheme exploiting vulnerable customers’ inability to negotiate. Which principle addresses unjust treatment even when disclosure is clear?
+2 A repair company proposes unrelated insurance prospecting using records gathered for warranty claims. Which principle directly requires a compatibility analysis?
+3 A retailer collects full birth certificates when proof of meeting an age threshold suffices. Which principle targets excessive fields?
+4 A bank treats a repaid loan as currently delinquent despite confirmed repayment. Which principle requires updating the entry?
+5 Records are relevant and accurate, but a company keeps identifiable copies for years after the last purpose expires. Which principle?
+6 Payroll records are disclosed to unauthorised colleagues through permission errors. Which Article 5 principle directly addresses this?
+7 A company has implemented controls but cannot produce evidence of compliance. Which principle specifically requires demonstration?
+9 A notice uses obscure language and omits recipients despite a valid basis and appropriate retention. Which principle directly addresses intelligibility?
+8 A business explains a purpose clearly but cannot establish any Article 6 ground. Which element fails first?
+10 A historical archive invokes extended research retention. Which specific framework requires technical and organisational measures such as minimisation?
+Consent|Contractual necessity|Legal obligation|Vital interests|Public task or official authority|Legitimate interests|Explicit consent under Article 9|Article 8 parental authorisation|Article 9 healthcare condition|Article 10 statutory safeguards
+1 An optional testimonial is published only after a separate informed affirmative choice that can be revoked without disadvantage. Which Article 6 basis fits those facts?
+2 A courier address is objectively essential to provide the home delivery personally ordered by the buyer. No statute mandates collection. Which basis?
+3 A binding tax provision requires an employer to submit a specified wage return. Which basis most directly supports the compulsory disclosure?
+4 An unconscious climber’s location is disclosed solely to prevent imminent loss of life. Which ordinary ground most directly fits?
+5 A municipality has discretion to operate a service under an official mandate in law. Processing is necessary for that mandate rather than a specific reporting command. Which ground?
+6 A private platform identifies a fraud-prevention interest, tests necessity and weighs customer expectations. Which basis is being assessed?
+7 A voluntary genetics study seeks an express declaration specifically lifting the sensitive-data prohibition where law permits. Which additional gateway?
+9 A physician processes diagnoses for treatment under professional secrecy and the applicable care framework. Which additional condition most directly fits?
+8 A game offered directly to a child relies on consent below the applicable national digital age. Which additional requirement addresses the holder of parental responsibility?
+10 A private employer checks convictions. Which extra legal framework must be satisfied beyond the ordinary processing basis?
+At collection|By the first communication|By the first disclosure|Within a reasonable period of at most one month|Before processing for the new purpose|Source and categories of data|Consequences of failing to provide required fields|Interests pursued by the controller or third party|Retention period or determining criteria|Documented disproportionate effort with safeguards
+1 A hotel obtains details directly at reception. No exception applies. When is the standard Article 13 notice due?
+7 An applicant must supply a statutory identifier directly. Which information is particularly associated with Article 13 rather than Article 14?
+2 An agency gets a lead from a broker and calls tomorrow before sharing it. Which event brings the usual outer deadline forward?
+3 A broker supplies a record that will be disclosed to a partner in two days before any contact. Which event sets the earlier Article 14 deadline?
+8 A controller relies on Article 6(1)(f). What must the notice identify in addition to naming the basis itself?
+9 A service cannot specify a precise deletion date for pending disputes. Which disclosure can lawfully explain the end point?
+6 A data subject asks how the business acquired information from third parties. Which pair particularly distinguishes indirect collection notices?
+4 A controller gets information indirectly, plans no contact or disclosure and has no exception. What is the general Article 14 timetable?
+5 A new use was absent from the original notice. When must relevant additional purpose information normally be supplied?
+10 A historical archive cannot practically trace subjects. Which route under Article 14 requires evidence of the burden and protective measures?
+Adequacy decision|Binding corporate rules|Standard contractual clauses|Explicit informed transfer consent|Contract necessity derogation|Compelling legitimate interests residual derogation|Schrems I|Schrems II|Supplementary technical measures|Approved certification with binding commitments
+8 Which judgment invalidated Privacy Shield while preserving contractual clauses subject to effective protection?
+1 A Commission finding covers the exact recipient and type of processing. Which route avoids a separate Article 46 instrument?
+7 Which judgment concerned the earlier Safe Harbor framework and national supervisory scrutiny?
+9 An exporter keeps exclusive control of decryption keys to address identified access risks beyond its clauses. What type of protection is added?
+10 A certified recipient undertakes enforceable obligations under an approved Article 46 scheme. Which route is used?
+3 Independent firms choose the Commission’s modular contractual instruments without drafting bespoke terms. Which mechanism?
+2 An international group seeks approved internal rules binding members and conferring enforceable rights. Which mechanism?
+4 An individual expressly agrees after learning of risks from absent adequacy and safeguards. Which Article 49 route is contemplated?
+5 An occasional booking requires disclosure to a foreign hotel to perform the traveller’s own contract. Which narrow route most directly fits?
+6 The exporter checks non-repetition, a limited number of people, assessed safeguards and authority notification after excluding other routes. Which derogation?
+Material scope of structured manual filing|Establishment in the Union|Targeted offer of goods or services|Monitoring behaviour in the Union|Household exception|Article 27 representation|Law enforcement regime|Independent territorial assessment of a processor|Mere website accessibility|Processing by a Union institution
+1 A dentist will insert loose handwritten notes into a patient index. Which threshold turns specifically on the intention to file?
+2 A permanent EU advertising team finances an overseas service. Which territorial route examines the connection between its activities and the processing?
+3 A free overseas app deliberately recruits users in Rome but does not track them. Which territorial connection applies?
+4 An overseas analyst follows people in Vienna across sites to predict behaviour without selling anything to them. Which connection?
+9 A Japanese shop serves only domestic addresses. Its untranslated page can be opened in Portugal. How should that fact alone be classified?
+5 A resident films only a private family gathering for restricted household viewing. Which exclusion is most relevant?
+6 A non-established controller regularly targets the Union and no exemption applies. Which obligation creates a local contact point?
+7 A competent state unit processes evidence exclusively for criminal prosecution. Which framework should be checked first?
+8 An EU vendor serves a non-EU client without other EU ties. Which analysis avoids automatically attributing the supplier’s presence to the client?
+10 A European Commission department manages its internal visitor system. Which institutional feature directs the analysis to a separate regulation?
+Protection by design|Protection by default|Controller record of processing|Processor record of processing|Impact assessment|Prior consultation|Mandatory DPO designation|DPO independence|Joint controller arrangement|Supervisory cooperation
+2 A service exposes all profiles until users manually opt out. Which obligation targets the initial setting specifically?
+3 A small employer routinely handles sensitive leave records. Which inventory must cover its own purposes and categories?
+5 A municipality proposes systematic large-scale observation of a public square. Which documented pre-launch process examines harm to people?
+1 Developers consider minimisation when selecting the architecture and again during operation. Which lifecycle duty does this illustrate?
+6 High risk remains despite measures in a completed assessment. Which step involves the authority before processing starts?
+7 Large-scale monitoring is the organisation’s core activity. Which duty directly concerns appointment of a specialist?
+8 Management directs an officer to suppress audit findings. Which requirement is most directly threatened?
+9 Two firms jointly determine purposes. Which instrument allocates notice and rights-handling responsibilities under Article 26?
+4 A hosting provider lists categories of work performed for each client under Article 30(2). Which inventory?
+10 An authority lawfully requests evidence under Article 31. Which obligation requires the company to assist?
+Independence of authorities|Lead authority coordination|Local complaint jurisdiction|European Data Protection Supervisor|Board dispute resolution|Investigatory powers|Corrective powers|Mutual assistance|Joint operations|Consistency opinion
+1 A minister seeks to dictate findings in an individual regulatory investigation. Which safeguard is engaged?
+5 A relevant and reasoned objection remains unresolved under Article 60. Which binding procedure follows?
+4 A Union agency is investigated over internal recruitment records. Which administrative supervisor?
+2 The main establishment’s authority circulates a cross-border draft to concerned authorities. What function is this?
+3 A person files where they work although the controller’s head office is elsewhere. Which mechanism permits receipt there?
+6 An authority compels production of records to determine whether an infringement occurred. What power?
+7 An authority orders an organisation to rectify unlawful processing after finding an infringement. Which category?
+10 A national authority submits a draft list of operations requiring a DPIA for an Article 64 review. Which procedure?
+8 A regulator asks another authority to obtain evidence on its behalf without deploying its own team. Which mechanism?
+9 Officers from two authorities participate together in a coordinated inspection under Article 62. Which mechanism?
+Article 77 complaint|Article 78 judicial remedy|Article 79 judicial remedy|Article 80 representation|Article 82 compensation|Article 83 lower tier|Article 83 higher tier|Contribution between responsible parties|Exemption from liability under Article 82(3)|Linked operations ceiling
+10 Several violations concern the same connected operations. Which rule limits the total by reference to the gravest infringement?
+7 A board examines the maximum applicable to unlawful processing under Article 6. Which penalty category?
+6 Counsel assesses an isolated breach of Article 30 documentation duties. Which penalty category?
+1 A person wants the national regulator to investigate, without bringing proceedings in court. Which remedy?
+5 An individual seeks damages for distress causally linked to unlawful processing. Which route?
+9 A defendant seeks to prove it was in no way responsible for the damaging event. Which defence?
+4 A qualifying association is mandated to exercise a data subject’s rights. Which provision governs that mandate?
+2 A claimant challenges an authority’s legally binding decision concerning them. Which route?
+3 A person seeks a judicial remedy directly against a processor for infringement of their rights. Which route specifically applies?
+8 A controller paid the full award and now seeks the processor’s corresponding share. Which mechanism?
+Freedom of employee consent|Statutory employment duty|Retention by purpose|Proportionality of monitoring|Escalation based on risk signals|Selective corporate wipe|Collective consultation duties|Confidential reporting|Occupational health safeguards|Conviction screening restrictions
+1 Staff who decline promotional photographs lose preferred shifts. Which element is most vulnerable?
+2 The employer must report wages under a binding tax requirement. Which justification most directly supports this?
+3 A former worker’s training notes and tax evidence have different deletion triggers. Which approach fits?
+4 Management compares access logs with reading private correspondence before approving surveillance. Which test is it applying?
+5 A leakage tool initially flags unusual file volumes and permits content inspection only after review. What control pattern?
+6 A departing worker’s managed container can be erased separately from family photographs. Which offboarding measure?
+7 A local labour agreement requires worker representatives to be heard before deployment. Which process?
+8 A hotline operator knows the informant’s identity but limits it to authorised investigators. Which protection, short of anonymity?
+9 A doctor supplies only necessary adjustments under medical secrecy. Which additional employment protection is illustrated?
+10 A recruiter wants to check criminal judgments against candidates. Which special limitation beyond general lawfulness is directly engaged?
+Systematic public monitoring|Communications secrecy|Purpose compatibility|Footage retention|Location minimisation|Biometric identification|Ordinary image processing|Less intrusive alternatives|Residual risk consultation|Advance surveillance notice
+1 A city observes every entrance of a large public interchange continuously. Which specific Article 35 example is implicated?
+2 A service proposes listening to the content of calls in transit. Which sector-specific safeguard applies most directly?
+3 A store wants to reuse theft recordings for productivity scoring. Which analysis addresses the change of use?
+4 A store isolates one theft clip while erasing routine material after the justified interval. Which policy is illustrated?
+5 A travel app switches from continuous precise coordinates to city-level readings during active trips. Which control?
+6 A venue extracts facial geometry to match each entrant against an enrolled identity. Which operation engages the special biometric rule?
+7 A photographer stores identifiable portraits without extracting features or authenticating anyone. Which classification is best supported?
+8 The office compares badges with fingerprint recognition for a low-risk door. What part of necessity is being tested?
+9 A completed camera assessment still finds high risk after mitigation. Which specific next step follows?
+10 A venue places a first information layer before people cross into the recorded area. Which obligation is it implementing?
+Channel-specific permission|Existing customer exception|Easy objection at collection|Unsubscribe in each message|Device access consent|Evidence of affirmative choice|Indirect collection notice|Direct marketing objection|Sensitive inference restrictions|Minimal suppression record
+1 A firm has a GDPR interest assessment but has yet to establish permission to send unsolicited texts. Which additional test matters?
+6 A broker claims people agreed. The buyer asks for the wording, timestamp, named senders and action taken. What is being checked?
+2 A seller markets its own similar goods using details collected during a sale with both opt-out opportunities. Which route?
+4 The original sale form offered refusal but subsequent emails lack a working exit mechanism. What is missing?
+5 A publisher reads advertising identifiers before any visitor interaction. Which prior device-level issue arises?
+3 A seller offered removal in every later message but no refusal when the address was obtained. Which condition is missing?
+7 A marketer obtains information from a broker and plans its first communication tomorrow. Which information obligation is accelerated?
+8 A subscriber tells the company to stop promotional profiling regardless of its claimed interests. Which right?
+9 A segment deliberately identifies people likely to have a particular illness. Which additional protection is engaged?
+10 A controller keeps a narrowly scoped identifier to prevent re-importing opted-out users. What is this control?
+Processor oversight|International access assessment|Strict necessity exemption|Terminal equipment scope|Manipulative interface design|Privacy by default|Search result delisting|Contextual advertising|Training data lawfulness|Model identifiability assessment
+1 A controller seeks audit evidence and contractual assistance guarantees from a hosted provider. Which duty?
+2 A separate foreign service desk can inspect EU-hosted logs. What additional geographic analysis?
+3 A short-lived identifier is indispensable for a shopping basket the visitor requested. Which device-level exception?
+4 An app reads device memory without writing a cookie. Which analysis determines whether the technology is covered?
+5 Accepting takes one click but refusal is buried behind repeated prompts. Which risk?
+6 New profiles are visible to strangers until users intervene. Which initial configuration duty is at issue?
+7 A historical report remains online but disappears from results for a particular name. What remedy?
+8 Ads depend on the current query without tracking users across sessions. Which approach?
+9 A developer checks provenance, basis and expectations before ingesting public biographies. Which review?
+10 A model owner tests whether reasonably available prompts can reveal identifiable training records. What assessment?

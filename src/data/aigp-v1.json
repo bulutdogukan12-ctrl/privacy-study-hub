@@ -1,0 +1,366 @@
+[
+  {
+    "code": "I.A",
+    "title": "What can go wrong?",
+    "body": "Start with the decision, the people affected and the action taken from the output. A predictive model estimates an outcome. A generative model produces new material. Either can amplify error when a single recommendation is repeated at scale.",
+    "prompt": "A housing model predicts missed appointments accurately. Applicants with poor transport lose access to support even though the programme aims to reach them. What is the first governance concern?",
+    "choices": [
+      {
+        "label": "Mismatch between proxy and mission",
+        "why": "Attendance is measurable but may work against equitable access. Verify that improving the proxy improves the intended outcome.",
+        "correct": true
+      },
+      {
+        "label": "Prompt quality",
+        "why": "Instructions matter for generative interfaces. Here the policy connecting a prediction to access creates the harm.",
+        "correct": false
+      },
+      {
+        "label": "Model calibration",
+        "why": "Calibration compares probabilities with observed rates. Even perfect probabilities can optimise the wrong objective.",
+        "correct": false
+      },
+      {
+        "label": "Distribution drift",
+        "why": "Drift concerns changing conditions over time. The harm described exists even in a stable population.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "code": "I.B",
+    "title": "Decision rights",
+    "body": "Write down who proposes a use, who tests it independently, who can accept residual risk and who can pause operations. Give each decision an escalation route. An advisory committee is ineffective if nobody owns the final decision.",
+    "prompt": "A hospital committee identifies unresolved risks but the vendor and clinical lead each assume the other can approve release. What is missing?",
+    "choices": [
+      {
+        "label": "A revised service uptime target",
+        "why": "Availability is an operational commitment. It does not allocate the hospital’s authority to release.",
+        "correct": false
+      },
+      {
+        "label": "An expanded inventory of vendors",
+        "why": "An inventory identifies dependencies but cannot delegate authority to accept patient risk.",
+        "correct": false
+      },
+      {
+        "label": "A longer validation window",
+        "why": "Further tests could refine risk estimates. They do not resolve responsibility for the resulting decision.",
+        "correct": false
+      },
+      {
+        "label": "Named approval authority and escalation criteria",
+        "why": "The conflict concerns who may accept risk. Assign a responsible decision maker with boundaries and escalation duties.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "code": "I.C",
+    "title": "Policies across the lifecycle",
+    "body": "Turn a principle into a repeatable process with a trigger, an owner, evidence and a consequence. Track uses as well as models. A low-impact system can become consequential when connected to another workflow.",
+    "prompt": "A meeting summariser now writes evidence for promotion decisions. The underlying model has not changed. Which policy best catches this change?",
+    "choices": [
+      {
+        "label": "A larger record of prompt counts",
+        "why": "Usage volume may reveal adoption but cannot identify new decision consequences by itself.",
+        "correct": false
+      },
+      {
+        "label": "Annual supplier financial checks",
+        "why": "Financial resilience affects continuity. It provides little evidence about employment fairness.",
+        "correct": false
+      },
+      {
+        "label": "Reassessment when intended use or impact changes",
+        "why": "The new audience and consequences alter the risk profile even with identical weights. Require approval before repurposing.",
+        "correct": true
+      },
+      {
+        "label": "Review only on a model version change",
+        "why": "Version control captures technical updates. This change is entirely in business use.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "code": "II.A",
+    "title": "Personal information in AI",
+    "body": "Map collection, training, evaluation, inference and retention separately. Ask what information identifies people, which actor sets each purpose and what rights apply. Removing account names does not resolve unique narrative details.",
+    "prompt": "A support vendor wants to train a general model on customer chats collected for repairs. What should the customer organisation examine before allowing reuse?",
+    "choices": [
+      {
+        "label": "Whether the existing processor label is signed",
+        "why": "Contract labels help document a relationship but actual control determines roles for the new activity.",
+        "correct": false
+      },
+      {
+        "label": "Whether inference latency will fall",
+        "why": "A technical gain does not establish a basis for processing identifiable conversations.",
+        "correct": false
+      },
+      {
+        "label": "Whether training happens locally",
+        "why": "Local training may reduce transfer exposure but purpose and lawfulness still need assessment.",
+        "correct": false
+      },
+      {
+        "label": "New purpose, roles, legal basis and information duties",
+        "why": "Independent training changes the purpose and potentially the vendor’s role. Check compatibility, grounds and communication before reuse.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "code": "II.B",
+    "title": "Rules beyond privacy",
+    "body": "Map the sector and the affected transaction. Employment, consumer protection, accessibility, intellectual property and anti-discrimination rules can apply alongside privacy. Ask what outcome a person experiences and what evidence supports the organisation’s claims.",
+    "prompt": "An employer removes protected attributes from a hiring tool but a postcode feature systematically screens out a protected group. What warrants investigation?",
+    "choices": [
+      {
+        "label": "Whether all applicants saw the same notice",
+        "why": "Uniform notices support communication. They do not establish equal access to employment.",
+        "correct": false
+      },
+      {
+        "label": "Whether the supplier retained names",
+        "why": "Identity removal can affect privacy exposure. Unequal outcomes can persist without names.",
+        "correct": false
+      },
+      {
+        "label": "Proxy effects and discriminatory outcomes",
+        "why": "Removing explicit attributes leaves correlated variables. Examine selection rates, job relevance and less harmful alternatives under applicable law.",
+        "correct": true
+      },
+      {
+        "label": "Whether the postcode list is copyrighted",
+        "why": "Licensing concerns rights in material. It cannot resolve whether the hiring practice disadvantages a group.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "code": "II.C",
+    "title": "Classifying an AI use",
+    "body": "Under the EU AI Act, identify the intended purpose, territory and actor before assigning obligations. Check prohibited practices, high-risk criteria and exceptions, transparency duties and model-specific rules. Check application dates for the relevant provision.",
+    "prompt": "A distributor repackages a general assistant under its own brand to rank candidates. What should counsel revisit first?",
+    "choices": [
+      {
+        "label": "Role changes and risk classification for recruitment",
+        "why": "Branding and changes of intended purpose can alter responsibilities. Assess the recruitment use and applicable conditions before release.",
+        "correct": true
+      },
+      {
+        "label": "The original vendor’s general assistant classification alone",
+        "why": "The original assessment concerns another intended purpose. A later system may carry different obligations.",
+        "correct": false
+      },
+      {
+        "label": "Whether applicants agree to profiling as the sole classification test",
+        "why": "Consent may matter for privacy analysis. It does not determine the AI Act category.",
+        "correct": false
+      },
+      {
+        "label": "The hardware supplier’s risk category",
+        "why": "Compute infrastructure is not the determining factor for a recruitment use classification.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "code": "II.D",
+    "title": "Frameworks and evidence",
+    "body": "NIST AI RMF links Govern, Map, Measure and Manage. Governance provides roles and culture, mapping identifies context, measurement evaluates risks and management prioritises responses. ISO/IEC 42001 addresses an organisational AI management system.",
+    "prompt": "A team has mapped harms and measured false refusals. It now selects mitigations, allocates resources and decides which risks require suspension. Which NIST function is most directly involved?",
+    "choices": [
+      {
+        "label": "Manage",
+        "why": "Prioritising treatments and deciding how to respond are management actions informed by measurements.",
+        "correct": true
+      },
+      {
+        "label": "Map",
+        "why": "Mapping establishes context and impacts. Those inputs are already available here.",
+        "correct": false
+      },
+      {
+        "label": "Measure",
+        "why": "Measurement establishes the extent of the harm. The team is now deciding what to do with those findings.",
+        "correct": false
+      },
+      {
+        "label": "Govern",
+        "why": "Governance provides accountability and rules across the process. Choosing specific treatments is more directly management.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "code": "III.A",
+    "title": "Design before building",
+    "body": "Define the problem, compare a non-AI baseline and document foreseeable misuse. Decide what the system must never do and how to measure unacceptable failure before selecting architecture. Include affected users in design.",
+    "prompt": "A school wants a model to identify pupils needing tutoring. What evidence should precede a decision to build?",
+    "choices": [
+      {
+        "label": "A final production monitoring dashboard",
+        "why": "Monitoring needs agreed success and harm criteria. A dashboard cannot establish the initial need.",
+        "correct": false
+      },
+      {
+        "label": "Comparison with a simpler referral process against agreed outcomes",
+        "why": "A baseline tests whether predictive automation adds value and identifies the cost of missed support.",
+        "correct": true
+      },
+      {
+        "label": "A high benchmark score from another school",
+        "why": "External performance may motivate a trial but does not measure improvement over current local referrals.",
+        "correct": false
+      },
+      {
+        "label": "A signed purchase order for compute",
+        "why": "Capacity planning becomes useful after the need and solution are justified.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "code": "III.B",
+    "title": "Training and test evidence",
+    "body": "Document origin, permissions, collection conditions, label quality and missing populations. Keep evaluation independent from training. Split by person, location or time when examples share hidden dependencies.",
+    "prompt": "A speech tool performs unusually well. Different clips from the same speakers occur in both training and testing. How should performance on new speakers be assessed?",
+    "choices": [
+      {
+        "label": "Increase the number of clips per existing speaker",
+        "why": "Extra examples improve coverage of known voices without establishing performance on unseen people.",
+        "correct": false
+      },
+      {
+        "label": "Tune the model repeatedly on the held-out speakers",
+        "why": "Tuning consumes the independence of the test. Reserve a separate set for the final estimate.",
+        "correct": false
+      },
+      {
+        "label": "Hold out speakers entirely and repeat evaluation",
+        "why": "A speaker-level split tests unfamiliar voices. Memorised characteristics can otherwise inflate generalisation estimates.",
+        "correct": true
+      },
+      {
+        "label": "Shuffle clips more thoroughly",
+        "why": "Randomising individual clips still permits a speaker to appear on both sides.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "code": "III.C",
+    "title": "Release and maintenance",
+    "body": "Set release thresholds for critical groups, document known limits and pin the exact model and configuration. Test rollback and identify the person who can stop release. Maintain evidence linking incidents to a specific version.",
+    "prompt": "A translation update improves overall quality but violates a safety threshold for one language used in emergency calls. What is the strongest release response?",
+    "choices": [
+      {
+        "label": "Block affected deployment, investigate and retest before approval",
+        "why": "The failed criterion concerns high-consequence use. Aggregate gains cannot offset it without a justified risk decision.",
+        "correct": true
+      },
+      {
+        "label": "Change the threshold to match the observed result",
+        "why": "A threshold revision needs an independent justification. Adapting it simply to pass destroys its protective purpose.",
+        "correct": false
+      },
+      {
+        "label": "Publish the release note and retain the same rollout",
+        "why": "Disclosure documents a limitation but leaves the unsafe use exposed.",
+        "correct": false
+      },
+      {
+        "label": "Average scores over more high-volume languages",
+        "why": "An aggregate can conceal a local safety failure and changes the acceptance test after observing results.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "code": "IV.A",
+    "title": "Build, buy or decline",
+    "body": "Before adopting a service, check data retention, training rights, dependencies, change notification, audit access and exit options. Match evidence to the intended deployment. A vendor benchmark rarely measures the full local workflow.",
+    "prompt": "A vendor can silently replace a model used for eligibility screening. Which purchasing condition best protects the buyer’s validation work?",
+    "choices": [
+      {
+        "label": "Discounts for higher transaction volumes",
+        "why": "Commercial terms may reduce cost but provide no assurance about continuity of model behaviour.",
+        "correct": false
+      },
+      {
+        "label": "An annual report of total queries",
+        "why": "Usage reporting cannot identify which model produced a result or prevent silent changes.",
+        "correct": false
+      },
+      {
+        "label": "Version notices, retesting rights and an exit or rollback route",
+        "why": "A changed model can invalidate local tests. Advance notice and a usable alternative permit a controlled decision.",
+        "correct": true
+      },
+      {
+        "label": "A stronger uptime guarantee",
+        "why": "Availability says little about whether a replacement behaves like its predecessor.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "code": "IV.B",
+    "title": "Evaluate in context",
+    "body": "Test the integrated system with representative users, realistic tasks and difficult edge cases. Compare outcomes across groups and observe whether reviewers actually challenge errors. Formal authority to override and practical capacity to intervene differ.",
+    "prompt": "A benefits office claims meaningful review because staff can click an override button. What evidence would best test the claim?",
+    "choices": [
+      {
+        "label": "Check that the button has accessible colours",
+        "why": "Accessible design is valuable but it does not test whether reviewers challenge incorrect advice.",
+        "correct": false
+      },
+      {
+        "label": "Collect signed acknowledgements of training",
+        "why": "Attendance is an input. A realistic task tests the resulting capability.",
+        "correct": false
+      },
+      {
+        "label": "Count employees with interface permissions",
+        "why": "Permissions show theoretical access. They cannot show whether an error is recognised or corrected.",
+        "correct": false
+      },
+      {
+        "label": "Observe responses to seeded errors under realistic time limits",
+        "why": "Reviewers need time, information and authority. Behaviour on known errors shows whether intervention works in practice.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "code": "IV.C",
+    "title": "Operate, respond and retire",
+    "body": "Monitor data shifts, error rates, complaints and distribution of harms. Establish escalation thresholds, an incident owner, a fallback and criteria for resuming. At retirement address dependent workflows, retained data and access credentials.",
+    "prompt": "After a policy change, a deployed classifier rejects eligible customers more often. The agreed harm threshold is exceeded. What should the operator do first?",
+    "choices": [
+      {
+        "label": "Activate the fallback, preserve evidence and escalate",
+        "why": "Contain ongoing harm and retain versioned evidence for root-cause analysis. Revalidate before resuming automation.",
+        "correct": true
+      },
+      {
+        "label": "Wait for the quarterly model review",
+        "why": "Routine review cannot substitute for the agreed incident trigger while harmful decisions continue.",
+        "correct": false
+      },
+      {
+        "label": "Delete the affected logs and return to normal processing",
+        "why": "Deletion removes evidence needed for investigation and remediation without containing the operational problem.",
+        "correct": false
+      },
+      {
+        "label": "Immediately retrain on recent decisions without checking labels",
+        "why": "Recent decisions may encode the very errors under investigation. Unvalidated retraining can amplify harm.",
+        "correct": false
+      }
+    ]
+  }
+]

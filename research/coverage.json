@@ -1,0 +1,1754 @@
+[
+  {
+    "id": "I.A.1",
+    "text": "Historical rationale for protecting personal data",
+    "sourceIds": [
+      "charter",
+      "coe",
+      "oecd",
+      "history"
+    ],
+    "competencyId": "I.A",
+    "lessonIds": [
+      "lesson-I.A-1",
+      "lesson-I.A-2"
+    ],
+    "questionIds": [
+      "practice-I.A-f01",
+      "practice-I.A-f02",
+      "practice-I.A-f03",
+      "practice-I.A-f04",
+      "practice-I.A-f05",
+      "practice-I.A-f06",
+      "practice-I.A-f07",
+      "practice-I.A-f08",
+      "practice-I.A-f09",
+      "practice-I.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "I.A.2",
+    "text": "Human-rights instruments, OECD Guidelines, Lisbon Treaty, Convention 108 and 108+",
+    "sourceIds": [
+      "charter",
+      "coe",
+      "oecd",
+      "history"
+    ],
+    "competencyId": "I.A",
+    "lessonIds": [
+      "lesson-I.A-1",
+      "lesson-I.A-2"
+    ],
+    "questionIds": [
+      "practice-I.A-f01",
+      "practice-I.A-f02",
+      "practice-I.A-f03",
+      "practice-I.A-f04",
+      "practice-I.A-f05",
+      "practice-I.A-f06",
+      "practice-I.A-f07",
+      "practice-I.A-f08",
+      "practice-I.A-f09",
+      "practice-I.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "I.A.3",
+    "text": "European harmonisation and Brexit",
+    "sourceIds": [
+      "charter",
+      "coe",
+      "oecd",
+      "history"
+    ],
+    "competencyId": "I.A",
+    "lessonIds": [
+      "lesson-I.A-1",
+      "lesson-I.A-2"
+    ],
+    "questionIds": [
+      "practice-I.A-f01",
+      "practice-I.A-f02",
+      "practice-I.A-f03",
+      "practice-I.A-f04",
+      "practice-I.A-f05",
+      "practice-I.A-f06",
+      "practice-I.A-f07",
+      "practice-I.A-f08",
+      "practice-I.A-f09",
+      "practice-I.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "I.B.1",
+    "text": "Roles of the Council of Europe, ECtHR, Parliament, Commission, European Council and CJEU",
+    "sourceIds": [
+      "charter",
+      "history"
+    ],
+    "competencyId": "I.B",
+    "lessonIds": [
+      "lesson-I.B-1",
+      "lesson-I.B-2"
+    ],
+    "questionIds": [
+      "practice-I.B-f01",
+      "practice-I.B-f02",
+      "practice-I.B-f03",
+      "practice-I.B-f04",
+      "practice-I.B-f05",
+      "practice-I.B-f06",
+      "practice-I.B-f07",
+      "practice-I.B-f08",
+      "practice-I.B-f09",
+      "practice-I.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "I.C.1",
+    "text": "Convention 108, Directive 95/46, amended ePrivacy Directive and eCommerce Directive",
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "coe",
+      "ai",
+      "nis"
+    ],
+    "competencyId": "I.C",
+    "lessonIds": [
+      "lesson-I.C-1",
+      "lesson-I.C-2"
+    ],
+    "questionIds": [
+      "practice-I.C-f01",
+      "practice-I.C-f02",
+      "practice-I.C-f03",
+      "practice-I.C-f04",
+      "practice-I.C-f05",
+      "practice-I.C-f06",
+      "practice-I.C-f07",
+      "practice-I.C-f08",
+      "practice-I.C-f09",
+      "practice-I.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "I.C.2",
+    "text": "GDPR and related legislation, NIS/NIS2 and AI Act",
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "coe",
+      "ai",
+      "nis"
+    ],
+    "competencyId": "I.C",
+    "lessonIds": [
+      "lesson-I.C-1",
+      "lesson-I.C-2"
+    ],
+    "questionIds": [
+      "practice-I.C-f01",
+      "practice-I.C-f02",
+      "practice-I.C-f03",
+      "practice-I.C-f04",
+      "practice-I.C-f05",
+      "practice-I.C-f06",
+      "practice-I.C-f07",
+      "practice-I.C-f08",
+      "practice-I.C-f09",
+      "practice-I.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.A.1",
+    "text": "Personal data and special categories",
+    "sourceIds": [
+      "gdpr",
+      "roles"
+    ],
+    "competencyId": "II.A",
+    "lessonIds": [
+      "lesson-II.A-1",
+      "lesson-II.A-2"
+    ],
+    "questionIds": [
+      "practice-II.A-f01",
+      "practice-II.A-f02",
+      "practice-II.A-f03",
+      "practice-II.A-f04",
+      "practice-II.A-f05",
+      "practice-II.A-f06",
+      "practice-II.A-f07",
+      "practice-II.A-f08",
+      "practice-II.A-f09",
+      "practice-II.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.A.2",
+    "text": "Pseudonymous versus anonymous data",
+    "sourceIds": [
+      "gdpr",
+      "roles"
+    ],
+    "competencyId": "II.A",
+    "lessonIds": [
+      "lesson-II.A-1",
+      "lesson-II.A-2"
+    ],
+    "questionIds": [
+      "practice-II.A-f01",
+      "practice-II.A-f02",
+      "practice-II.A-f03",
+      "practice-II.A-f04",
+      "practice-II.A-f05",
+      "practice-II.A-f06",
+      "practice-II.A-f07",
+      "practice-II.A-f08",
+      "practice-II.A-f09",
+      "practice-II.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.A.3",
+    "text": "Principles of lawful processing",
+    "sourceIds": [
+      "gdpr",
+      "roles"
+    ],
+    "competencyId": "II.A",
+    "lessonIds": [
+      "lesson-II.A-1",
+      "lesson-II.A-2"
+    ],
+    "questionIds": [
+      "practice-II.A-f01",
+      "practice-II.A-f02",
+      "practice-II.A-f03",
+      "practice-II.A-f04",
+      "practice-II.A-f05",
+      "practice-II.A-f06",
+      "practice-II.A-f07",
+      "practice-II.A-f08",
+      "practice-II.A-f09",
+      "practice-II.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.A.4",
+    "text": "Controller and processor, including regulator guidance",
+    "sourceIds": [
+      "gdpr",
+      "roles"
+    ],
+    "competencyId": "II.A",
+    "lessonIds": [
+      "lesson-II.A-1",
+      "lesson-II.A-2"
+    ],
+    "questionIds": [
+      "practice-II.A-f01",
+      "practice-II.A-f02",
+      "practice-II.A-f03",
+      "practice-II.A-f04",
+      "practice-II.A-f05",
+      "practice-II.A-f06",
+      "practice-II.A-f07",
+      "practice-II.A-f08",
+      "practice-II.A-f09",
+      "practice-II.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.A.5",
+    "text": "Data subject",
+    "sourceIds": [
+      "gdpr",
+      "roles"
+    ],
+    "competencyId": "II.A",
+    "lessonIds": [
+      "lesson-II.A-1",
+      "lesson-II.A-2"
+    ],
+    "questionIds": [
+      "practice-II.A-f01",
+      "practice-II.A-f02",
+      "practice-II.A-f03",
+      "practice-II.A-f04",
+      "practice-II.A-f05",
+      "practice-II.A-f06",
+      "practice-II.A-f07",
+      "practice-II.A-f08",
+      "practice-II.A-f09",
+      "practice-II.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.B.1",
+    "text": "Appropriate technical and organisational security measures",
+    "sourceIds": [
+      "gdpr",
+      "roles",
+      "breach",
+      "nis"
+    ],
+    "competencyId": "II.B",
+    "lessonIds": [
+      "lesson-II.B-1",
+      "lesson-II.B-2"
+    ],
+    "questionIds": [
+      "practice-II.B-f01",
+      "practice-II.B-f02",
+      "practice-II.B-f03",
+      "practice-II.B-f04",
+      "practice-II.B-f05",
+      "practice-II.B-f06",
+      "practice-II.B-f07",
+      "practice-II.B-f08",
+      "practice-II.B-f09",
+      "practice-II.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.B.2",
+    "text": "Breach notification and risk thresholds",
+    "sourceIds": [
+      "gdpr",
+      "roles",
+      "breach",
+      "nis"
+    ],
+    "competencyId": "II.B",
+    "lessonIds": [
+      "lesson-II.B-1",
+      "lesson-II.B-2"
+    ],
+    "questionIds": [
+      "practice-II.B-f01",
+      "practice-II.B-f02",
+      "practice-II.B-f03",
+      "practice-II.B-f04",
+      "practice-II.B-f05",
+      "practice-II.B-f06",
+      "practice-II.B-f07",
+      "practice-II.B-f08",
+      "practice-II.B-f09",
+      "practice-II.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.B.3",
+    "text": "Effective vendor management",
+    "sourceIds": [
+      "gdpr",
+      "roles",
+      "breach",
+      "nis"
+    ],
+    "competencyId": "II.B",
+    "lessonIds": [
+      "lesson-II.B-1",
+      "lesson-II.B-2"
+    ],
+    "questionIds": [
+      "practice-II.B-f01",
+      "practice-II.B-f02",
+      "practice-II.B-f03",
+      "practice-II.B-f04",
+      "practice-II.B-f05",
+      "practice-II.B-f06",
+      "practice-II.B-f07",
+      "practice-II.B-f08",
+      "practice-II.B-f09",
+      "practice-II.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.B.4",
+    "text": "Third-party data sharing",
+    "sourceIds": [
+      "gdpr",
+      "roles",
+      "breach",
+      "nis"
+    ],
+    "competencyId": "II.B",
+    "lessonIds": [
+      "lesson-II.B-1",
+      "lesson-II.B-2"
+    ],
+    "questionIds": [
+      "practice-II.B-f01",
+      "practice-II.B-f02",
+      "practice-II.B-f03",
+      "practice-II.B-f04",
+      "practice-II.B-f05",
+      "practice-II.B-f06",
+      "practice-II.B-f07",
+      "practice-II.B-f08",
+      "practice-II.B-f09",
+      "practice-II.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.C.1",
+    "text": "Access",
+    "sourceIds": [
+      "gdpr",
+      "access",
+      "consent",
+      "google",
+      "schufa"
+    ],
+    "competencyId": "II.C",
+    "lessonIds": [
+      "lesson-II.C-1",
+      "lesson-II.C-2"
+    ],
+    "questionIds": [
+      "practice-II.C-f01",
+      "practice-II.C-f02",
+      "practice-II.C-f03",
+      "practice-II.C-f04",
+      "practice-II.C-f05",
+      "practice-II.C-f06",
+      "practice-II.C-f07",
+      "practice-II.C-f08",
+      "practice-II.C-f09",
+      "practice-II.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.C.2",
+    "text": "Rectification",
+    "sourceIds": [
+      "gdpr",
+      "access",
+      "consent",
+      "google",
+      "schufa"
+    ],
+    "competencyId": "II.C",
+    "lessonIds": [
+      "lesson-II.C-1",
+      "lesson-II.C-2"
+    ],
+    "questionIds": [
+      "practice-II.C-f01",
+      "practice-II.C-f02",
+      "practice-II.C-f03",
+      "practice-II.C-f04",
+      "practice-II.C-f05",
+      "practice-II.C-f06",
+      "practice-II.C-f07",
+      "practice-II.C-f08",
+      "practice-II.C-f09",
+      "practice-II.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.C.3",
+    "text": "Erasure and right to be forgotten",
+    "sourceIds": [
+      "gdpr",
+      "access",
+      "consent",
+      "google",
+      "schufa"
+    ],
+    "competencyId": "II.C",
+    "lessonIds": [
+      "lesson-II.C-1",
+      "lesson-II.C-2"
+    ],
+    "questionIds": [
+      "practice-II.C-f01",
+      "practice-II.C-f02",
+      "practice-II.C-f03",
+      "practice-II.C-f04",
+      "practice-II.C-f05",
+      "practice-II.C-f06",
+      "practice-II.C-f07",
+      "practice-II.C-f08",
+      "practice-II.C-f09",
+      "practice-II.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.C.4",
+    "text": "Restriction and objection",
+    "sourceIds": [
+      "gdpr",
+      "access",
+      "consent",
+      "google",
+      "schufa"
+    ],
+    "competencyId": "II.C",
+    "lessonIds": [
+      "lesson-II.C-1",
+      "lesson-II.C-2"
+    ],
+    "questionIds": [
+      "practice-II.C-f01",
+      "practice-II.C-f02",
+      "practice-II.C-f03",
+      "practice-II.C-f04",
+      "practice-II.C-f05",
+      "practice-II.C-f06",
+      "practice-II.C-f07",
+      "practice-II.C-f08",
+      "practice-II.C-f09",
+      "practice-II.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.C.5",
+    "text": "Consent and withdrawal",
+    "sourceIds": [
+      "gdpr",
+      "access",
+      "consent",
+      "google",
+      "schufa"
+    ],
+    "competencyId": "II.C",
+    "lessonIds": [
+      "lesson-II.C-1",
+      "lesson-II.C-2"
+    ],
+    "questionIds": [
+      "practice-II.C-f01",
+      "practice-II.C-f02",
+      "practice-II.C-f03",
+      "practice-II.C-f04",
+      "practice-II.C-f05",
+      "practice-II.C-f06",
+      "practice-II.C-f07",
+      "practice-II.C-f08",
+      "practice-II.C-f09",
+      "practice-II.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.C.6",
+    "text": "Automated decisions and profiling",
+    "sourceIds": [
+      "gdpr",
+      "access",
+      "consent",
+      "google",
+      "schufa"
+    ],
+    "competencyId": "II.C",
+    "lessonIds": [
+      "lesson-II.C-1",
+      "lesson-II.C-2"
+    ],
+    "questionIds": [
+      "practice-II.C-f01",
+      "practice-II.C-f02",
+      "practice-II.C-f03",
+      "practice-II.C-f04",
+      "practice-II.C-f05",
+      "practice-II.C-f06",
+      "practice-II.C-f07",
+      "practice-II.C-f08",
+      "practice-II.C-f09",
+      "practice-II.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.C.7",
+    "text": "Portability",
+    "sourceIds": [
+      "gdpr",
+      "access",
+      "consent",
+      "google",
+      "schufa"
+    ],
+    "competencyId": "II.C",
+    "lessonIds": [
+      "lesson-II.C-1",
+      "lesson-II.C-2"
+    ],
+    "questionIds": [
+      "practice-II.C-f01",
+      "practice-II.C-f02",
+      "practice-II.C-f03",
+      "practice-II.C-f04",
+      "practice-II.C-f05",
+      "practice-II.C-f06",
+      "practice-II.C-f07",
+      "practice-II.C-f08",
+      "practice-II.C-f09",
+      "practice-II.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "II.C.8",
+    "text": "Restrictions on rights",
+    "sourceIds": [
+      "gdpr",
+      "access",
+      "consent",
+      "google",
+      "schufa"
+    ],
+    "competencyId": "II.C",
+    "lessonIds": [
+      "lesson-II.C-1",
+      "lesson-II.C-2"
+    ],
+    "questionIds": [
+      "practice-II.C-f01",
+      "practice-II.C-f02",
+      "practice-II.C-f03",
+      "practice-II.C-f04",
+      "practice-II.C-f05",
+      "practice-II.C-f06",
+      "practice-II.C-f07",
+      "practice-II.C-f08",
+      "practice-II.C-f09",
+      "practice-II.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "III.A.1",
+    "text": "Fairness, lawfulness, purpose limitation, proportionality, accuracy, retention, integrity and confidentiality",
+    "sourceIds": [
+      "gdpr"
+    ],
+    "competencyId": "III.A",
+    "lessonIds": [
+      "lesson-III.A-1",
+      "lesson-III.A-2"
+    ],
+    "questionIds": [
+      "practice-III.A-f01",
+      "practice-III.A-f02",
+      "practice-III.A-f03",
+      "practice-III.A-f04",
+      "practice-III.A-f05",
+      "practice-III.A-f06",
+      "practice-III.A-f07",
+      "practice-III.A-f08",
+      "practice-III.A-f09",
+      "practice-III.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "III.B.1",
+    "text": "Consent, contract, legal obligation, vital interests, public task and legitimate interests",
+    "sourceIds": [
+      "gdpr",
+      "consent"
+    ],
+    "competencyId": "III.B",
+    "lessonIds": [
+      "lesson-III.B-1",
+      "lesson-III.B-2"
+    ],
+    "questionIds": [
+      "practice-III.B-f01",
+      "practice-III.B-f02",
+      "practice-III.B-f03",
+      "practice-III.B-f04",
+      "practice-III.B-f05",
+      "practice-III.B-f06",
+      "practice-III.B-f07",
+      "practice-III.B-f08",
+      "practice-III.B-f09",
+      "practice-III.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "III.B.2",
+    "text": "Special-category processing conditions",
+    "sourceIds": [
+      "gdpr",
+      "consent"
+    ],
+    "competencyId": "III.B",
+    "lessonIds": [
+      "lesson-III.B-1",
+      "lesson-III.B-2"
+    ],
+    "questionIds": [
+      "practice-III.B-f01",
+      "practice-III.B-f02",
+      "practice-III.B-f03",
+      "practice-III.B-f04",
+      "practice-III.B-f05",
+      "practice-III.B-f06",
+      "practice-III.B-f07",
+      "practice-III.B-f08",
+      "practice-III.B-f09",
+      "practice-III.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "III.C.1",
+    "text": "Transparency",
+    "sourceIds": [
+      "gdpr",
+      "transparency"
+    ],
+    "competencyId": "III.C",
+    "lessonIds": [
+      "lesson-III.C-1",
+      "lesson-III.C-2"
+    ],
+    "questionIds": [
+      "practice-III.C-f01",
+      "practice-III.C-f02",
+      "practice-III.C-f03",
+      "practice-III.C-f04",
+      "practice-III.C-f05",
+      "practice-III.C-f06",
+      "practice-III.C-f07",
+      "practice-III.C-f08",
+      "practice-III.C-f09",
+      "practice-III.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "III.C.2",
+    "text": "Privacy notice components",
+    "sourceIds": [
+      "gdpr",
+      "transparency"
+    ],
+    "competencyId": "III.C",
+    "lessonIds": [
+      "lesson-III.C-1",
+      "lesson-III.C-2"
+    ],
+    "questionIds": [
+      "practice-III.C-f01",
+      "practice-III.C-f02",
+      "practice-III.C-f03",
+      "practice-III.C-f04",
+      "practice-III.C-f05",
+      "practice-III.C-f06",
+      "practice-III.C-f07",
+      "practice-III.C-f08",
+      "practice-III.C-f09",
+      "practice-III.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "III.C.3",
+    "text": "Layered privacy notices",
+    "sourceIds": [
+      "gdpr",
+      "transparency"
+    ],
+    "competencyId": "III.C",
+    "lessonIds": [
+      "lesson-III.C-1",
+      "lesson-III.C-2"
+    ],
+    "questionIds": [
+      "practice-III.C-f01",
+      "practice-III.C-f02",
+      "practice-III.C-f03",
+      "practice-III.C-f04",
+      "practice-III.C-f05",
+      "practice-III.C-f06",
+      "practice-III.C-f07",
+      "practice-III.C-f08",
+      "practice-III.C-f09",
+      "practice-III.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "III.D.1",
+    "text": "Rationale for transfer restrictions",
+    "sourceIds": [
+      "gdpr",
+      "transfers",
+      "scc",
+      "adequacy",
+      "schrems1",
+      "schrems2"
+    ],
+    "competencyId": "III.D",
+    "lessonIds": [
+      "lesson-III.D-1",
+      "lesson-III.D-2"
+    ],
+    "questionIds": [
+      "practice-III.D-f01",
+      "practice-III.D-f02",
+      "practice-III.D-f03",
+      "practice-III.D-f04",
+      "practice-III.D-f05",
+      "practice-III.D-f06",
+      "practice-III.D-f07",
+      "practice-III.D-f08",
+      "practice-III.D-f09",
+      "practice-III.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "III.D.2",
+    "text": "Adequacy",
+    "sourceIds": [
+      "gdpr",
+      "transfers",
+      "scc",
+      "adequacy",
+      "schrems1",
+      "schrems2"
+    ],
+    "competencyId": "III.D",
+    "lessonIds": [
+      "lesson-III.D-1",
+      "lesson-III.D-2"
+    ],
+    "questionIds": [
+      "practice-III.D-f01",
+      "practice-III.D-f02",
+      "practice-III.D-f03",
+      "practice-III.D-f04",
+      "practice-III.D-f05",
+      "practice-III.D-f06",
+      "practice-III.D-f07",
+      "practice-III.D-f08",
+      "practice-III.D-f09",
+      "practice-III.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "III.D.3",
+    "text": "Safe Harbor, Privacy Shield, Schrems and EU\u2013US DPF",
+    "sourceIds": [
+      "gdpr",
+      "transfers",
+      "scc",
+      "adequacy",
+      "schrems1",
+      "schrems2"
+    ],
+    "competencyId": "III.D",
+    "lessonIds": [
+      "lesson-III.D-1",
+      "lesson-III.D-2"
+    ],
+    "questionIds": [
+      "practice-III.D-f01",
+      "practice-III.D-f02",
+      "practice-III.D-f03",
+      "practice-III.D-f04",
+      "practice-III.D-f05",
+      "practice-III.D-f06",
+      "practice-III.D-f07",
+      "practice-III.D-f08",
+      "practice-III.D-f09",
+      "practice-III.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "III.D.4",
+    "text": "SCCs and BCRs",
+    "sourceIds": [
+      "gdpr",
+      "transfers",
+      "scc",
+      "adequacy",
+      "schrems1",
+      "schrems2"
+    ],
+    "competencyId": "III.D",
+    "lessonIds": [
+      "lesson-III.D-1",
+      "lesson-III.D-2"
+    ],
+    "questionIds": [
+      "practice-III.D-f01",
+      "practice-III.D-f02",
+      "practice-III.D-f03",
+      "practice-III.D-f04",
+      "practice-III.D-f05",
+      "practice-III.D-f06",
+      "practice-III.D-f07",
+      "practice-III.D-f08",
+      "practice-III.D-f09",
+      "practice-III.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "III.D.5",
+    "text": "Codes of conduct and certification",
+    "sourceIds": [
+      "gdpr",
+      "transfers",
+      "scc",
+      "adequacy",
+      "schrems1",
+      "schrems2"
+    ],
+    "competencyId": "III.D",
+    "lessonIds": [
+      "lesson-III.D-1",
+      "lesson-III.D-2"
+    ],
+    "questionIds": [
+      "practice-III.D-f01",
+      "practice-III.D-f02",
+      "practice-III.D-f03",
+      "practice-III.D-f04",
+      "practice-III.D-f05",
+      "practice-III.D-f06",
+      "practice-III.D-f07",
+      "practice-III.D-f08",
+      "practice-III.D-f09",
+      "practice-III.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "III.D.6",
+    "text": "Derogations",
+    "sourceIds": [
+      "gdpr",
+      "transfers",
+      "scc",
+      "adequacy",
+      "schrems1",
+      "schrems2"
+    ],
+    "competencyId": "III.D",
+    "lessonIds": [
+      "lesson-III.D-1",
+      "lesson-III.D-2"
+    ],
+    "questionIds": [
+      "practice-III.D-f01",
+      "practice-III.D-f02",
+      "practice-III.D-f03",
+      "practice-III.D-f04",
+      "practice-III.D-f05",
+      "practice-III.D-f06",
+      "practice-III.D-f07",
+      "practice-III.D-f08",
+      "practice-III.D-f09",
+      "practice-III.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "III.D.7",
+    "text": "Transfer impact assessments",
+    "sourceIds": [
+      "gdpr",
+      "transfers",
+      "scc",
+      "adequacy",
+      "schrems1",
+      "schrems2"
+    ],
+    "competencyId": "III.D",
+    "lessonIds": [
+      "lesson-III.D-1",
+      "lesson-III.D-2"
+    ],
+    "questionIds": [
+      "practice-III.D-f01",
+      "practice-III.D-f02",
+      "practice-III.D-f03",
+      "practice-III.D-f04",
+      "practice-III.D-f05",
+      "practice-III.D-f06",
+      "practice-III.D-f07",
+      "practice-III.D-f08",
+      "practice-III.D-f09",
+      "practice-III.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "IV.A.1",
+    "text": "EU establishment and targeting without establishment",
+    "sourceIds": [
+      "gdpr",
+      "scope"
+    ],
+    "competencyId": "IV.A",
+    "lessonIds": [
+      "lesson-IV.A-1",
+      "lesson-IV.A-2"
+    ],
+    "questionIds": [
+      "practice-IV.A-f01",
+      "practice-IV.A-f02",
+      "practice-IV.A-f03",
+      "practice-IV.A-f04",
+      "practice-IV.A-f05",
+      "practice-IV.A-f06",
+      "practice-IV.A-f07",
+      "practice-IV.A-f08",
+      "practice-IV.A-f09",
+      "practice-IV.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "IV.A.2",
+    "text": "Processing scope and exemptions",
+    "sourceIds": [
+      "gdpr",
+      "scope"
+    ],
+    "competencyId": "IV.A",
+    "lessonIds": [
+      "lesson-IV.A-1",
+      "lesson-IV.A-2"
+    ],
+    "questionIds": [
+      "practice-IV.A-f01",
+      "practice-IV.A-f02",
+      "practice-IV.A-f03",
+      "practice-IV.A-f04",
+      "practice-IV.A-f05",
+      "practice-IV.A-f06",
+      "practice-IV.A-f07",
+      "practice-IV.A-f08",
+      "practice-IV.A-f09",
+      "practice-IV.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "IV.B.1",
+    "text": "Controller, joint-controller and processor accountability; design and default",
+    "sourceIds": [
+      "gdpr",
+      "roles",
+      "design"
+    ],
+    "competencyId": "IV.B",
+    "lessonIds": [
+      "lesson-IV.B-1",
+      "lesson-IV.B-2"
+    ],
+    "questionIds": [
+      "practice-IV.B-f01",
+      "practice-IV.B-f02",
+      "practice-IV.B-f03",
+      "practice-IV.B-f04",
+      "practice-IV.B-f05",
+      "practice-IV.B-f06",
+      "practice-IV.B-f07",
+      "practice-IV.B-f08",
+      "practice-IV.B-f09",
+      "practice-IV.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "IV.B.2",
+    "text": "Documentation and regulator cooperation",
+    "sourceIds": [
+      "gdpr",
+      "roles",
+      "design"
+    ],
+    "competencyId": "IV.B",
+    "lessonIds": [
+      "lesson-IV.B-1",
+      "lesson-IV.B-2"
+    ],
+    "questionIds": [
+      "practice-IV.B-f01",
+      "practice-IV.B-f02",
+      "practice-IV.B-f03",
+      "practice-IV.B-f04",
+      "practice-IV.B-f05",
+      "practice-IV.B-f06",
+      "practice-IV.B-f07",
+      "practice-IV.B-f08",
+      "practice-IV.B-f09",
+      "practice-IV.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "IV.B.3",
+    "text": "DPIA purpose and trigger criteria",
+    "sourceIds": [
+      "gdpr",
+      "roles",
+      "design"
+    ],
+    "competencyId": "IV.B",
+    "lessonIds": [
+      "lesson-IV.B-1",
+      "lesson-IV.B-2"
+    ],
+    "questionIds": [
+      "practice-IV.B-f01",
+      "practice-IV.B-f02",
+      "practice-IV.B-f03",
+      "practice-IV.B-f04",
+      "practice-IV.B-f05",
+      "practice-IV.B-f06",
+      "practice-IV.B-f07",
+      "practice-IV.B-f08",
+      "practice-IV.B-f09",
+      "practice-IV.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "IV.B.4",
+    "text": "Mandatory DPOs",
+    "sourceIds": [
+      "gdpr",
+      "roles",
+      "design"
+    ],
+    "competencyId": "IV.B",
+    "lessonIds": [
+      "lesson-IV.B-1",
+      "lesson-IV.B-2"
+    ],
+    "questionIds": [
+      "practice-IV.B-f01",
+      "practice-IV.B-f02",
+      "practice-IV.B-f03",
+      "practice-IV.B-f04",
+      "practice-IV.B-f05",
+      "practice-IV.B-f06",
+      "practice-IV.B-f07",
+      "practice-IV.B-f08",
+      "practice-IV.B-f09",
+      "practice-IV.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "IV.B.5",
+    "text": "Privacy auditing",
+    "sourceIds": [
+      "gdpr",
+      "roles",
+      "design"
+    ],
+    "competencyId": "IV.B",
+    "lessonIds": [
+      "lesson-IV.B-1",
+      "lesson-IV.B-2"
+    ],
+    "questionIds": [
+      "practice-IV.B-f01",
+      "practice-IV.B-f02",
+      "practice-IV.B-f03",
+      "practice-IV.B-f04",
+      "practice-IV.B-f05",
+      "practice-IV.B-f06",
+      "practice-IV.B-f07",
+      "practice-IV.B-f08",
+      "practice-IV.B-f09",
+      "practice-IV.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "IV.C.1",
+    "text": "EDPB and EDPS roles and powers",
+    "sourceIds": [
+      "gdpr",
+      "history"
+    ],
+    "competencyId": "IV.C",
+    "lessonIds": [
+      "lesson-IV.C-1",
+      "lesson-IV.C-2"
+    ],
+    "questionIds": [
+      "practice-IV.C-f01",
+      "practice-IV.C-f02",
+      "practice-IV.C-f03",
+      "practice-IV.C-f04",
+      "practice-IV.C-f05",
+      "practice-IV.C-f06",
+      "practice-IV.C-f07",
+      "practice-IV.C-f08",
+      "practice-IV.C-f09",
+      "practice-IV.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "IV.C.2",
+    "text": "National supervisory authorities",
+    "sourceIds": [
+      "gdpr",
+      "history"
+    ],
+    "competencyId": "IV.C",
+    "lessonIds": [
+      "lesson-IV.C-1",
+      "lesson-IV.C-2"
+    ],
+    "questionIds": [
+      "practice-IV.C-f01",
+      "practice-IV.C-f02",
+      "practice-IV.C-f03",
+      "practice-IV.C-f04",
+      "practice-IV.C-f05",
+      "practice-IV.C-f06",
+      "practice-IV.C-f07",
+      "practice-IV.C-f08",
+      "practice-IV.C-f09",
+      "practice-IV.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "IV.C.3",
+    "text": "Lead supervisory authority",
+    "sourceIds": [
+      "gdpr",
+      "history"
+    ],
+    "competencyId": "IV.C",
+    "lessonIds": [
+      "lesson-IV.C-1",
+      "lesson-IV.C-2"
+    ],
+    "questionIds": [
+      "practice-IV.C-f01",
+      "practice-IV.C-f02",
+      "practice-IV.C-f03",
+      "practice-IV.C-f04",
+      "practice-IV.C-f05",
+      "practice-IV.C-f06",
+      "practice-IV.C-f07",
+      "practice-IV.C-f08",
+      "practice-IV.C-f09",
+      "practice-IV.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "IV.D.1",
+    "text": "Violation procedures and fines",
+    "sourceIds": [
+      "gdpr",
+      "damages"
+    ],
+    "competencyId": "IV.D",
+    "lessonIds": [
+      "lesson-IV.D-1",
+      "lesson-IV.D-2"
+    ],
+    "questionIds": [
+      "practice-IV.D-f01",
+      "practice-IV.D-f02",
+      "practice-IV.D-f03",
+      "practice-IV.D-f04",
+      "practice-IV.D-f05",
+      "practice-IV.D-f06",
+      "practice-IV.D-f07",
+      "practice-IV.D-f08",
+      "practice-IV.D-f09",
+      "practice-IV.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "IV.D.2",
+    "text": "Representative and collective actions",
+    "sourceIds": [
+      "gdpr",
+      "damages"
+    ],
+    "competencyId": "IV.D",
+    "lessonIds": [
+      "lesson-IV.D-1",
+      "lesson-IV.D-2"
+    ],
+    "questionIds": [
+      "practice-IV.D-f01",
+      "practice-IV.D-f02",
+      "practice-IV.D-f03",
+      "practice-IV.D-f04",
+      "practice-IV.D-f05",
+      "practice-IV.D-f06",
+      "practice-IV.D-f07",
+      "practice-IV.D-f08",
+      "practice-IV.D-f09",
+      "practice-IV.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "IV.D.3",
+    "text": "Compensation conditions and amounts",
+    "sourceIds": [
+      "gdpr",
+      "damages"
+    ],
+    "competencyId": "IV.D",
+    "lessonIds": [
+      "lesson-IV.D-1",
+      "lesson-IV.D-2"
+    ],
+    "questionIds": [
+      "practice-IV.D-f01",
+      "practice-IV.D-f02",
+      "practice-IV.D-f03",
+      "practice-IV.D-f04",
+      "practice-IV.D-f05",
+      "practice-IV.D-f06",
+      "practice-IV.D-f07",
+      "practice-IV.D-f08",
+      "practice-IV.D-f09",
+      "practice-IV.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "V.A.1",
+    "text": "Employee-data legal bases, retention and risks",
+    "sourceIds": [
+      "gdpr",
+      "workplace",
+      "consent"
+    ],
+    "competencyId": "V.A",
+    "lessonIds": [
+      "lesson-V.A-1",
+      "lesson-V.A-2"
+    ],
+    "questionIds": [
+      "practice-V.A-f01",
+      "practice-V.A-f02",
+      "practice-V.A-f03",
+      "practice-V.A-f04",
+      "practice-V.A-f05",
+      "practice-V.A-f06",
+      "practice-V.A-f07",
+      "practice-V.A-f08",
+      "practice-V.A-f09",
+      "practice-V.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "V.A.2",
+    "text": "Workplace monitoring and data loss prevention",
+    "sourceIds": [
+      "gdpr",
+      "workplace",
+      "consent"
+    ],
+    "competencyId": "V.A",
+    "lessonIds": [
+      "lesson-V.A-1",
+      "lesson-V.A-2"
+    ],
+    "questionIds": [
+      "practice-V.A-f01",
+      "practice-V.A-f02",
+      "practice-V.A-f03",
+      "practice-V.A-f04",
+      "practice-V.A-f05",
+      "practice-V.A-f06",
+      "practice-V.A-f07",
+      "practice-V.A-f08",
+      "practice-V.A-f09",
+      "practice-V.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "V.A.3",
+    "text": "BYOD benefits and risks",
+    "sourceIds": [
+      "gdpr",
+      "workplace",
+      "consent"
+    ],
+    "competencyId": "V.A",
+    "lessonIds": [
+      "lesson-V.A-1",
+      "lesson-V.A-2"
+    ],
+    "questionIds": [
+      "practice-V.A-f01",
+      "practice-V.A-f02",
+      "practice-V.A-f03",
+      "practice-V.A-f04",
+      "practice-V.A-f05",
+      "practice-V.A-f06",
+      "practice-V.A-f07",
+      "practice-V.A-f08",
+      "practice-V.A-f09",
+      "practice-V.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "V.A.4",
+    "text": "Works councils and whistleblowing",
+    "sourceIds": [
+      "gdpr",
+      "workplace",
+      "consent"
+    ],
+    "competencyId": "V.A",
+    "lessonIds": [
+      "lesson-V.A-1",
+      "lesson-V.A-2"
+    ],
+    "questionIds": [
+      "practice-V.A-f01",
+      "practice-V.A-f02",
+      "practice-V.A-f03",
+      "practice-V.A-f04",
+      "practice-V.A-f05",
+      "practice-V.A-f06",
+      "practice-V.A-f07",
+      "practice-V.A-f08",
+      "practice-V.A-f09",
+      "practice-V.A-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "V.B.1",
+    "text": "Public-authority surveillance",
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "workplace"
+    ],
+    "competencyId": "V.B",
+    "lessonIds": [
+      "lesson-V.B-1",
+      "lesson-V.B-2"
+    ],
+    "questionIds": [
+      "practice-V.B-f01",
+      "practice-V.B-f02",
+      "practice-V.B-f03",
+      "practice-V.B-f04",
+      "practice-V.B-f05",
+      "practice-V.B-f06",
+      "practice-V.B-f07",
+      "practice-V.B-f08",
+      "practice-V.B-f09",
+      "practice-V.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "V.B.2",
+    "text": "Communications interception laws",
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "workplace"
+    ],
+    "competencyId": "V.B",
+    "lessonIds": [
+      "lesson-V.B-1",
+      "lesson-V.B-2"
+    ],
+    "questionIds": [
+      "practice-V.B-f01",
+      "practice-V.B-f02",
+      "practice-V.B-f03",
+      "practice-V.B-f04",
+      "practice-V.B-f05",
+      "practice-V.B-f06",
+      "practice-V.B-f07",
+      "practice-V.B-f08",
+      "practice-V.B-f09",
+      "practice-V.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "V.B.3",
+    "text": "CCTV, geolocation, biometrics and facial recognition",
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "workplace"
+    ],
+    "competencyId": "V.B",
+    "lessonIds": [
+      "lesson-V.B-1",
+      "lesson-V.B-2"
+    ],
+    "questionIds": [
+      "practice-V.B-f01",
+      "practice-V.B-f02",
+      "practice-V.B-f03",
+      "practice-V.B-f04",
+      "practice-V.B-f05",
+      "practice-V.B-f06",
+      "practice-V.B-f07",
+      "practice-V.B-f08",
+      "practice-V.B-f09",
+      "practice-V.B-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "V.C.1",
+    "text": "Marketing processing compliance",
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "consent",
+      "planet",
+      "cookies"
+    ],
+    "competencyId": "V.C",
+    "lessonIds": [
+      "lesson-V.C-1",
+      "lesson-V.C-2"
+    ],
+    "questionIds": [
+      "practice-V.C-f01",
+      "practice-V.C-f02",
+      "practice-V.C-f03",
+      "practice-V.C-f04",
+      "practice-V.C-f05",
+      "practice-V.C-f06",
+      "practice-V.C-f07",
+      "practice-V.C-f08",
+      "practice-V.C-f09",
+      "practice-V.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "V.C.2",
+    "text": "Online behavioural targeting",
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "consent",
+      "planet",
+      "cookies"
+    ],
+    "competencyId": "V.C",
+    "lessonIds": [
+      "lesson-V.C-1",
+      "lesson-V.C-2"
+    ],
+    "questionIds": [
+      "practice-V.C-f01",
+      "practice-V.C-f02",
+      "practice-V.C-f03",
+      "practice-V.C-f04",
+      "practice-V.C-f05",
+      "practice-V.C-f06",
+      "practice-V.C-f07",
+      "practice-V.C-f08",
+      "practice-V.C-f09",
+      "practice-V.C-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "V.D.1",
+    "text": "Cloud computing",
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "ai",
+      "aimodel",
+      "planet",
+      "google",
+      "design"
+    ],
+    "competencyId": "V.D",
+    "lessonIds": [
+      "lesson-V.D-1",
+      "lesson-V.D-2"
+    ],
+    "questionIds": [
+      "practice-V.D-f01",
+      "practice-V.D-f02",
+      "practice-V.D-f03",
+      "practice-V.D-f04",
+      "practice-V.D-f05",
+      "practice-V.D-f06",
+      "practice-V.D-f07",
+      "practice-V.D-f08",
+      "practice-V.D-f09",
+      "practice-V.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "V.D.2",
+    "text": "Cookies",
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "ai",
+      "aimodel",
+      "planet",
+      "google",
+      "design"
+    ],
+    "competencyId": "V.D",
+    "lessonIds": [
+      "lesson-V.D-1",
+      "lesson-V.D-2"
+    ],
+    "questionIds": [
+      "practice-V.D-f01",
+      "practice-V.D-f02",
+      "practice-V.D-f03",
+      "practice-V.D-f04",
+      "practice-V.D-f05",
+      "practice-V.D-f06",
+      "practice-V.D-f07",
+      "practice-V.D-f08",
+      "practice-V.D-f09",
+      "practice-V.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "V.D.3",
+    "text": "Social media and deceptive design",
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "ai",
+      "aimodel",
+      "planet",
+      "google",
+      "design"
+    ],
+    "competencyId": "V.D",
+    "lessonIds": [
+      "lesson-V.D-1",
+      "lesson-V.D-2"
+    ],
+    "questionIds": [
+      "practice-V.D-f01",
+      "practice-V.D-f02",
+      "practice-V.D-f03",
+      "practice-V.D-f04",
+      "practice-V.D-f05",
+      "practice-V.D-f06",
+      "practice-V.D-f07",
+      "practice-V.D-f08",
+      "practice-V.D-f09",
+      "practice-V.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "V.D.4",
+    "text": "Search engine marketing",
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "ai",
+      "aimodel",
+      "planet",
+      "google",
+      "design"
+    ],
+    "competencyId": "V.D",
+    "lessonIds": [
+      "lesson-V.D-1",
+      "lesson-V.D-2"
+    ],
+    "questionIds": [
+      "practice-V.D-f01",
+      "practice-V.D-f02",
+      "practice-V.D-f03",
+      "practice-V.D-f04",
+      "practice-V.D-f05",
+      "practice-V.D-f06",
+      "practice-V.D-f07",
+      "practice-V.D-f08",
+      "practice-V.D-f09",
+      "practice-V.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  },
+  {
+    "id": "V.D.5",
+    "text": "AI and machine learning compliance and ethics",
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "ai",
+      "aimodel",
+      "planet",
+      "google",
+      "design"
+    ],
+    "competencyId": "V.D",
+    "lessonIds": [
+      "lesson-V.D-1",
+      "lesson-V.D-2"
+    ],
+    "questionIds": [
+      "practice-V.D-f01",
+      "practice-V.D-f02",
+      "practice-V.D-f03",
+      "practice-V.D-f04",
+      "practice-V.D-f05",
+      "practice-V.D-f06",
+      "practice-V.D-f07",
+      "practice-V.D-f08",
+      "practice-V.D-f09",
+      "practice-V.D-f10"
+    ],
+    "status": "Mapped; read both lessons and linked authority"
+  }
+]

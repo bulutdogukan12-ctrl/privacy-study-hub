@@ -1,0 +1,190 @@
+Establishment needs an activity link. Residence alone is a weak shortcut.
+Check whether the original purpose and the new use actually align.
+Distinguish a copy request from reuse under the narrower portability conditions.
+Targeting evidence matters more than hosting location.
+Classification does not by itself authorise disclosure.
+Identify the separate importer before selecting a safeguard.
+A hidden sensor calls for analysis of timely notice as well as lawful basis.
+An ordinary interest cannot displace the additional biometric test.
+Do not exclude templates from access merely because they are sensitive.
+Consider consequences of refusal instead of relying on a signed form.
+Contract wording is weaker than objective necessity.
+Check the high-risk trigger before treating an assessment as mandatory.
+Trace each onward leg independently of the initial exporter.
+Distinguish general permission from the opportunity to object to changes.
+Consider temporary loss of availability even without theft.
+Distinguish territorial extent of delisting from removal at source.
+A refusal requires demonstrable balancing, including public relevance.
+Limit shared responsibility to operations jointly determined.
+Test whether a token permits realistic identification in context.
+The clock runs from awareness, subject to the unlikely-risk exception.
+Person count alone cannot establish high risk.
+Consumption data can reveal information about a household member.
+Sale may change both purpose and expected recipients.
+Check age, direct offering and consent basis together.
+Default selection is not proof of a deliberate act.
+Research flexibility does not validate unrestricted future uses.
+Contractual clauses are one possible tool, not a universal requirement.
+Check intended filing as well as existing organisation.
+Accuracy depends on the processing objective.
+A practical alternative matters for voluntary enrolment.
+Check national implementation of expression safeguards.
+Separate the receiving role from controller status.
+Test occasional necessity rather than generic operational convenience.
+Fraud prevention supports an interest, not an automatic balancing outcome.
+Significance and absence of meaningful human intervention both matter.
+Cost or effort alone does not demonstrate excess.
+Consider partial disclosure before blanket refusal.
+Corporate metadata may still point to individual users.
+Adequacy never removes the remaining controller duties.
+Prefer a narrow emergency analysis over routine safety justifications.
+Explain actual relevance of factors rather than merely naming an algorithm.
+Continued browsing gives little evidence of a specific choice.
+Keep only the information necessary to prevent renewed contact.
+Reduce location precision before addressing retention.
+Distinguish genuine anonymisation from reversible safeguards.
+Review decision power in the second job.
+Separate nationality from the available complaint venues.
+Attempt recovery, assess residual exposure and document the reasoning.
+Keep information about logic distinct from access to source code.
+The first processor’s liability concerns downstream performance toward its client.
+Controlled attribution is compatible with continued personal-data status.
+Check identifiable humans even inside commercial records.
+Distinguish an absolute marketing objection from a situation-specific one.
+The maximum fine is not the presumed penalty.
+A physical index can meet the structural test.
+Test alteration as well as unauthorised reading.
+The exclusion for authorities concerns performance of their tasks.
+Look for evidence and continuing review rather than a policy alone.
+Financial sensitivity is not a separate Article 9 category.
+Identity and purpose illustrate information requirements without exhausting them.
+Do not import the controller’s deadline into the processor’s duty.
+The source shorthand omits the need for automated processing.
+Separate invalidation of the framework from survival of the clauses.
+Check actual cross-border competence and exceptions.
+Confirmation is only one part of access.
+Distinguish excess at collection from excessive duration.
+Prediction is an evaluation, not necessarily a binding decision.
+Use the default only after checking national law.
+Do not conflate legal persons with deceased individuals.
+Specify the ground and examine exceptions to deletion.
+Choose a measure tied to the particular threat.
+Written permission is required before engagement.
+Commercial reuse changes the character of an activity.
+Check core activities and scale together.
+Territorial and material scope are separate questions.
+Design for the actual audience of the service.
+Approval and enforceability distinguish rules from group policy.
+Incomplete information may need supplementation rather than replacement.
+Test real implementation authority alongside decision location.
+Accessible presentation matters alongside plain language.
+Check whether a separate ground or specific rule is needed for reuse.
+Explicit consent is one exception among several, not a universal condition.
+Public status does not entail ministerial direction.
+Assess the particular stage and actual decisions of each participant.
+Distinguish inherited characteristics from identification technology.
+Extensions require timing, reasons and a justified need.
+Differentiate cooperation on a case from Union-wide consistency.
+Do not infer a life-protection ground from ordinary business urgency.
+Classify the incident before considering thresholds.
+Assistance depends on feasibility and information available.
+Recognition is jurisdictional or sectoral, unlike private certification.
+Mitigation does not remove data protection duties.
+Proof of the actual choice requires more than a template.
+Separate the original assessment from consultation after mitigation.
+The marketing link defines how far the objection extends.
+Consider indirect remuneration when assessing online services.
+A dispute may justify a hold while correctness is checked.
+Recipient and third party are different categories.
+Technical use for unique identification is decisive.
+Hashing alone is insufficient evidence of anonymity.
+Check legal claims alongside overriding grounds.
+Notice about significant automated decisions requires meaningful explanation.
+Inferences can reveal protected health information.
+Remote availability to another entity can matter without copying.
+Responsibility does not imply automatic reporting for every deletion.
+The issue is missing information rather than oral delivery alone.
+Test compatibility with the reason for supplying the contact detail.
+Consider accidental alteration and loss as well as disclosure.
+Keep notification to the client separate from assistance during investigation.
+Conditionality undermines choice even if the interface is clear.
+Correction. The premise conflicts with the French threshold of fifteen for this setting.
+Assess whether the child can understand the particular wording.
+Subjective statements can relate to identifiable individuals.
+Redaction workload does not automatically support refusal.
+Common ownership does not eliminate the separate recipient.
+The answer assumes roles and a reporting threshold that require verification.
+Identifiable postal recipients can exercise marketing rights.
+Separate observed activity from provider-generated evaluations.
+Check that the equipment genuinely captures nothing.
+Look for conflicting purpose-setting powers as well as interference.
+Distinguish a jointly designed collection from routine vendor choices.
+Disclose the sharing relationship when the information is obtained.
+A manual file must be structured or intended for such a system.
+A retention schedule needs enforcement when the period expires.
+Reachability alone is weak evidence of targeting.
+Confirm that storage is actually necessary to the requested feature.
+Test representation exceptions before making the appointment mandatory.
+Broad research language needs limits and appropriate ethical standards.
+The research exception is conditional rather than open-ended.
+Prevent recovery processes from silently restoring erased accounts.
+Determine responsibility for the new operation separately.
+Seek additional identification only on reasonable doubt.
+Compare practical withdrawal friction with the enrolment process.
+Public-health processing requires qualifying law and safeguards.
+Scale, systematic nature and public accessibility are cumulative here.
+Use comprehension rather than an automatic country-language rule.
+A categorical employment ban is too broad without checking national law and exceptions.
+Internal task allocation cannot eliminate external rights.
+Access to an inference does not make it portable.
+Controller oversight coexists with the processor’s own security obligations.
+Apply the unlikely-risk exception and document the decision.
+Combinations can permit linkage despite removed names.
+A fallback basis cannot retrospectively cure a defective choice.
+A file extension does not settle whether fields are machine-readable.
+Stop linked profiling as well as further offers.
+Balance access and third-party rights in the actual document.
+Examine practical access powers and remedies, not contracts alone.
+Distinguish historical truth from current accuracy requirements.
+A different office needs the power to implement the decisions it makes.
+Differentiate principles offences from documentation failures.
+Link early regulation to scale and combination of records.
+Distinguish a global declaration from a regional treaty.
+Qualified protection calls for a structured interference test.
+Check treaty status rather than relying on chronology alone.
+Individual control differs from general institutional transparency.
+Technology neutrality does not establish binding force.
+Consider how international commitments take domestic effect.
+Avoid projecting the GDPR list back onto the older treaty.
+The additional protocol also concerns independent supervision.
+Distinguish adoption, signature and entry into force.
+Harmonisation served protection and movement of information.
+Direct applicability does not exclude national opening clauses.
+Lisbon changed legal force rather than creating the entire rights catalogue.
+Distinguish recognition of the right from legislative competence.
+Coordination is not the disappearance of concerned authorities.
+The inventory is one form of evidence rather than complete compliance.
+Employment specificity still requires safeguards.
+Check amendments as well as the original UK instruments.
+Do not treat an old expiry date as a current transfer finding.
+Trace Safe Harbour separately from Privacy Shield.
+Direct elections distinguish citizens’ representation from governments.
+Correction. The 2024–29 allocation is 720. Former membership and the treaty ceiling answer different questions.
+Separate proposal from co-adoption.
+Political direction differs from legislative voting.
+The ministerial Council is distinct from both similarly named bodies.
+Initiative and enforcement are different from judicial determination.
+The opinion assists but cannot bind judges.
+Jurisdiction is a better test than memorising a seat alone.
+Convention review is different from EU interpretation.
+Censure concerns collective executive accountability.
+Apply the historical law to the relevant date.
+Consider the service and communications scope before applying sector rules.
+Strict necessity remains an exception to general device permission.
+The existing-customer exception has several simultaneous conditions.
+Treat the original regime as historical.
+An old sector list cannot determine scope under the successor directive.
+Correction. Regulation 2024/1689 has been enacted. Check staged applicability.
+Historical intermediary exemptions have moved to the Digital Services Act.
+Trace historical cross-references through subsequent amendments.
+Check both competent authority and criminal justice purpose.

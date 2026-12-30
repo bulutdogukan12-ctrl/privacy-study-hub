@@ -1,0 +1,7001 @@
+[
+  {
+    "page": 1,
+    "words": 0,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 2,
+    "words": 63,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 3,
+    "words": 79,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 4,
+    "words": 116,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 5,
+    "words": 127,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "security": 1,
+      "retention": 1,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 6,
+    "words": 179,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "breach": 1,
+      "security": 5,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 7,
+    "words": 165,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "transfer": 5,
+      "employment": 1,
+      "supervision": 3
+    }
+  },
+  {
+    "page": 8,
+    "words": 125,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 9,
+    "words": 61,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transfer": 1
+    }
+  },
+  {
+    "page": 10,
+    "words": 208,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 1
+    }
+  },
+  {
+    "page": 11,
+    "words": 182,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 12,
+    "words": 290,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 13,
+    "words": 10,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 14,
+    "words": 352,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transfer": 2,
+      "security": 1,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 15,
+    "words": 123,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 16,
+    "words": 11,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 17,
+    "words": 12,
+    "section": "Front matter",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 18,
+    "words": 335,
+    "section": "1.2 Human rights law",
+    "headings": [
+      "1.1 Rationale for data protection",
+      "1.2 Human rights law"
+    ],
+    "articles": [],
+    "terms": {
+      "transfer": 1
+    }
+  },
+  {
+    "page": 19,
+    "words": 368,
+    "section": "1.2 Human rights law",
+    "headings": [],
+    "articles": [
+      "12",
+      "19",
+      "29"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 20,
+    "words": 377,
+    "section": "1.2 Human rights law",
+    "headings": [],
+    "articles": [
+      "12",
+      "8"
+    ],
+    "terms": {
+      "breach": 1,
+      "security": 2
+    }
+  },
+  {
+    "page": 21,
+    "words": 330,
+    "section": "1.3 Early laws and regulations",
+    "headings": [
+      "1.3 Early laws and regulations"
+    ],
+    "articles": [
+      "10",
+      "8"
+    ],
+    "terms": {
+      "breach": 1,
+      "security": 1
+    }
+  },
+  {
+    "page": 22,
+    "words": 369,
+    "section": "1.3 Early laws and regulations",
+    "headings": [],
+    "articles": [
+      "8"
+    ],
+    "terms": {
+      "employment": 1
+    }
+  },
+  {
+    "page": 23,
+    "words": 301,
+    "section": "1.3 Early laws and regulations",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 1
+    }
+  },
+  {
+    "page": 24,
+    "words": 172,
+    "section": "1.3 Early laws and regulations",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 3,
+      "security": 2
+    }
+  },
+  {
+    "page": 25,
+    "words": 200,
+    "section": "1.3 Early laws and regulations",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "transfer": 1
+    }
+  },
+  {
+    "page": 26,
+    "words": 330,
+    "section": "1.3 Early laws and regulations",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1
+    }
+  },
+  {
+    "page": 27,
+    "words": 264,
+    "section": "1.3 Early laws and regulations",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transfer": 1,
+      "security": 1
+    }
+  },
+  {
+    "page": 28,
+    "words": 360,
+    "section": "1.3 Early laws and regulations",
+    "headings": [],
+    "articles": [
+      "12",
+      "6"
+    ],
+    "terms": {
+      "transfer": 7,
+      "security": 1
+    }
+  },
+  {
+    "page": 29,
+    "words": 346,
+    "section": "1.4 Need for a harmonised European approach",
+    "headings": [
+      "1.4 Need for a harmonised European approach"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 30,
+    "words": 376,
+    "section": "1.4 Need for a harmonised European approach",
+    "headings": [],
+    "articles": [
+      "8"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 31,
+    "words": 361,
+    "section": "1.4 Need for a harmonised European approach",
+    "headings": [],
+    "articles": [
+      "7",
+      "8"
+    ],
+    "terms": {
+      "consent": 1,
+      "transfer": 1
+    }
+  },
+  {
+    "page": 32,
+    "words": 281,
+    "section": "1.5 Treaty of Lisbon",
+    "headings": [
+      "1.5 Treaty of Lisbon"
+    ],
+    "articles": [
+      "16",
+      "52",
+      "8"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 33,
+    "words": 383,
+    "section": "1.6 General Data Protection Regulation",
+    "headings": [
+      "1.6 General Data Protection Regulation"
+    ],
+    "articles": [],
+    "terms": {
+      "security": 1
+    }
+  },
+  {
+    "page": 34,
+    "words": 310,
+    "section": "1.6 General Data Protection Regulation",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 35,
+    "words": 256,
+    "section": "1.7 Convention 108+",
+    "headings": [
+      "1.7 Convention 108+"
+    ],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "processor": 1,
+      "breach": 1,
+      "security": 1,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 36,
+    "words": 327,
+    "section": "1.8 Related Legislation",
+    "headings": [
+      "1.8 Related Legislation"
+    ],
+    "articles": [],
+    "terms": {
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 37,
+    "words": 313,
+    "section": "1.9 Brexit",
+    "headings": [
+      "1.9 Brexit"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 38,
+    "words": 348,
+    "section": "1.9 Brexit",
+    "headings": [],
+    "articles": [
+      "46"
+    ],
+    "terms": {
+      "transfer": 2,
+      "adequacy": 4
+    }
+  },
+  {
+    "page": 39,
+    "words": 283,
+    "section": "1.9 Brexit",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transfer": 4,
+      "adequacy": 3
+    }
+  },
+  {
+    "page": 40,
+    "words": 271,
+    "section": "1.9 Brexit",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 41,
+    "words": 278,
+    "section": "1.9 Brexit",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 42,
+    "words": 292,
+    "section": "1.9 Brexit",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transfer": 2,
+      "retention": 1
+    }
+  },
+  {
+    "page": 43,
+    "words": 326,
+    "section": "1.9 Brexit",
+    "headings": [],
+    "articles": [
+      "1",
+      "35"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 44,
+    "words": 399,
+    "section": "1.9 Brexit",
+    "headings": [],
+    "articles": [
+      "2",
+      "5",
+      "6",
+      "88",
+      "89",
+      "9"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 45,
+    "words": 309,
+    "section": "1.9 Brexit",
+    "headings": [],
+    "articles": [
+      "10",
+      "6",
+      "7",
+      "8",
+      "95"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 46,
+    "words": 33,
+    "section": "2.1 Background",
+    "headings": [
+      "2.1 Background"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 47,
+    "words": 282,
+    "section": "2.1 Background",
+    "headings": [],
+    "articles": [
+      "13"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 48,
+    "words": 378,
+    "section": "2.1 Background",
+    "headings": [],
+    "articles": [
+      "41",
+      "7",
+      "8"
+    ],
+    "terms": {
+      "consent": 1
+    }
+  },
+  {
+    "page": 49,
+    "words": 331,
+    "section": "2.2 European Parliament",
+    "headings": [
+      "2.2 European Parliament"
+    ],
+    "articles": [
+      "9"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 50,
+    "words": 281,
+    "section": "2.2 European Parliament",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 3
+    }
+  },
+  {
+    "page": 51,
+    "words": 342,
+    "section": "2.2 European Parliament",
+    "headings": [],
+    "articles": [
+      "9"
+    ],
+    "terms": {
+      "consent": 1
+    }
+  },
+  {
+    "page": 52,
+    "words": 339,
+    "section": "2.3 European Council",
+    "headings": [
+      "2.3 European Council"
+    ],
+    "articles": [],
+    "terms": {
+      "consent": 1
+    }
+  },
+  {
+    "page": 53,
+    "words": 358,
+    "section": "2.4 Council of the European Union",
+    "headings": [
+      "2.4 Council of the European Union"
+    ],
+    "articles": [
+      "9"
+    ],
+    "terms": {
+      "transparency": 1
+    }
+  },
+  {
+    "page": 54,
+    "words": 372,
+    "section": "2.4 Council of the European Union",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 1,
+      "employment": 1
+    }
+  },
+  {
+    "page": 55,
+    "words": 365,
+    "section": "2.5 European Commission",
+    "headings": [
+      "2.5 European Commission"
+    ],
+    "articles": [
+      "1",
+      "226",
+      "9"
+    ],
+    "terms": {
+      "security": 1,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 56,
+    "words": 331,
+    "section": "2.6 Court of Justice of the European Union",
+    "headings": [
+      "2.6 Court of Justice of the European Union"
+    ],
+    "articles": [
+      "230"
+    ],
+    "terms": {
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 57,
+    "words": 352,
+    "section": "2.6 Court of Justice of the European Union",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 58,
+    "words": 183,
+    "section": "2.6 Court of Justice of the European Union",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 59,
+    "words": 363,
+    "section": "2.6 Court of Justice of the European Union",
+    "headings": [],
+    "articles": [
+      "7"
+    ],
+    "terms": {
+      "controller": 2,
+      "processor": 1,
+      "transfer": 5,
+      "retention": 3
+    }
+  },
+  {
+    "page": 60,
+    "words": 387,
+    "section": "2.7 European Court of Human Rights",
+    "headings": [
+      "2.7 European Court of Human Rights"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 61,
+    "words": 403,
+    "section": "2.7 European Court of Human Rights",
+    "headings": [],
+    "articles": [
+      "8"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 62,
+    "words": 429,
+    "section": "2.7 European Court of Human Rights",
+    "headings": [],
+    "articles": [
+      "8"
+    ],
+    "terms": {
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 63,
+    "words": 466,
+    "section": "2.7 European Court of Human Rights",
+    "headings": [],
+    "articles": [
+      "1",
+      "16",
+      "2",
+      "51",
+      "9"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 64,
+    "words": 435,
+    "section": "2.7 European Court of Human Rights",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "breach": 1
+    }
+  },
+  {
+    "page": 65,
+    "words": 25,
+    "section": "3.1 Background",
+    "headings": [
+      "3.1 Background"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 66,
+    "words": 348,
+    "section": "3.2 Council of Europe Convention",
+    "headings": [
+      "3.2 Council of Europe Convention"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 67,
+    "words": 289,
+    "section": "3.2 Council of Europe Convention",
+    "headings": [],
+    "articles": [
+      "12",
+      "13",
+      "4"
+    ],
+    "terms": {
+      "security": 1
+    }
+  },
+  {
+    "page": 68,
+    "words": 373,
+    "section": "3.3 Data Protection Directive",
+    "headings": [
+      "3.3 Data Protection Directive"
+    ],
+    "articles": [
+      "1"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 69,
+    "words": 295,
+    "section": "3.3 Data Protection Directive",
+    "headings": [],
+    "articles": [
+      "18"
+    ],
+    "terms": {
+      "transfer": 1,
+      "adequacy": 1,
+      "liability": 1
+    }
+  },
+  {
+    "page": 70,
+    "words": 296,
+    "section": "3.3 Data Protection Directive",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "transfer": 2
+    }
+  },
+  {
+    "page": 71,
+    "words": 377,
+    "section": "3.3 Data Protection Directive",
+    "headings": [],
+    "articles": [
+      "29",
+      "30"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 72,
+    "words": 338,
+    "section": "3.3 Data Protection Directive",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "transfer": 2
+    }
+  },
+  {
+    "page": 73,
+    "words": 343,
+    "section": "3.3 Data Protection Directive",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transfer": 1
+    }
+  },
+  {
+    "page": 74,
+    "words": 232,
+    "section": "3.4 General Data Protection Regulation",
+    "headings": [
+      "3.4 General Data Protection Regulation"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "transfer": 1,
+      "liability": 1
+    }
+  },
+  {
+    "page": 75,
+    "words": 358,
+    "section": "3.4 General Data Protection Regulation",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 2,
+      "controller": 2,
+      "processor": 2,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 76,
+    "words": 288,
+    "section": "3.4 General Data Protection Regulation",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 5,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 77,
+    "words": 263,
+    "section": "3.4 General Data Protection Regulation",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 3,
+      "processor": 3,
+      "retention": 1
+    }
+  },
+  {
+    "page": 78,
+    "words": 347,
+    "section": "3.4 General Data Protection Regulation",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 6,
+      "processor": 6,
+      "breach": 2,
+      "transfer": 6,
+      "security": 2
+    }
+  },
+  {
+    "page": 79,
+    "words": 282,
+    "section": "3.5 Law Enforcement Directive",
+    "headings": [
+      "3.5 Law Enforcement Directive"
+    ],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 1,
+      "processor": 1,
+      "breach": 2,
+      "transfer": 1
+    }
+  },
+  {
+    "page": 80,
+    "words": 286,
+    "section": "3.6 Privacy and Electronic Communications",
+    "headings": [
+      "3.6 Privacy and Electronic Communications"
+    ],
+    "articles": [],
+    "terms": {
+      "transfer": 1,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 81,
+    "words": 361,
+    "section": "3.6 Privacy and Electronic Communications",
+    "headings": [],
+    "articles": [
+      "1"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 82,
+    "words": 326,
+    "section": "3.6 Privacy and Electronic Communications",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 3,
+      "breach": 1,
+      "security": 3
+    }
+  },
+  {
+    "page": 83,
+    "words": 357,
+    "section": "3.6 Privacy and Electronic Communications",
+    "headings": [],
+    "articles": [
+      "13",
+      "5"
+    ],
+    "terms": {
+      "consent": 1,
+      "breach": 2
+    }
+  },
+  {
+    "page": 84,
+    "words": 342,
+    "section": "3.6 Privacy and Electronic Communications",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 5
+    }
+  },
+  {
+    "page": 85,
+    "words": 347,
+    "section": "3.6 Privacy and Electronic Communications",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 9
+    }
+  },
+  {
+    "page": 86,
+    "words": 332,
+    "section": "3.6 Privacy and Electronic Communications",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "breach": 2
+    }
+  },
+  {
+    "page": 87,
+    "words": 331,
+    "section": "3.7 Directive on security of network and",
+    "headings": [
+      "3.7 Directive on security of network and"
+    ],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "security": 6,
+      "retention": 1
+    }
+  },
+  {
+    "page": 88,
+    "words": 353,
+    "section": "3.7 Directive on security of network and",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 3
+    }
+  },
+  {
+    "page": 89,
+    "words": 355,
+    "section": "3.9 Data Retention Directive",
+    "headings": [
+      "3.8 Proposal for EU-wide Artificial Intelligence",
+      "3.9 Data Retention Directive"
+    ],
+    "articles": [],
+    "terms": {
+      "security": 1,
+      "retention": 6
+    }
+  },
+  {
+    "page": 90,
+    "words": 375,
+    "section": "3.10 Impact on member states",
+    "headings": [
+      "3.10 Impact on member states"
+    ],
+    "articles": [
+      "15",
+      "5"
+    ],
+    "terms": {
+      "retention": 3
+    }
+  },
+  {
+    "page": 91,
+    "words": 373,
+    "section": "3.10 Impact on member states",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transfer": 1,
+      "retention": 1
+    }
+  },
+  {
+    "page": 92,
+    "words": 428,
+    "section": "3.10 Impact on member states",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 2
+    }
+  },
+  {
+    "page": 93,
+    "words": 493,
+    "section": "3.10 Impact on member states",
+    "headings": [],
+    "articles": [
+      "12"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 94,
+    "words": 515,
+    "section": "3.10 Impact on member states",
+    "headings": [],
+    "articles": [
+      "1",
+      "14",
+      "4"
+    ],
+    "terms": {
+      "breach": 1,
+      "security": 1
+    }
+  },
+  {
+    "page": 95,
+    "words": 362,
+    "section": "3.10 Impact on member states",
+    "headings": [],
+    "articles": [
+      "6"
+    ],
+    "terms": {
+      "controller": 2
+    }
+  },
+  {
+    "page": 96,
+    "words": 13,
+    "section": "3.10 Impact on member states",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 97,
+    "words": 35,
+    "section": "4.1 Introduction",
+    "headings": [
+      "4.1 Introduction"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 98,
+    "words": 379,
+    "section": "4.2 Personal data",
+    "headings": [
+      "4.2 Personal data"
+    ],
+    "articles": [
+      "29"
+    ],
+    "terms": {
+      "controller": 2,
+      "processor": 2,
+      "breach": 1
+    }
+  },
+  {
+    "page": 99,
+    "words": 319,
+    "section": "4.2 Personal data",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "employment": 1
+    }
+  },
+  {
+    "page": 100,
+    "words": 390,
+    "section": "4.2 Personal data",
+    "headings": [],
+    "articles": [
+      "2"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 101,
+    "words": 429,
+    "section": "4.2 Personal data",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1
+    }
+  },
+  {
+    "page": 102,
+    "words": 417,
+    "section": "4.2 Personal data",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 3
+    }
+  },
+  {
+    "page": 103,
+    "words": 382,
+    "section": "4.2 Personal data",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transfer": 1
+    }
+  },
+  {
+    "page": 104,
+    "words": 442,
+    "section": "4.2 Personal data",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 105,
+    "words": 379,
+    "section": "4.3 Sensitive personal data",
+    "headings": [
+      "4.3 Sensitive personal data"
+    ],
+    "articles": [
+      "3"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 106,
+    "words": 341,
+    "section": "4.4 Controller and processor",
+    "headings": [
+      "4.4 Controller and processor"
+    ],
+    "articles": [
+      "9"
+    ],
+    "terms": {
+      "controller": 2,
+      "processor": 2
+    }
+  },
+  {
+    "page": 107,
+    "words": 405,
+    "section": "4.4 Controller and processor",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 15,
+      "processor": 3,
+      "breach": 2,
+      "transfer": 1,
+      "security": 2,
+      "liability": 2
+    }
+  },
+  {
+    "page": 108,
+    "words": 316,
+    "section": "4.4 Controller and processor",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 8,
+      "processor": 1
+    }
+  },
+  {
+    "page": 109,
+    "words": 385,
+    "section": "4.4 Controller and processor",
+    "headings": [],
+    "articles": [
+      "28"
+    ],
+    "terms": {
+      "controller": 11,
+      "processor": 2
+    }
+  },
+  {
+    "page": 110,
+    "words": 402,
+    "section": "4.4 Controller and processor",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 5,
+      "processor": 1,
+      "employment": 1
+    }
+  },
+  {
+    "page": 111,
+    "words": 438,
+    "section": "4.4 Controller and processor",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 6,
+      "processor": 2
+    }
+  },
+  {
+    "page": 112,
+    "words": 419,
+    "section": "4.4 Controller and processor",
+    "headings": [],
+    "articles": [
+      "24",
+      "28",
+      "32"
+    ],
+    "terms": {
+      "controller": 9,
+      "processor": 3,
+      "security": 1
+    }
+  },
+  {
+    "page": 113,
+    "words": 354,
+    "section": "4.4 Controller and processor",
+    "headings": [],
+    "articles": [
+      "26"
+    ],
+    "terms": {
+      "controller": 10
+    }
+  },
+  {
+    "page": 114,
+    "words": 417,
+    "section": "4.4 Controller and processor",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 4
+    }
+  },
+  {
+    "page": 115,
+    "words": 414,
+    "section": "4.4 Controller and processor",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 11,
+      "processor": 1,
+      "retention": 1
+    }
+  },
+  {
+    "page": 116,
+    "words": 393,
+    "section": "4.4 Controller and processor",
+    "headings": [],
+    "articles": [
+      "29"
+    ],
+    "terms": {
+      "controller": 8,
+      "processor": 14
+    }
+  },
+  {
+    "page": 117,
+    "words": 433,
+    "section": "4.4 Controller and processor",
+    "headings": [],
+    "articles": [
+      "28"
+    ],
+    "terms": {
+      "controller": 9,
+      "processor": 9,
+      "breach": 1,
+      "transfer": 1,
+      "security": 1,
+      "liability": 1
+    }
+  },
+  {
+    "page": 118,
+    "words": 330,
+    "section": "4.4 Controller and processor",
+    "headings": [],
+    "articles": [
+      "28",
+      "32"
+    ],
+    "terms": {
+      "controller": 12,
+      "processor": 7,
+      "breach": 1,
+      "transfer": 1,
+      "security": 2,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 119,
+    "words": 304,
+    "section": "4.4 Controller and processor",
+    "headings": [],
+    "articles": [
+      "28",
+      "32"
+    ],
+    "terms": {
+      "controller": 7,
+      "processor": 12,
+      "security": 2
+    }
+  },
+  {
+    "page": 120,
+    "words": 287,
+    "section": "4.4 Controller and processor",
+    "headings": [],
+    "articles": [
+      "13",
+      "26",
+      "5"
+    ],
+    "terms": {
+      "controller": 13,
+      "processor": 3,
+      "breach": 2,
+      "transfer": 1,
+      "security": 2,
+      "retention": 1
+    }
+  },
+  {
+    "page": 121,
+    "words": 377,
+    "section": "4.5 Processing",
+    "headings": [
+      "4.5 Processing"
+    ],
+    "articles": [
+      "13",
+      "2"
+    ],
+    "terms": {
+      "controller": 8
+    }
+  },
+  {
+    "page": 122,
+    "words": 351,
+    "section": "4.7 Conclusion",
+    "headings": [
+      "4.6 Data subject",
+      "4.7 Conclusion"
+    ],
+    "articles": [
+      "2",
+      "29",
+      "4"
+    ],
+    "terms": {
+      "controller": 1,
+      "processor": 1
+    }
+  },
+  {
+    "page": 123,
+    "words": 291,
+    "section": "4.7 Conclusion",
+    "headings": [],
+    "articles": [
+      "26",
+      "28",
+      "29",
+      "4",
+      "6",
+      "9"
+    ],
+    "terms": {
+      "consent": 1,
+      "controller": 2,
+      "processor": 1,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 124,
+    "words": 19,
+    "section": "4.7 Conclusion",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 125,
+    "words": 237,
+    "section": "5.2 Territorial scope",
+    "headings": [
+      "5.1 Introduction",
+      "5.2 Territorial scope"
+    ],
+    "articles": [
+      "3"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 126,
+    "words": 358,
+    "section": "5.2 Territorial scope",
+    "headings": [],
+    "articles": [
+      "3"
+    ],
+    "terms": {
+      "controller": 2,
+      "processor": 2
+    }
+  },
+  {
+    "page": 127,
+    "words": 374,
+    "section": "5.2 Territorial scope",
+    "headings": [],
+    "articles": [
+      "4"
+    ],
+    "terms": {
+      "controller": 5,
+      "processor": 5
+    }
+  },
+  {
+    "page": 128,
+    "words": 403,
+    "section": "5.2 Territorial scope",
+    "headings": [],
+    "articles": [
+      "29",
+      "3"
+    ],
+    "terms": {
+      "controller": 1
+    }
+  },
+  {
+    "page": 129,
+    "words": 352,
+    "section": "5.2 Territorial scope",
+    "headings": [],
+    "articles": [
+      "3"
+    ],
+    "terms": {
+      "controller": 6,
+      "processor": 5,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 130,
+    "words": 334,
+    "section": "5.2 Territorial scope",
+    "headings": [],
+    "articles": [
+      "3"
+    ],
+    "terms": {
+      "controller": 2,
+      "processor": 1
+    }
+  },
+  {
+    "page": 131,
+    "words": 355,
+    "section": "5.2 Territorial scope",
+    "headings": [],
+    "articles": [
+      "3"
+    ],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "monitoring": 3
+    }
+  },
+  {
+    "page": 132,
+    "words": 295,
+    "section": "5.2 Territorial scope",
+    "headings": [],
+    "articles": [
+      "3"
+    ],
+    "terms": {
+      "controller": 6,
+      "processor": 5,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 133,
+    "words": 329,
+    "section": "5.3 Material scope of regulation",
+    "headings": [
+      "5.3 Material scope of regulation"
+    ],
+    "articles": [
+      "2"
+    ],
+    "terms": {
+      "controller": 2,
+      "processor": 2,
+      "security": 4,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 134,
+    "words": 376,
+    "section": "5.3 Material scope of regulation",
+    "headings": [],
+    "articles": [
+      "2",
+      "3"
+    ],
+    "terms": {
+      "security": 2
+    }
+  },
+  {
+    "page": 135,
+    "words": 364,
+    "section": "5.3 Material scope of regulation",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "processor": 3,
+      "transfer": 2,
+      "security": 3
+    }
+  },
+  {
+    "page": 136,
+    "words": 352,
+    "section": "5.3 Material scope of regulation",
+    "headings": [],
+    "articles": [
+      "2",
+      "95"
+    ],
+    "terms": {
+      "consent": 3,
+      "transfer": 4,
+      "security": 3
+    }
+  },
+  {
+    "page": 137,
+    "words": 352,
+    "section": "5.3 Material scope of regulation",
+    "headings": [],
+    "articles": [
+      "1"
+    ],
+    "terms": {
+      "liability": 3
+    }
+  },
+  {
+    "page": 138,
+    "words": 399,
+    "section": "5.4 Conclusion",
+    "headings": [
+      "5.4 Conclusion"
+    ],
+    "articles": [
+      "29",
+      "3"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 139,
+    "words": 276,
+    "section": "5.4 Conclusion",
+    "headings": [],
+    "articles": [
+      "3",
+      "9",
+      "94"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 140,
+    "words": 35,
+    "section": "6.1 Introduction",
+    "headings": [
+      "6.1 Introduction"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 141,
+    "words": 258,
+    "section": "6.2 Law fulness, fairness, and transparency",
+    "headings": [
+      "6.2 Law fulness, fairness, and transparency"
+    ],
+    "articles": [
+      "5"
+    ],
+    "terms": {
+      "controller": 2,
+      "transparency": 2,
+      "employment": 1
+    }
+  },
+  {
+    "page": 142,
+    "words": 378,
+    "section": "6.2 Law fulness, fairness, and transparency",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 2,
+      "controller": 3
+    }
+  },
+  {
+    "page": 143,
+    "words": 399,
+    "section": "6.2 Law fulness, fairness, and transparency",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1
+    }
+  },
+  {
+    "page": 144,
+    "words": 331,
+    "section": "6.2 Law fulness, fairness, and transparency",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 6,
+      "transparency": 3
+    }
+  },
+  {
+    "page": 145,
+    "words": 320,
+    "section": "6.3 Purpose limitation",
+    "headings": [
+      "6.3 Purpose limitation"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 2
+    }
+  },
+  {
+    "page": 146,
+    "words": 316,
+    "section": "6.3 Purpose limitation",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 6
+    }
+  },
+  {
+    "page": 147,
+    "words": 332,
+    "section": "6.3 Purpose limitation",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 4
+    }
+  },
+  {
+    "page": 148,
+    "words": 308,
+    "section": "6.4 Data minimisation",
+    "headings": [
+      "6.4 Data minimisation"
+    ],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 6
+    }
+  },
+  {
+    "page": 149,
+    "words": 385,
+    "section": "6.4 Data minimisation",
+    "headings": [],
+    "articles": [
+      "29"
+    ],
+    "terms": {
+      "controller": 3,
+      "breach": 1,
+      "adequacy": 2
+    }
+  },
+  {
+    "page": 150,
+    "words": 356,
+    "section": "6.5 Accuracy",
+    "headings": [
+      "6.5 Accuracy"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 7
+    }
+  },
+  {
+    "page": 151,
+    "words": 391,
+    "section": "6.6 Storage limitation",
+    "headings": [
+      "6.6 Storage limitation"
+    ],
+    "articles": [
+      "5"
+    ],
+    "terms": {
+      "consent": 1,
+      "controller": 6,
+      "retention": 1,
+      "employment": 2
+    }
+  },
+  {
+    "page": 152,
+    "words": 388,
+    "section": "6.6 Storage limitation",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 7,
+      "retention": 8
+    }
+  },
+  {
+    "page": 153,
+    "words": 319,
+    "section": "6.8 Conclusion",
+    "headings": [
+      "6.7 Integrity and confidentiality",
+      "6.8 Conclusion"
+    ],
+    "articles": [
+      "5"
+    ],
+    "terms": {
+      "controller": 3,
+      "breach": 1,
+      "security": 6,
+      "retention": 1
+    }
+  },
+  {
+    "page": 154,
+    "words": 542,
+    "section": "6.8 Conclusion",
+    "headings": [],
+    "articles": [
+      "12",
+      "4",
+      "5",
+      "6"
+    ],
+    "terms": {
+      "controller": 3,
+      "security": 1,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 155,
+    "words": 536,
+    "section": "6.8 Conclusion",
+    "headings": [],
+    "articles": [
+      "12",
+      "13",
+      "14",
+      "29",
+      "5",
+      "6",
+      "85"
+    ],
+    "terms": {
+      "transparency": 3
+    }
+  },
+  {
+    "page": 156,
+    "words": 544,
+    "section": "6.8 Conclusion",
+    "headings": [],
+    "articles": [
+      "29",
+      "30",
+      "4"
+    ],
+    "terms": {
+      "controller": 2,
+      "security": 1
+    }
+  },
+  {
+    "page": 157,
+    "words": 53,
+    "section": "6.8 Conclusion",
+    "headings": [],
+    "articles": [
+      "89"
+    ],
+    "terms": {
+      "security": 1
+    }
+  },
+  {
+    "page": 158,
+    "words": 35,
+    "section": "7.1 Background",
+    "headings": [
+      "7.1 Background"
+    ],
+    "articles": [
+      "6"
+    ],
+    "terms": {
+      "controller": 1
+    }
+  },
+  {
+    "page": 159,
+    "words": 386,
+    "section": "7.2 Processing personal data",
+    "headings": [
+      "7.2 Processing personal data"
+    ],
+    "articles": [
+      "6",
+      "7",
+      "8"
+    ],
+    "terms": {
+      "consent": 13,
+      "controller": 3
+    }
+  },
+  {
+    "page": 160,
+    "words": 346,
+    "section": "7.2 Processing personal data",
+    "headings": [],
+    "articles": [
+      "29",
+      "7"
+    ],
+    "terms": {
+      "consent": 17,
+      "controller": 3
+    }
+  },
+  {
+    "page": 161,
+    "words": 392,
+    "section": "7.2 Processing personal data",
+    "headings": [],
+    "articles": [
+      "7"
+    ],
+    "terms": {
+      "consent": 15,
+      "controller": 3
+    }
+  },
+  {
+    "page": 162,
+    "words": 419,
+    "section": "7.2 Processing personal data",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 27,
+      "controller": 7
+    }
+  },
+  {
+    "page": 163,
+    "words": 327,
+    "section": "7.2 Processing personal data",
+    "headings": [],
+    "articles": [
+      "13"
+    ],
+    "terms": {
+      "consent": 10,
+      "controller": 3
+    }
+  },
+  {
+    "page": 164,
+    "words": 368,
+    "section": "7.2 Processing personal data",
+    "headings": [],
+    "articles": [
+      "22"
+    ],
+    "terms": {
+      "consent": 19,
+      "controller": 6,
+      "processor": 1,
+      "transfer": 2,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 165,
+    "words": 436,
+    "section": "7.2 Processing personal data",
+    "headings": [],
+    "articles": [
+      "49",
+      "6",
+      "9"
+    ],
+    "terms": {
+      "consent": 18,
+      "controller": 6,
+      "transfer": 1,
+      "objection": 1
+    }
+  },
+  {
+    "page": 166,
+    "words": 364,
+    "section": "7.2 Processing personal data",
+    "headings": [],
+    "articles": [
+      "8"
+    ],
+    "terms": {
+      "consent": 19,
+      "controller": 5
+    }
+  },
+  {
+    "page": 167,
+    "words": 370,
+    "section": "7.2 Processing personal data",
+    "headings": [],
+    "articles": [
+      "6"
+    ],
+    "terms": {
+      "consent": 4,
+      "controller": 7
+    }
+  },
+  {
+    "page": 168,
+    "words": 374,
+    "section": "7.2 Processing personal data",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 9,
+      "security": 1
+    }
+  },
+  {
+    "page": 169,
+    "words": 326,
+    "section": "7.2 Processing personal data",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 8,
+      "objection": 1
+    }
+  },
+  {
+    "page": 170,
+    "words": 420,
+    "section": "7.2 Processing personal data",
+    "headings": [],
+    "articles": [
+      "7"
+    ],
+    "terms": {
+      "controller": 9,
+      "security": 1
+    }
+  },
+  {
+    "page": 171,
+    "words": 415,
+    "section": "7.2 Processing personal data",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 6,
+      "objection": 1,
+      "employment": 1
+    }
+  },
+  {
+    "page": 172,
+    "words": 372,
+    "section": "7.3 Processing sensitive data",
+    "headings": [
+      "7.3 Processing sensitive data"
+    ],
+    "articles": [
+      "9"
+    ],
+    "terms": {
+      "controller": 7
+    }
+  },
+  {
+    "page": 173,
+    "words": 424,
+    "section": "7.3 Processing sensitive data",
+    "headings": [],
+    "articles": [
+      "10",
+      "9"
+    ],
+    "terms": {
+      "controller": 4,
+      "breach": 1,
+      "security": 1
+    }
+  },
+  {
+    "page": 174,
+    "words": 404,
+    "section": "7.3 Processing sensitive data",
+    "headings": [],
+    "articles": [
+      "6",
+      "9"
+    ],
+    "terms": {
+      "consent": 13,
+      "controller": 3
+    }
+  },
+  {
+    "page": 175,
+    "words": 368,
+    "section": "7.3 Processing sensitive data",
+    "headings": [],
+    "articles": [
+      "13",
+      "14"
+    ],
+    "terms": {
+      "consent": 13,
+      "controller": 4,
+      "security": 1,
+      "employment": 1
+    }
+  },
+  {
+    "page": 176,
+    "words": 323,
+    "section": "7.3 Processing sensitive data",
+    "headings": [],
+    "articles": [
+      "6",
+      "9"
+    ],
+    "terms": {
+      "consent": 5,
+      "controller": 4,
+      "security": 1,
+      "employment": 4
+    }
+  },
+  {
+    "page": 177,
+    "words": 351,
+    "section": "7.3 Processing sensitive data",
+    "headings": [],
+    "articles": [
+      "91"
+    ],
+    "terms": {
+      "consent": 2,
+      "controller": 2,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 178,
+    "words": 388,
+    "section": "7.3 Processing sensitive data",
+    "headings": [],
+    "articles": [
+      "5"
+    ],
+    "terms": {
+      "controller": 2
+    }
+  },
+  {
+    "page": 179,
+    "words": 363,
+    "section": "7.3 Processing sensitive data",
+    "headings": [],
+    "articles": [
+      "5",
+      "9"
+    ],
+    "terms": {
+      "retention": 1
+    }
+  },
+  {
+    "page": 180,
+    "words": 386,
+    "section": "7.3 Processing sensitive data",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 2,
+      "controller": 1
+    }
+  },
+  {
+    "page": 181,
+    "words": 362,
+    "section": "7.3 Processing sensitive data",
+    "headings": [],
+    "articles": [
+      "8",
+      "89",
+      "9"
+    ],
+    "terms": {
+      "controller": 1,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 182,
+    "words": 319,
+    "section": "7.4 Data on criminal convictions and oences,",
+    "headings": [
+      "7.4 Data on criminal convictions and oences,"
+    ],
+    "articles": [
+      "10",
+      "6",
+      "89",
+      "9"
+    ],
+    "terms": {
+      "controller": 2,
+      "security": 2
+    }
+  },
+  {
+    "page": 183,
+    "words": 360,
+    "section": "7.6 Conclusion",
+    "headings": [
+      "7.5 Processing w hich does not require",
+      "7.6 Conclusion"
+    ],
+    "articles": [
+      "11",
+      "4"
+    ],
+    "terms": {
+      "controller": 5
+    }
+  },
+  {
+    "page": 184,
+    "words": 194,
+    "section": "7.6 Conclusion",
+    "headings": [],
+    "articles": [
+      "11",
+      "21",
+      "29",
+      "8",
+      "9"
+    ],
+    "terms": {
+      "consent": 5
+    }
+  },
+  {
+    "page": 185,
+    "words": 38,
+    "section": "8.1 Transparency principle",
+    "headings": [
+      "8.1 Transparency principle"
+    ],
+    "articles": [],
+    "terms": {
+      "transparency": 1
+    }
+  },
+  {
+    "page": 186,
+    "words": 405,
+    "section": "8.1 Transparency principle",
+    "headings": [],
+    "articles": [
+      "6"
+    ],
+    "terms": {
+      "consent": 8,
+      "controller": 3,
+      "breach": 1,
+      "transparency": 5
+    }
+  },
+  {
+    "page": 187,
+    "words": 385,
+    "section": "8.1 Transparency principle",
+    "headings": [],
+    "articles": [
+      "13"
+    ],
+    "terms": {
+      "controller": 6,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 188,
+    "words": 288,
+    "section": "8.1 Transparency principle",
+    "headings": [],
+    "articles": [
+      "13",
+      "46",
+      "49"
+    ],
+    "terms": {
+      "controller": 8,
+      "transfer": 4,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 189,
+    "words": 321,
+    "section": "8.1 Transparency principle",
+    "headings": [],
+    "articles": [
+      "13",
+      "22",
+      "6",
+      "9"
+    ],
+    "terms": {
+      "consent": 4,
+      "controller": 3,
+      "retention": 1
+    }
+  },
+  {
+    "page": 190,
+    "words": 367,
+    "section": "8.1 Transparency principle",
+    "headings": [],
+    "articles": [
+      "13",
+      "29"
+    ],
+    "terms": {
+      "controller": 3
+    }
+  },
+  {
+    "page": 191,
+    "words": 335,
+    "section": "8.1 Transparency principle",
+    "headings": [],
+    "articles": [
+      "13",
+      "14"
+    ],
+    "terms": {
+      "controller": 3
+    }
+  },
+  {
+    "page": 192,
+    "words": 312,
+    "section": "8.1 Transparency principle",
+    "headings": [],
+    "articles": [
+      "13",
+      "15",
+      "6"
+    ],
+    "terms": {
+      "controller": 8,
+      "transfer": 3
+    }
+  },
+  {
+    "page": 193,
+    "words": 298,
+    "section": "8.1 Transparency principle",
+    "headings": [],
+    "articles": [
+      "13",
+      "14",
+      "49",
+      "6"
+    ],
+    "terms": {
+      "consent": 2,
+      "controller": 5,
+      "breach": 1,
+      "transfer": 3,
+      "adequacy": 1,
+      "liability": 1
+    }
+  },
+  {
+    "page": 194,
+    "words": 320,
+    "section": "8.1 Transparency principle",
+    "headings": [],
+    "articles": [
+      "13",
+      "14",
+      "21"
+    ],
+    "terms": {
+      "controller": 5,
+      "breach": 2
+    }
+  },
+  {
+    "page": 195,
+    "words": 396,
+    "section": "8.1 Transparency principle",
+    "headings": [],
+    "articles": [
+      "12",
+      "13",
+      "7"
+    ],
+    "terms": {
+      "consent": 2,
+      "controller": 2
+    }
+  },
+  {
+    "page": 196,
+    "words": 364,
+    "section": "8.1 Transparency principle",
+    "headings": [],
+    "articles": [
+      "13"
+    ],
+    "terms": {
+      "consent": 3,
+      "controller": 2
+    }
+  },
+  {
+    "page": 197,
+    "words": 311,
+    "section": "8.2 Exemptions to the obligation to provide",
+    "headings": [
+      "8.2 Exemptions to the obligation to provide"
+    ],
+    "articles": [
+      "13",
+      "14"
+    ],
+    "terms": {
+      "controller": 3,
+      "transparency": 3,
+      "employment": 1
+    }
+  },
+  {
+    "page": 198,
+    "words": 334,
+    "section": "8.2 Exemptions to the obligation to provide",
+    "headings": [],
+    "articles": [
+      "14",
+      "89"
+    ],
+    "terms": {
+      "controller": 3
+    }
+  },
+  {
+    "page": 199,
+    "words": 357,
+    "section": "8.2 Exemptions to the obligation to provide",
+    "headings": [],
+    "articles": [
+      "13",
+      "14"
+    ],
+    "terms": {
+      "controller": 7
+    }
+  },
+  {
+    "page": 200,
+    "words": 376,
+    "section": "8.2 Exemptions to the obligation to provide",
+    "headings": [],
+    "articles": [
+      "12",
+      "13",
+      "14",
+      "23",
+      "34"
+    ],
+    "terms": {
+      "controller": 5,
+      "processor": 1,
+      "security": 2,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 201,
+    "words": 352,
+    "section": "8.2 Exemptions to the obligation to provide",
+    "headings": [],
+    "articles": [
+      "13",
+      "23"
+    ],
+    "terms": {
+      "controller": 1,
+      "breach": 1,
+      "security": 3,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 202,
+    "words": 299,
+    "section": "8.3 Requirements of the ePrivacy Directive",
+    "headings": [
+      "8.3 Requirements of the ePrivacy Directive"
+    ],
+    "articles": [
+      "5"
+    ],
+    "terms": {
+      "consent": 6
+    }
+  },
+  {
+    "page": 203,
+    "words": 378,
+    "section": "8.4 Fair processing notices",
+    "headings": [
+      "8.4 Fair processing notices"
+    ],
+    "articles": [
+      "13",
+      "21"
+    ],
+    "terms": {
+      "controller": 7,
+      "transparency": 2
+    }
+  },
+  {
+    "page": 204,
+    "words": 331,
+    "section": "8.4 Fair processing notices",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 5
+    }
+  },
+  {
+    "page": 205,
+    "words": 320,
+    "section": "8.4 Fair processing notices",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 3,
+      "retention": 1
+    }
+  },
+  {
+    "page": 206,
+    "words": 301,
+    "section": "8.4 Fair processing notices",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1
+    }
+  },
+  {
+    "page": 207,
+    "words": 373,
+    "section": "8.4 Fair processing notices",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 2
+    }
+  },
+  {
+    "page": 208,
+    "words": 325,
+    "section": "8.4 Fair processing notices",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 3,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 209,
+    "words": 370,
+    "section": "8.5 Conclusion",
+    "headings": [
+      "8.5 Conclusion"
+    ],
+    "articles": [
+      "13",
+      "5"
+    ],
+    "terms": {
+      "consent": 1,
+      "controller": 1,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 210,
+    "words": 399,
+    "section": "8.5 Conclusion",
+    "headings": [],
+    "articles": [
+      "10",
+      "12",
+      "13",
+      "15",
+      "18",
+      "21",
+      "26",
+      "29",
+      "34",
+      "4",
+      "47",
+      "49",
+      "7"
+    ],
+    "terms": {
+      "transparency": 1
+    }
+  },
+  {
+    "page": 211,
+    "words": 388,
+    "section": "8.5 Conclusion",
+    "headings": [],
+    "articles": [
+      "13",
+      "14",
+      "21",
+      "23",
+      "29",
+      "40",
+      "7",
+      "85",
+      "88"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 212,
+    "words": 474,
+    "section": "8.5 Conclusion",
+    "headings": [],
+    "articles": [
+      "12",
+      "29"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 213,
+    "words": 28,
+    "section": "9.1 Background",
+    "headings": [
+      "9.1 Background"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 214,
+    "words": 299,
+    "section": "9.2 Modalities \u2013 to w hom, how, and w hen",
+    "headings": [
+      "9.2 Modalities \u2013 to w hom, how, and w hen"
+    ],
+    "articles": [
+      "12",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22"
+    ],
+    "terms": {
+      "controller": 5
+    }
+  },
+  {
+    "page": 215,
+    "words": 328,
+    "section": "9.3 General necessity of transparent",
+    "headings": [
+      "9.3 General necessity of transparent"
+    ],
+    "articles": [
+      "12"
+    ],
+    "terms": {
+      "controller": 2,
+      "security": 1,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 216,
+    "words": 325,
+    "section": "9.5 Right of access",
+    "headings": [
+      "9.4 Right to information (about personal data",
+      "9.5 Right of access"
+    ],
+    "articles": [
+      "13",
+      "14",
+      "15"
+    ],
+    "terms": {
+      "controller": 4
+    }
+  },
+  {
+    "page": 217,
+    "words": 333,
+    "section": "9.5 Right of access",
+    "headings": [],
+    "articles": [
+      "22"
+    ],
+    "terms": {
+      "controller": 1
+    }
+  },
+  {
+    "page": 218,
+    "words": 384,
+    "section": "9.5 Right of access",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1
+    }
+  },
+  {
+    "page": 219,
+    "words": 364,
+    "section": "9.6 Right to rectification",
+    "headings": [
+      "9.6 Right to rectification"
+    ],
+    "articles": [
+      "15",
+      "29"
+    ],
+    "terms": {
+      "controller": 4
+    }
+  },
+  {
+    "page": 220,
+    "words": 424,
+    "section": "9.6 Right to rectification",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 2
+    }
+  },
+  {
+    "page": 221,
+    "words": 322,
+    "section": "9.7 Right to erasure (\u2018right to be forgotten\u2019)",
+    "headings": [
+      "9.7 Right to erasure (\u2018right to be forgotten\u2019)"
+    ],
+    "articles": [
+      "17"
+    ],
+    "terms": {
+      "consent": 2,
+      "controller": 4
+    }
+  },
+  {
+    "page": 222,
+    "words": 365,
+    "section": "9.7 Right to erasure (\u2018right to be forgotten\u2019)",
+    "headings": [],
+    "articles": [
+      "17",
+      "19"
+    ],
+    "terms": {
+      "consent": 2,
+      "controller": 5,
+      "retention": 1
+    }
+  },
+  {
+    "page": 223,
+    "words": 450,
+    "section": "9.7 Right to erasure (\u2018right to be forgotten\u2019)",
+    "headings": [],
+    "articles": [
+      "21"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 224,
+    "words": 355,
+    "section": "9.7 Right to erasure (\u2018right to be forgotten\u2019)",
+    "headings": [],
+    "articles": [
+      "17",
+      "21"
+    ],
+    "terms": {
+      "controller": 1
+    }
+  },
+  {
+    "page": 225,
+    "words": 311,
+    "section": "9.8 Right to restriction of processing",
+    "headings": [
+      "9.8 Right to restriction of processing"
+    ],
+    "articles": [
+      "12",
+      "18"
+    ],
+    "terms": {
+      "controller": 4
+    }
+  },
+  {
+    "page": 226,
+    "words": 401,
+    "section": "9.9 Right to data portability",
+    "headings": [
+      "9.9 Right to data portability"
+    ],
+    "articles": [
+      "16",
+      "21"
+    ],
+    "terms": {
+      "consent": 1,
+      "objection": 1
+    }
+  },
+  {
+    "page": 227,
+    "words": 433,
+    "section": "9.9 Right to data portability",
+    "headings": [],
+    "articles": [
+      "20"
+    ],
+    "terms": {
+      "controller": 8,
+      "transfer": 3
+    }
+  },
+  {
+    "page": 228,
+    "words": 399,
+    "section": "9.9 Right to data portability",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 4
+    }
+  },
+  {
+    "page": 229,
+    "words": 425,
+    "section": "9.10 Right to object",
+    "headings": [
+      "9.10 Right to object"
+    ],
+    "articles": [
+      "21"
+    ],
+    "terms": {
+      "controller": 5,
+      "objection": 8
+    }
+  },
+  {
+    "page": 230,
+    "words": 405,
+    "section": "9.11 Right to not be subject to automated",
+    "headings": [
+      "9.11 Right to not be subject to automated"
+    ],
+    "articles": [
+      "14",
+      "21",
+      "22"
+    ],
+    "terms": {
+      "controller": 3,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 231,
+    "words": 337,
+    "section": "9.13 Conclusion",
+    "headings": [
+      "9.12 Restrictions of data subject rights",
+      "9.13 Conclusion"
+    ],
+    "articles": [
+      "12",
+      "22",
+      "5"
+    ],
+    "terms": {
+      "consent": 1,
+      "controller": 5,
+      "security": 2
+    }
+  },
+  {
+    "page": 232,
+    "words": 227,
+    "section": "9.13 Conclusion",
+    "headings": [],
+    "articles": [
+      "29",
+      "7"
+    ],
+    "terms": {
+      "controller": 1
+    }
+  },
+  {
+    "page": 233,
+    "words": 40,
+    "section": "10.1 Background",
+    "headings": [
+      "10.1 Background"
+    ],
+    "articles": [],
+    "terms": {
+      "security": 1
+    }
+  },
+  {
+    "page": 234,
+    "words": 377,
+    "section": "10.1 Background",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "breach": 3,
+      "transfer": 1,
+      "security": 10
+    }
+  },
+  {
+    "page": 235,
+    "words": 417,
+    "section": "10.1 Background",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "breach": 3,
+      "security": 13
+    }
+  },
+  {
+    "page": 236,
+    "words": 429,
+    "section": "10.1 Background",
+    "headings": [],
+    "articles": [
+      "32"
+    ],
+    "terms": {
+      "controller": 2,
+      "processor": 2,
+      "breach": 1,
+      "security": 14
+    }
+  },
+  {
+    "page": 237,
+    "words": 354,
+    "section": "10.2 Security principle and risk-based approach",
+    "headings": [
+      "10.2 Security principle and risk-based approach"
+    ],
+    "articles": [
+      "24",
+      "25",
+      "28",
+      "30",
+      "32",
+      "33",
+      "35",
+      "5"
+    ],
+    "terms": {
+      "controller": 6,
+      "processor": 7,
+      "breach": 2,
+      "security": 10
+    }
+  },
+  {
+    "page": 238,
+    "words": 247,
+    "section": "10.2 Security principle and risk-based approach",
+    "headings": [],
+    "articles": [
+      "32"
+    ],
+    "terms": {
+      "controller": 6,
+      "processor": 6,
+      "breach": 3,
+      "security": 14
+    }
+  },
+  {
+    "page": 239,
+    "words": 414,
+    "section": "10.2 Security principle and risk-based approach",
+    "headings": [],
+    "articles": [
+      "25",
+      "32"
+    ],
+    "terms": {
+      "controller": 4,
+      "processor": 4,
+      "security": 7,
+      "liability": 2
+    }
+  },
+  {
+    "page": 240,
+    "words": 414,
+    "section": "10.2 Security principle and risk-based approach",
+    "headings": [],
+    "articles": [
+      "32"
+    ],
+    "terms": {
+      "controller": 3,
+      "processor": 3,
+      "security": 8
+    }
+  },
+  {
+    "page": 241,
+    "words": 357,
+    "section": "10.2 Security principle and risk-based approach",
+    "headings": [],
+    "articles": [
+      "16",
+      "28",
+      "32",
+      "5"
+    ],
+    "terms": {
+      "controller": 5,
+      "processor": 5,
+      "security": 2,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 242,
+    "words": 385,
+    "section": "10.2 Security principle and risk-based approach",
+    "headings": [],
+    "articles": [
+      "28"
+    ],
+    "terms": {
+      "controller": 11,
+      "processor": 12,
+      "breach": 1,
+      "security": 3
+    }
+  },
+  {
+    "page": 243,
+    "words": 355,
+    "section": "10.3 Risk reporting \u2013 notification and",
+    "headings": [
+      "10.3 Risk reporting \u2013 notification and"
+    ],
+    "articles": [
+      "24",
+      "28",
+      "33",
+      "34",
+      "35"
+    ],
+    "terms": {
+      "controller": 6,
+      "processor": 4,
+      "breach": 5,
+      "security": 1,
+      "transparency": 3
+    }
+  },
+  {
+    "page": 244,
+    "words": 386,
+    "section": "10.3 Risk reporting \u2013 notification and",
+    "headings": [],
+    "articles": [
+      "29",
+      "4",
+      "5"
+    ],
+    "terms": {
+      "breach": 10,
+      "security": 8
+    }
+  },
+  {
+    "page": 245,
+    "words": 414,
+    "section": "10.3 Risk reporting \u2013 notification and",
+    "headings": [],
+    "articles": [
+      "33",
+      "4"
+    ],
+    "terms": {
+      "controller": 9,
+      "breach": 18,
+      "security": 7
+    }
+  },
+  {
+    "page": 246,
+    "words": 363,
+    "section": "10.3 Risk reporting \u2013 notification and",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 8,
+      "breach": 9,
+      "security": 1
+    }
+  },
+  {
+    "page": 247,
+    "words": 382,
+    "section": "10.3 Risk reporting \u2013 notification and",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 6,
+      "processor": 1,
+      "breach": 5,
+      "security": 2,
+      "retention": 1
+    }
+  },
+  {
+    "page": 248,
+    "words": 383,
+    "section": "10.3 Risk reporting \u2013 notification and",
+    "headings": [],
+    "articles": [
+      "33",
+      "34"
+    ],
+    "terms": {
+      "controller": 9,
+      "processor": 3,
+      "breach": 13,
+      "security": 2
+    }
+  },
+  {
+    "page": 249,
+    "words": 368,
+    "section": "10.3 Risk reporting \u2013 notification and",
+    "headings": [],
+    "articles": [
+      "33",
+      "34"
+    ],
+    "terms": {
+      "controller": 2,
+      "breach": 6
+    }
+  },
+  {
+    "page": 250,
+    "words": 340,
+    "section": "10.4 Delivering on security",
+    "headings": [
+      "10.4 Delivering on security"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 2,
+      "breach": 1,
+      "security": 10
+    }
+  },
+  {
+    "page": 251,
+    "words": 286,
+    "section": "10.4 Delivering on security",
+    "headings": [],
+    "articles": [
+      "30"
+    ],
+    "terms": {
+      "controller": 3,
+      "processor": 2,
+      "security": 5
+    }
+  },
+  {
+    "page": 252,
+    "words": 300,
+    "section": "10.4 Delivering on security",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "processor": 1,
+      "security": 5
+    }
+  },
+  {
+    "page": 253,
+    "words": 299,
+    "section": "10.4 Delivering on security",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 11
+    }
+  },
+  {
+    "page": 254,
+    "words": 355,
+    "section": "10.4 Delivering on security",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "breach": 1,
+      "security": 8
+    }
+  },
+  {
+    "page": 255,
+    "words": 343,
+    "section": "10.4 Delivering on security",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 3,
+      "employment": 3
+    }
+  },
+  {
+    "page": 256,
+    "words": 315,
+    "section": "10.4 Delivering on security",
+    "headings": [],
+    "articles": [
+      "35"
+    ],
+    "terms": {
+      "breach": 1,
+      "security": 8,
+      "employment": 4,
+      "monitoring": 3
+    }
+  },
+  {
+    "page": 257,
+    "words": 389,
+    "section": "10.4 Delivering on security",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 2,
+      "breach": 2,
+      "security": 3,
+      "adequacy": 1,
+      "monitoring": 1,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 258,
+    "words": 360,
+    "section": "10.4 Delivering on security",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 3,
+      "security": 3,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 259,
+    "words": 245,
+    "section": "10.4 Delivering on security",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 260,
+    "words": 314,
+    "section": "10.4 Delivering on security",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 3,
+      "security": 4,
+      "employment": 1,
+      "monitoring": 3
+    }
+  },
+  {
+    "page": 261,
+    "words": 296,
+    "section": "10.4 Delivering on security",
+    "headings": [],
+    "articles": [
+      "28"
+    ],
+    "terms": {
+      "controller": 5,
+      "processor": 7,
+      "breach": 3,
+      "security": 3,
+      "liability": 1
+    }
+  },
+  {
+    "page": 262,
+    "words": 326,
+    "section": "10.4 Delivering on security",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 3,
+      "processor": 5,
+      "breach": 1,
+      "security": 4
+    }
+  },
+  {
+    "page": 263,
+    "words": 332,
+    "section": "10.5 Incident response",
+    "headings": [
+      "10.5 Incident response"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 3,
+      "processor": 2,
+      "breach": 1,
+      "transfer": 2,
+      "security": 7
+    }
+  },
+  {
+    "page": 264,
+    "words": 249,
+    "section": "10.5 Incident response",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 265,
+    "words": 345,
+    "section": "10.5 Incident response",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "breach": 3,
+      "security": 2
+    }
+  },
+  {
+    "page": 266,
+    "words": 351,
+    "section": "10.6 Directive on security of network and",
+    "headings": [
+      "10.6 Directive on security of network and"
+    ],
+    "articles": [],
+    "terms": {
+      "breach": 2,
+      "security": 9
+    }
+  },
+  {
+    "page": 267,
+    "words": 309,
+    "section": "10.6 Directive on security of network and",
+    "headings": [],
+    "articles": [
+      "6"
+    ],
+    "terms": {
+      "security": 3
+    }
+  },
+  {
+    "page": 268,
+    "words": 333,
+    "section": "10.6 Directive on security of network and",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "breach": 4,
+      "security": 6,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 269,
+    "words": 339,
+    "section": "10.7 Conclusion",
+    "headings": [
+      "10.7 Conclusion"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "breach": 3,
+      "security": 13
+    }
+  },
+  {
+    "page": 270,
+    "words": 506,
+    "section": "10.7 Conclusion",
+    "headings": [],
+    "articles": [
+      "29"
+    ],
+    "terms": {
+      "breach": 4,
+      "security": 6,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 271,
+    "words": 115,
+    "section": "10.7 Conclusion",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 2
+    }
+  },
+  {
+    "page": 272,
+    "words": 30,
+    "section": "11.1 Introduction and background",
+    "headings": [
+      "11.1 Introduction and background"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 273,
+    "words": 356,
+    "section": "11.1 Introduction and background",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 274,
+    "words": 281,
+    "section": "11.2 Responsibility of the controller",
+    "headings": [
+      "11.2 Responsibility of the controller"
+    ],
+    "articles": [
+      "24",
+      "5"
+    ],
+    "terms": {
+      "controller": 5,
+      "breach": 1,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 275,
+    "words": 333,
+    "section": "11.2 Responsibility of the controller",
+    "headings": [],
+    "articles": [
+      "24"
+    ],
+    "terms": {
+      "controller": 4
+    }
+  },
+  {
+    "page": 276,
+    "words": 286,
+    "section": "11.2 Responsibility of the controller",
+    "headings": [],
+    "articles": [
+      "5"
+    ],
+    "terms": {
+      "transfer": 2,
+      "security": 5
+    }
+  },
+  {
+    "page": 277,
+    "words": 307,
+    "section": "11.2 Responsibility of the controller",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transfer": 2
+    }
+  },
+  {
+    "page": 278,
+    "words": 291,
+    "section": "11.2 Responsibility of the controller",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "breach": 2,
+      "transfer": 1
+    }
+  },
+  {
+    "page": 279,
+    "words": 298,
+    "section": "11.2 Responsibility of the controller",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 5,
+      "breach": 2,
+      "security": 1,
+      "retention": 1,
+      "employment": 2,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 280,
+    "words": 337,
+    "section": "11.3 Data protection by design and default",
+    "headings": [
+      "11.3 Data protection by design and default"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 2
+    }
+  },
+  {
+    "page": 281,
+    "words": 370,
+    "section": "11.3 Data protection by design and default",
+    "headings": [],
+    "articles": [
+      "25"
+    ],
+    "terms": {
+      "controller": 1
+    }
+  },
+  {
+    "page": 282,
+    "words": 386,
+    "section": "11.3 Data protection by design and default",
+    "headings": [],
+    "articles": [
+      "25",
+      "42"
+    ],
+    "terms": {
+      "controller": 4,
+      "processor": 2
+    }
+  },
+  {
+    "page": 283,
+    "words": 271,
+    "section": "11.4 Documentation and cooperation",
+    "headings": [
+      "11.4 Documentation and cooperation"
+    ],
+    "articles": [
+      "25"
+    ],
+    "terms": {
+      "security": 1
+    }
+  },
+  {
+    "page": 284,
+    "words": 345,
+    "section": "11.4 Documentation and cooperation",
+    "headings": [],
+    "articles": [
+      "30",
+      "31"
+    ],
+    "terms": {
+      "controller": 7,
+      "processor": 2
+    }
+  },
+  {
+    "page": 285,
+    "words": 288,
+    "section": "11.4 Documentation and cooperation",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 2,
+      "processor": 5,
+      "transfer": 4,
+      "security": 2,
+      "retention": 1
+    }
+  },
+  {
+    "page": 286,
+    "words": 377,
+    "section": "11.5 Data protection impact assessment",
+    "headings": [
+      "11.5 Data protection impact assessment"
+    ],
+    "articles": [
+      "29",
+      "30"
+    ],
+    "terms": {
+      "controller": 1
+    }
+  },
+  {
+    "page": 287,
+    "words": 355,
+    "section": "11.5 Data protection impact assessment",
+    "headings": [],
+    "articles": [
+      "35"
+    ],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "security": 2,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 288,
+    "words": 337,
+    "section": "11.5 Data protection impact assessment",
+    "headings": [],
+    "articles": [
+      "35"
+    ],
+    "terms": {
+      "controller": 3,
+      "security": 1
+    }
+  },
+  {
+    "page": 289,
+    "words": 340,
+    "section": "11.6 Data protection oicer",
+    "headings": [
+      "11.6 Data protection oicer"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 7,
+      "processor": 4,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 290,
+    "words": 268,
+    "section": "11.6 Data protection oicer",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 291,
+    "words": 379,
+    "section": "11.6 Data protection oicer",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 292,
+    "words": 284,
+    "section": "11.7 Other accountability measures \u2013 binding",
+    "headings": [
+      "11.7 Other accountability measures \u2013 binding"
+    ],
+    "articles": [
+      "47"
+    ],
+    "terms": {
+      "transfer": 2
+    }
+  },
+  {
+    "page": 293,
+    "words": 346,
+    "section": "11.8 Conclusion",
+    "headings": [
+      "11.8 Conclusion"
+    ],
+    "articles": [],
+    "terms": {
+      "transfer": 1
+    }
+  },
+  {
+    "page": 294,
+    "words": 397,
+    "section": "11.8 Conclusion",
+    "headings": [],
+    "articles": [
+      "25",
+      "29",
+      "30"
+    ],
+    "terms": {
+      "processor": 1,
+      "breach": 1,
+      "security": 1
+    }
+  },
+  {
+    "page": 295,
+    "words": 176,
+    "section": "11.8 Conclusion",
+    "headings": [],
+    "articles": [
+      "29",
+      "36",
+      "37",
+      "38",
+      "39",
+      "9"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 296,
+    "words": 8,
+    "section": "11.8 Conclusion",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transfer": 1
+    }
+  },
+  {
+    "page": 297,
+    "words": 313,
+    "section": "12.1 Introduction \u2013 limitations aecting",
+    "headings": [
+      "12.1 Introduction \u2013 limitations aecting"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "transfer": 8
+    }
+  },
+  {
+    "page": 298,
+    "words": 345,
+    "section": "12.2 Scope of data transfers",
+    "headings": [
+      "12.2 Scope of data transfers"
+    ],
+    "articles": [],
+    "terms": {
+      "transfer": 7,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 299,
+    "words": 353,
+    "section": "12.3 Meaning of an \u2018adequate level of protection\u2019",
+    "headings": [
+      "12.3 Meaning of an \u2018adequate level of protection\u2019"
+    ],
+    "articles": [
+      "45"
+    ],
+    "terms": {
+      "transfer": 4,
+      "security": 3,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 300,
+    "words": 336,
+    "section": "12.4 Procedure to designate countries with",
+    "headings": [
+      "12.4 Procedure to designate countries with"
+    ],
+    "articles": [
+      "29"
+    ],
+    "terms": {
+      "transfer": 2,
+      "adequacy": 2
+    }
+  },
+  {
+    "page": 301,
+    "words": 346,
+    "section": "12.5 Situation in the United States",
+    "headings": [
+      "12.5 Situation in the United States"
+    ],
+    "articles": [],
+    "terms": {
+      "transfer": 4,
+      "adequacy": 3
+    }
+  },
+  {
+    "page": 302,
+    "words": 364,
+    "section": "12.5 Situation in the United States",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transfer": 1,
+      "security": 2,
+      "adequacy": 2
+    }
+  },
+  {
+    "page": 303,
+    "words": 340,
+    "section": "12.5 Situation in the United States",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "transfer": 3,
+      "security": 1,
+      "transparency": 1,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 304,
+    "words": 324,
+    "section": "12.5 Situation in the United States",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transfer": 2,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 305,
+    "words": 244,
+    "section": "12.5 Situation in the United States",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transfer": 2,
+      "security": 1,
+      "adequacy": 1,
+      "liability": 2
+    }
+  },
+  {
+    "page": 306,
+    "words": 345,
+    "section": "12.6 Providing adequate safeguards",
+    "headings": [
+      "12.6 Providing adequate safeguards"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "transfer": 4,
+      "adequacy": 2
+    }
+  },
+  {
+    "page": 307,
+    "words": 290,
+    "section": "12.6 Providing adequate safeguards",
+    "headings": [],
+    "articles": [
+      "40",
+      "42",
+      "47"
+    ],
+    "terms": {
+      "controller": 6,
+      "processor": 4,
+      "transfer": 2
+    }
+  },
+  {
+    "page": 308,
+    "words": 398,
+    "section": "12.6 Providing adequate safeguards",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 3,
+      "processor": 3,
+      "transfer": 6,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 309,
+    "words": 268,
+    "section": "12.6 Providing adequate safeguards",
+    "headings": [],
+    "articles": [
+      "46"
+    ],
+    "terms": {
+      "controller": 4,
+      "processor": 4,
+      "transfer": 12
+    }
+  },
+  {
+    "page": 310,
+    "words": 308,
+    "section": "12.6 Providing adequate safeguards",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 4,
+      "processor": 4,
+      "transfer": 12,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 311,
+    "words": 356,
+    "section": "12.7 Data transfers within a multinational",
+    "headings": [
+      "12.7 Data transfers within a multinational"
+    ],
+    "articles": [
+      "43"
+    ],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "transfer": 5
+    }
+  },
+  {
+    "page": 312,
+    "words": 313,
+    "section": "12.7 Data transfers within a multinational",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "breach": 2,
+      "transfer": 3,
+      "security": 1,
+      "liability": 1
+    }
+  },
+  {
+    "page": 313,
+    "words": 323,
+    "section": "12.8 Relying on derogations",
+    "headings": [
+      "12.8 Relying on derogations"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "transfer": 4,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 314,
+    "words": 405,
+    "section": "12.8 Relying on derogations",
+    "headings": [],
+    "articles": [
+      "49"
+    ],
+    "terms": {
+      "consent": 6,
+      "transfer": 11,
+      "employment": 1,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 315,
+    "words": 319,
+    "section": "12.8 Relying on derogations",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 2,
+      "transfer": 12,
+      "security": 1
+    }
+  },
+  {
+    "page": 316,
+    "words": 376,
+    "section": "12.9 Future of the restrictions on international",
+    "headings": [
+      "12.9 Future of the restrictions on international"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 2,
+      "transfer": 3,
+      "adequacy": 2
+    }
+  },
+  {
+    "page": 317,
+    "words": 387,
+    "section": "12.9 Future of the restrictions on international",
+    "headings": [],
+    "articles": [
+      "29"
+    ],
+    "terms": {
+      "processor": 2,
+      "transfer": 11,
+      "adequacy": 2,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 318,
+    "words": 188,
+    "section": "12.9 Future of the restrictions on international",
+    "headings": [],
+    "articles": [
+      "29",
+      "43"
+    ],
+    "terms": {
+      "consent": 1,
+      "controller": 1,
+      "processor": 2,
+      "transfer": 2
+    }
+  },
+  {
+    "page": 319,
+    "words": 37,
+    "section": "13.1 Introduction",
+    "headings": [
+      "13.1 Introduction"
+    ],
+    "articles": [],
+    "terms": {
+      "supervision": 1
+    }
+  },
+  {
+    "page": 320,
+    "words": 328,
+    "section": "13.2 Self-regulation",
+    "headings": [
+      "13.2 Self-regulation"
+    ],
+    "articles": [
+      "28",
+      "37",
+      "40",
+      "5"
+    ],
+    "terms": {
+      "controller": 3,
+      "processor": 4,
+      "supervision": 3
+    }
+  },
+  {
+    "page": 321,
+    "words": 326,
+    "section": "13.2 Self-regulation",
+    "headings": [],
+    "articles": [
+      "28",
+      "33",
+      "58",
+      "83"
+    ],
+    "terms": {
+      "controller": 5,
+      "processor": 3,
+      "breach": 5,
+      "supervision": 3
+    }
+  },
+  {
+    "page": 322,
+    "words": 368,
+    "section": "13.2 Self-regulation",
+    "headings": [],
+    "articles": [
+      "35",
+      "36",
+      "40"
+    ],
+    "terms": {
+      "controller": 4,
+      "processor": 1,
+      "breach": 1
+    }
+  },
+  {
+    "page": 323,
+    "words": 442,
+    "section": "13.2 Self-regulation",
+    "headings": [],
+    "articles": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "83"
+    ],
+    "terms": {
+      "controller": 5,
+      "processor": 5,
+      "breach": 2,
+      "monitoring": 3
+    }
+  },
+  {
+    "page": 324,
+    "words": 402,
+    "section": "13.3 Regulation by the citizen",
+    "headings": [
+      "13.3 Regulation by the citizen"
+    ],
+    "articles": [
+      "40",
+      "41",
+      "63"
+    ],
+    "terms": {
+      "controller": 2,
+      "processor": 1,
+      "monitoring": 3
+    }
+  },
+  {
+    "page": 325,
+    "words": 421,
+    "section": "13.3 Regulation by the citizen",
+    "headings": [],
+    "articles": [
+      "13",
+      "15",
+      "16",
+      "17",
+      "18",
+      "20",
+      "21",
+      "32",
+      "34",
+      "5"
+    ],
+    "terms": {
+      "controller": 8,
+      "breach": 4,
+      "security": 2,
+      "retention": 1,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 326,
+    "words": 377,
+    "section": "13.3 Regulation by the citizen",
+    "headings": [],
+    "articles": [
+      "77",
+      "79",
+      "80"
+    ],
+    "terms": {
+      "controller": 3,
+      "processor": 2,
+      "breach": 2
+    }
+  },
+  {
+    "page": 327,
+    "words": 406,
+    "section": "13.3 Regulation by the citizen",
+    "headings": [],
+    "articles": [
+      "80",
+      "82"
+    ],
+    "terms": {
+      "controller": 3,
+      "processor": 3,
+      "liability": 1
+    }
+  },
+  {
+    "page": 328,
+    "words": 348,
+    "section": "13.4 Administrative supervision and",
+    "headings": [
+      "13.4 Administrative supervision and"
+    ],
+    "articles": [
+      "58",
+      "78",
+      "83"
+    ],
+    "terms": {
+      "controller": 2,
+      "processor": 2,
+      "transfer": 1,
+      "adequacy": 1,
+      "monitoring": 1,
+      "supervision": 2
+    }
+  },
+  {
+    "page": 329,
+    "words": 327,
+    "section": "13.4 Administrative supervision and",
+    "headings": [],
+    "articles": [
+      "28",
+      "36",
+      "51",
+      "52",
+      "53",
+      "57"
+    ],
+    "terms": {
+      "supervision": 1
+    }
+  },
+  {
+    "page": 330,
+    "words": 320,
+    "section": "13.4 Administrative supervision and",
+    "headings": [],
+    "articles": [
+      "35",
+      "36",
+      "57"
+    ],
+    "terms": {
+      "controller": 3,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 331,
+    "words": 377,
+    "section": "13.4 Administrative supervision and",
+    "headings": [],
+    "articles": [
+      "35",
+      "36",
+      "40",
+      "42",
+      "46",
+      "47",
+      "57"
+    ],
+    "terms": {
+      "controller": 4,
+      "processor": 2,
+      "transfer": 3,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 332,
+    "words": 343,
+    "section": "13.4 Administrative supervision and",
+    "headings": [],
+    "articles": [
+      "57",
+      "58",
+      "59"
+    ],
+    "terms": {
+      "controller": 3,
+      "processor": 3,
+      "breach": 1,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 333,
+    "words": 351,
+    "section": "13.4 Administrative supervision and",
+    "headings": [],
+    "articles": [
+      "24",
+      "25",
+      "28",
+      "30",
+      "33",
+      "58"
+    ],
+    "terms": {
+      "controller": 4,
+      "processor": 5,
+      "breach": 1,
+      "transfer": 1
+    }
+  },
+  {
+    "page": 334,
+    "words": 302,
+    "section": "13.5 Competence and international cooperation",
+    "headings": [
+      "13.5 Competence and international cooperation"
+    ],
+    "articles": [
+      "54",
+      "57",
+      "58",
+      "63",
+      "78"
+    ],
+    "terms": {
+      "controller": 1,
+      "processor": 1
+    }
+  },
+  {
+    "page": 335,
+    "words": 344,
+    "section": "13.5 Competence and international cooperation",
+    "headings": [],
+    "articles": [
+      "4",
+      "55",
+      "56"
+    ],
+    "terms": {
+      "controller": 11,
+      "processor": 8,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 336,
+    "words": 408,
+    "section": "13.5 Competence and international cooperation",
+    "headings": [],
+    "articles": [
+      "56",
+      "60",
+      "61",
+      "77"
+    ],
+    "terms": {
+      "controller": 1,
+      "processor": 3
+    }
+  },
+  {
+    "page": 337,
+    "words": 306,
+    "section": "13.5 Competence and international cooperation",
+    "headings": [],
+    "articles": [
+      "29",
+      "4"
+    ],
+    "terms": {
+      "controller": 5,
+      "processor": 2
+    }
+  },
+  {
+    "page": 338,
+    "words": 363,
+    "section": "13.5 Competence and international cooperation",
+    "headings": [],
+    "articles": [
+      "60",
+      "61"
+    ],
+    "terms": {
+      "controller": 4,
+      "processor": 2,
+      "objection": 7
+    }
+  },
+  {
+    "page": 339,
+    "words": 405,
+    "section": "13.5 Competence and international cooperation",
+    "headings": [],
+    "articles": [
+      "60",
+      "61",
+      "62"
+    ],
+    "terms": {
+      "controller": 3,
+      "processor": 3,
+      "objection": 2
+    }
+  },
+  {
+    "page": 340,
+    "words": 373,
+    "section": "13.5 Competence and international cooperation",
+    "headings": [],
+    "articles": [
+      "60",
+      "64",
+      "65",
+      "68",
+      "69",
+      "70"
+    ],
+    "terms": {
+      "transfer": 1,
+      "objection": 1,
+      "monitoring": 1,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 341,
+    "words": 368,
+    "section": "13.5 Competence and international cooperation",
+    "headings": [],
+    "articles": [
+      "60",
+      "64",
+      "66",
+      "70",
+      "71"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 342,
+    "words": 443,
+    "section": "13.5 Competence and international cooperation",
+    "headings": [],
+    "articles": [
+      "56",
+      "58"
+    ],
+    "terms": {
+      "transfer": 1
+    }
+  },
+  {
+    "page": 343,
+    "words": 392,
+    "section": "13.5 Competence and international cooperation",
+    "headings": [],
+    "articles": [
+      "56",
+      "58",
+      "65",
+      "66"
+    ],
+    "terms": {
+      "controller": 4,
+      "processor": 2
+    }
+  },
+  {
+    "page": 344,
+    "words": 369,
+    "section": "13.6 Sanctions and penalties",
+    "headings": [
+      "13.6 Sanctions and penalties"
+    ],
+    "articles": [
+      "41",
+      "42",
+      "5",
+      "58",
+      "8",
+      "83"
+    ],
+    "terms": {
+      "consent": 2,
+      "controller": 3,
+      "processor": 3,
+      "breach": 5,
+      "transfer": 1,
+      "security": 1,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 345,
+    "words": 339,
+    "section": "13.6 Sanctions and penalties",
+    "headings": [],
+    "articles": [
+      "25",
+      "40",
+      "42",
+      "58",
+      "83"
+    ],
+    "terms": {
+      "controller": 5,
+      "processor": 5
+    }
+  },
+  {
+    "page": 346,
+    "words": 376,
+    "section": "13.6 Sanctions and penalties",
+    "headings": [],
+    "articles": [
+      "101",
+      "4",
+      "47",
+      "83"
+    ],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "liability": 1
+    }
+  },
+  {
+    "page": 347,
+    "words": 455,
+    "section": "13.6 Sanctions and penalties",
+    "headings": [],
+    "articles": [
+      "101"
+    ],
+    "terms": {
+      "controller": 3,
+      "processor": 3
+    }
+  },
+  {
+    "page": 348,
+    "words": 371,
+    "section": "13.6 Sanctions and penalties",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 349,
+    "words": 390,
+    "section": "13.6 Sanctions and penalties",
+    "headings": [],
+    "articles": [
+      "83"
+    ],
+    "terms": {
+      "controller": 1,
+      "processor": 1
+    }
+  },
+  {
+    "page": 350,
+    "words": 294,
+    "section": "13.6 Sanctions and penalties",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 2,
+      "breach": 11
+    }
+  },
+  {
+    "page": 351,
+    "words": 314,
+    "section": "13.6 Sanctions and penalties",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "breach": 1
+    }
+  },
+  {
+    "page": 352,
+    "words": 322,
+    "section": "13.6 Sanctions and penalties",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 353,
+    "words": 291,
+    "section": "13.8 Regulation supervision and enforcement \u2013",
+    "headings": [
+      "13.7 Law Enforcement Directive",
+      "13.8 Regulation supervision and enforcement \u2013"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 7,
+      "processor": 4,
+      "transparency": 2,
+      "supervision": 3
+    }
+  },
+  {
+    "page": 354,
+    "words": 395,
+    "section": "13.8 Regulation supervision and enforcement \u2013",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 7,
+      "processor": 3,
+      "breach": 5,
+      "monitoring": 3
+    }
+  },
+  {
+    "page": 355,
+    "words": 338,
+    "section": "13.8 Regulation supervision and enforcement \u2013",
+    "headings": [],
+    "articles": [
+      "60"
+    ],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "transfer": 5,
+      "monitoring": 2
+    }
+  },
+  {
+    "page": 356,
+    "words": 403,
+    "section": "13.8 Regulation supervision and enforcement \u2013",
+    "headings": [],
+    "articles": [
+      "64"
+    ],
+    "terms": {
+      "objection": 2
+    }
+  },
+  {
+    "page": 357,
+    "words": 386,
+    "section": "13.8 Regulation supervision and enforcement \u2013",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 4,
+      "processor": 4
+    }
+  },
+  {
+    "page": 358,
+    "words": 344,
+    "section": "13.9 Conclusion",
+    "headings": [
+      "13.9 Conclusion"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 359,
+    "words": 235,
+    "section": "13.9 Conclusion",
+    "headings": [],
+    "articles": [
+      "29"
+    ],
+    "terms": {
+      "controller": 2,
+      "processor": 2
+    }
+  },
+  {
+    "page": 360,
+    "words": 16,
+    "section": "13.9 Conclusion",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 361,
+    "words": 33,
+    "section": "14.1 Employee data",
+    "headings": [
+      "14.1 Employee data"
+    ],
+    "articles": [],
+    "terms": {
+      "employment": 1
+    }
+  },
+  {
+    "page": 362,
+    "words": 317,
+    "section": "14.2 Legal basis for processing employee",
+    "headings": [
+      "14.2 Legal basis for processing employee"
+    ],
+    "articles": [
+      "88"
+    ],
+    "terms": {
+      "transfer": 1,
+      "transparency": 1,
+      "employment": 4,
+      "monitoring": 2
+    }
+  },
+  {
+    "page": 363,
+    "words": 355,
+    "section": "14.2 Legal basis for processing employee",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 14,
+      "controller": 1,
+      "employment": 4
+    }
+  },
+  {
+    "page": 364,
+    "words": 366,
+    "section": "14.2 Legal basis for processing employee",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 12,
+      "employment": 3
+    }
+  },
+  {
+    "page": 365,
+    "words": 400,
+    "section": "14.3 Processing sensitive employee data",
+    "headings": [
+      "14.3 Processing sensitive employee data"
+    ],
+    "articles": [
+      "9"
+    ],
+    "terms": {
+      "consent": 4,
+      "controller": 1,
+      "security": 1,
+      "employment": 2
+    }
+  },
+  {
+    "page": 366,
+    "words": 362,
+    "section": "14.5 Storage of personnel records",
+    "headings": [
+      "14.4 Providing notice",
+      "14.5 Storage of personnel records"
+    ],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "transfer": 1,
+      "security": 1,
+      "employment": 1
+    }
+  },
+  {
+    "page": 367,
+    "words": 357,
+    "section": "14.6 Workplace monitoring and data loss",
+    "headings": [
+      "14.6 Workplace monitoring and data loss"
+    ],
+    "articles": [],
+    "terms": {
+      "breach": 1,
+      "security": 1,
+      "retention": 1,
+      "employment": 2,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 368,
+    "words": 321,
+    "section": "14.6 Workplace monitoring and data loss",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "employment": 2,
+      "monitoring": 5
+    }
+  },
+  {
+    "page": 369,
+    "words": 394,
+    "section": "14.6 Workplace monitoring and data loss",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "breach": 1,
+      "transparency": 1,
+      "monitoring": 9,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 370,
+    "words": 398,
+    "section": "14.6 Workplace monitoring and data loss",
+    "headings": [],
+    "articles": [
+      "29",
+      "9"
+    ],
+    "terms": {
+      "consent": 2,
+      "security": 1,
+      "employment": 3,
+      "monitoring": 10
+    }
+  },
+  {
+    "page": 371,
+    "words": 388,
+    "section": "14.6 Workplace monitoring and data loss",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 2,
+      "monitoring": 11
+    }
+  },
+  {
+    "page": 372,
+    "words": 393,
+    "section": "14.6 Workplace monitoring and data loss",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transparency": 3,
+      "monitoring": 7
+    }
+  },
+  {
+    "page": 373,
+    "words": 356,
+    "section": "14.6 Workplace monitoring and data loss",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "monitoring": 3
+    }
+  },
+  {
+    "page": 374,
+    "words": 275,
+    "section": "14.6 Workplace monitoring and data loss",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "breach": 1,
+      "security": 1,
+      "monitoring": 4
+    }
+  },
+  {
+    "page": 375,
+    "words": 335,
+    "section": "14.6 Workplace monitoring and data loss",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "breach": 1,
+      "monitoring": 5
+    }
+  },
+  {
+    "page": 376,
+    "words": 349,
+    "section": "14.7 Works councils",
+    "headings": [
+      "14.7 Works councils"
+    ],
+    "articles": [],
+    "terms": {
+      "employment": 1,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 377,
+    "words": 373,
+    "section": "14.8 Whistleblowing schemes",
+    "headings": [
+      "14.8 Whistleblowing schemes"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 378,
+    "words": 314,
+    "section": "14.8 Whistleblowing schemes",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "employment": 1
+    }
+  },
+  {
+    "page": 379,
+    "words": 302,
+    "section": "14.8 Whistleblowing schemes",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "processor": 2,
+      "transfer": 2
+    }
+  },
+  {
+    "page": 380,
+    "words": 305,
+    "section": "14.8 Whistleblowing schemes",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "retention": 2,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 381,
+    "words": 324,
+    "section": "14.9 Bring your own device",
+    "headings": [
+      "14.9 Bring your own device"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "transfer": 3,
+      "security": 2
+    }
+  },
+  {
+    "page": 382,
+    "words": 143,
+    "section": "14.9 Bring your own device",
+    "headings": [],
+    "articles": [
+      "29"
+    ],
+    "terms": {
+      "consent": 2,
+      "employment": 1
+    }
+  },
+  {
+    "page": 383,
+    "words": 31,
+    "section": "15.1 Introduction",
+    "headings": [
+      "15.1 Introduction"
+    ],
+    "articles": [],
+    "terms": {
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 384,
+    "words": 364,
+    "section": "15.1 Introduction",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 2,
+      "retention": 1,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 385,
+    "words": 367,
+    "section": "15.2 Technology",
+    "headings": [
+      "15.2 Technology"
+    ],
+    "articles": [],
+    "terms": {
+      "security": 2,
+      "monitoring": 2
+    }
+  },
+  {
+    "page": 386,
+    "words": 322,
+    "section": "15.3 Regulating surveillance",
+    "headings": [
+      "15.3 Regulating surveillance"
+    ],
+    "articles": [
+      "7",
+      "8"
+    ],
+    "terms": {
+      "transfer": 1,
+      "security": 3,
+      "employment": 1
+    }
+  },
+  {
+    "page": 387,
+    "words": 377,
+    "section": "15.3 Regulating surveillance",
+    "headings": [],
+    "articles": [
+      "23",
+      "5"
+    ],
+    "terms": {
+      "breach": 1,
+      "security": 2
+    }
+  },
+  {
+    "page": 388,
+    "words": 329,
+    "section": "15.4 Communications data",
+    "headings": [
+      "15.4 Communications data"
+    ],
+    "articles": [
+      "15"
+    ],
+    "terms": {
+      "security": 2,
+      "employment": 1,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 389,
+    "words": 313,
+    "section": "15.4 Communications data",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 390,
+    "words": 335,
+    "section": "15.4 Communications data",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 3,
+      "retention": 9
+    }
+  },
+  {
+    "page": 391,
+    "words": 400,
+    "section": "15.5 Video surveillance",
+    "headings": [
+      "15.5 Video surveillance"
+    ],
+    "articles": [
+      "8"
+    ],
+    "terms": {
+      "security": 3,
+      "retention": 9
+    }
+  },
+  {
+    "page": 392,
+    "words": 413,
+    "section": "15.5 Video surveillance",
+    "headings": [],
+    "articles": [
+      "9"
+    ],
+    "terms": {
+      "consent": 2,
+      "controller": 2,
+      "security": 1
+    }
+  },
+  {
+    "page": 393,
+    "words": 427,
+    "section": "15.5 Video surveillance",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 4,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 394,
+    "words": 378,
+    "section": "15.5 Video surveillance",
+    "headings": [],
+    "articles": [
+      "8"
+    ],
+    "terms": {
+      "controller": 1,
+      "monitoring": 3
+    }
+  },
+  {
+    "page": 395,
+    "words": 356,
+    "section": "15.5 Video surveillance",
+    "headings": [],
+    "articles": [
+      "35",
+      "36"
+    ],
+    "terms": {
+      "controller": 4,
+      "security": 1,
+      "monitoring": 2
+    }
+  },
+  {
+    "page": 396,
+    "words": 311,
+    "section": "15.5 Video surveillance",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "retention": 2,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 397,
+    "words": 383,
+    "section": "15.5 Video surveillance",
+    "headings": [],
+    "articles": [
+      "13",
+      "15"
+    ],
+    "terms": {
+      "controller": 3,
+      "retention": 1,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 398,
+    "words": 346,
+    "section": "15.6 Biometric data",
+    "headings": [
+      "15.6 Biometric data"
+    ],
+    "articles": [
+      "4"
+    ],
+    "terms": {
+      "controller": 3
+    }
+  },
+  {
+    "page": 399,
+    "words": 345,
+    "section": "15.7 Location data",
+    "headings": [
+      "15.7 Location data"
+    ],
+    "articles": [
+      "9"
+    ],
+    "terms": {
+      "security": 2
+    }
+  },
+  {
+    "page": 400,
+    "words": 391,
+    "section": "15.7 Location data",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 1
+    }
+  },
+  {
+    "page": 401,
+    "words": 429,
+    "section": "15.7 Location data",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "retention": 1,
+      "employment": 1
+    }
+  },
+  {
+    "page": 402,
+    "words": 315,
+    "section": "15.8 Conclusion",
+    "headings": [
+      "15.8 Conclusion"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 403,
+    "words": 513,
+    "section": "15.8 Conclusion",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 404,
+    "words": 288,
+    "section": "15.8 Conclusion",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 2
+    }
+  },
+  {
+    "page": 405,
+    "words": 39,
+    "section": "16.1 Data protection and direct marketing",
+    "headings": [
+      "16.1 Data protection and direct marketing"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 406,
+    "words": 374,
+    "section": "16.1 Data protection and direct marketing",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 2,
+      "controller": 2
+    }
+  },
+  {
+    "page": 407,
+    "words": 312,
+    "section": "16.1 Data protection and direct marketing",
+    "headings": [],
+    "articles": [
+      "29"
+    ],
+    "terms": {
+      "controller": 1
+    }
+  },
+  {
+    "page": 408,
+    "words": 289,
+    "section": "16.1 Data protection and direct marketing",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 1,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 409,
+    "words": 349,
+    "section": "16.1 Data protection and direct marketing",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 3,
+      "controller": 5
+    }
+  },
+  {
+    "page": 410,
+    "words": 372,
+    "section": "16.1 Data protection and direct marketing",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 10
+    }
+  },
+  {
+    "page": 411,
+    "words": 372,
+    "section": "16.1 Data protection and direct marketing",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 3,
+      "controller": 4,
+      "breach": 1
+    }
+  },
+  {
+    "page": 412,
+    "words": 313,
+    "section": "16.2 Online behavioural advertising",
+    "headings": [
+      "16.2 Online behavioural advertising"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 413,
+    "words": 374,
+    "section": "16.2 Online behavioural advertising",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "transfer": 1
+    }
+  },
+  {
+    "page": 414,
+    "words": 378,
+    "section": "16.2 Online behavioural advertising",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 7
+    }
+  },
+  {
+    "page": 415,
+    "words": 379,
+    "section": "16.2 Online behavioural advertising",
+    "headings": [],
+    "articles": [
+      "5"
+    ],
+    "terms": {
+      "consent": 8,
+      "controller": 1
+    }
+  },
+  {
+    "page": 416,
+    "words": 346,
+    "section": "16.2 Online behavioural advertising",
+    "headings": [],
+    "articles": [
+      "5"
+    ],
+    "terms": {
+      "consent": 3
+    }
+  },
+  {
+    "page": 417,
+    "words": 296,
+    "section": "16.3 Postal marketing",
+    "headings": [
+      "16.3 Postal marketing"
+    ],
+    "articles": [
+      "4",
+      "6"
+    ],
+    "terms": {
+      "consent": 5,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 418,
+    "words": 317,
+    "section": "16.3 Postal marketing",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 6,
+      "controller": 10
+    }
+  },
+  {
+    "page": 419,
+    "words": 346,
+    "section": "16.4 Telephone marketing",
+    "headings": [
+      "16.4 Telephone marketing"
+    ],
+    "articles": [
+      "13"
+    ],
+    "terms": {
+      "consent": 6,
+      "controller": 3,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 420,
+    "words": 324,
+    "section": "16.4 Telephone marketing",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 4
+    }
+  },
+  {
+    "page": 421,
+    "words": 330,
+    "section": "16.5 Marketing by electronic mail, including",
+    "headings": [
+      "16.5 Marketing by electronic mail, including"
+    ],
+    "articles": [],
+    "terms": {
+      "consent": 2,
+      "controller": 6,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 422,
+    "words": 356,
+    "section": "16.5 Marketing by electronic mail, including",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 7
+    }
+  },
+  {
+    "page": 423,
+    "words": 336,
+    "section": "16.5 Marketing by electronic mail, including",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 4
+    }
+  },
+  {
+    "page": 424,
+    "words": 317,
+    "section": "16.6 Fax marketing",
+    "headings": [
+      "16.6 Fax marketing"
+    ],
+    "articles": [],
+    "terms": {
+      "consent": 3,
+      "controller": 6,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 425,
+    "words": 336,
+    "section": "16.7 Location-based marketing",
+    "headings": [
+      "16.7 Location-based marketing"
+    ],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 2,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 426,
+    "words": 301,
+    "section": "16.7 Location-based marketing",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 4,
+      "controller": 2
+    }
+  },
+  {
+    "page": 427,
+    "words": 299,
+    "section": "16.8 Enforcement",
+    "headings": [
+      "16.8 Enforcement"
+    ],
+    "articles": [],
+    "terms": {
+      "consent": 3,
+      "controller": 3
+    }
+  },
+  {
+    "page": 428,
+    "words": 322,
+    "section": "16.8 Enforcement",
+    "headings": [],
+    "articles": [
+      "15"
+    ],
+    "terms": {
+      "consent": 1,
+      "controller": 1,
+      "breach": 1,
+      "liability": 1
+    }
+  },
+  {
+    "page": 429,
+    "words": 452,
+    "section": "16.9 Conclusion",
+    "headings": [
+      "16.9 Conclusion"
+    ],
+    "articles": [
+      "21",
+      "29",
+      "4",
+      "6"
+    ],
+    "terms": {
+      "breach": 1,
+      "objection": 1,
+      "liability": 1
+    }
+  },
+  {
+    "page": 430,
+    "words": 538,
+    "section": "16.9 Conclusion",
+    "headings": [],
+    "articles": [
+      "21",
+      "29"
+    ],
+    "terms": {
+      "consent": 4,
+      "controller": 1,
+      "transfer": 1,
+      "security": 1,
+      "liability": 1
+    }
+  },
+  {
+    "page": 431,
+    "words": 325,
+    "section": "16.9 Conclusion",
+    "headings": [],
+    "articles": [
+      "13",
+      "2",
+      "29",
+      "6",
+      "9"
+    ],
+    "terms": {
+      "consent": 1,
+      "controller": 1
+    }
+  },
+  {
+    "page": 432,
+    "words": 36,
+    "section": "17.1 Introduction",
+    "headings": [
+      "17.1 Introduction"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 433,
+    "words": 315,
+    "section": "17.2 Cloud computing",
+    "headings": [
+      "17.2 Cloud computing"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 434,
+    "words": 285,
+    "section": "17.2 Cloud computing",
+    "headings": [],
+    "articles": [
+      "3"
+    ],
+    "terms": {
+      "controller": 2,
+      "processor": 1,
+      "transfer": 1,
+      "security": 1,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 435,
+    "words": 350,
+    "section": "17.2 Cloud computing",
+    "headings": [],
+    "articles": [
+      "3",
+      "4"
+    ],
+    "terms": {
+      "controller": 6,
+      "processor": 1,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 436,
+    "words": 413,
+    "section": "17.2 Cloud computing",
+    "headings": [],
+    "articles": [
+      "29"
+    ],
+    "terms": {
+      "controller": 16,
+      "processor": 8,
+      "retention": 1
+    }
+  },
+  {
+    "page": 437,
+    "words": 261,
+    "section": "17.2 Cloud computing",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 3,
+      "processor": 4,
+      "breach": 1,
+      "transfer": 1,
+      "security": 1,
+      "objection": 1
+    }
+  },
+  {
+    "page": 438,
+    "words": 336,
+    "section": "17.2 Cloud computing",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 3,
+      "processor": 1,
+      "breach": 2,
+      "transfer": 7,
+      "security": 1
+    }
+  },
+  {
+    "page": 439,
+    "words": 327,
+    "section": "17.2 Cloud computing",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 2,
+      "transfer": 7
+    }
+  },
+  {
+    "page": 440,
+    "words": 335,
+    "section": "17.2 Cloud computing",
+    "headings": [],
+    "articles": [
+      "49"
+    ],
+    "terms": {
+      "consent": 4,
+      "controller": 1,
+      "processor": 5,
+      "transfer": 2
+    }
+  },
+  {
+    "page": 441,
+    "words": 394,
+    "section": "17.3 Cookies and similar technologies",
+    "headings": [
+      "17.3 Cookies and similar technologies"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "transfer": 2,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 442,
+    "words": 332,
+    "section": "17.3 Cookies and similar technologies",
+    "headings": [],
+    "articles": [
+      "5"
+    ],
+    "terms": {
+      "consent": 1
+    }
+  },
+  {
+    "page": 443,
+    "words": 388,
+    "section": "17.3 Cookies and similar technologies",
+    "headings": [],
+    "articles": [
+      "3"
+    ],
+    "terms": {
+      "consent": 1,
+      "controller": 1,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 444,
+    "words": 323,
+    "section": "17.3 Cookies and similar technologies",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 7,
+      "controller": 3
+    }
+  },
+  {
+    "page": 445,
+    "words": 412,
+    "section": "17.3 Cookies and similar technologies",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 9,
+      "controller": 2
+    }
+  },
+  {
+    "page": 446,
+    "words": 348,
+    "section": "17.3 Cookies and similar technologies",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 7,
+      "breach": 1
+    }
+  },
+  {
+    "page": 447,
+    "words": 352,
+    "section": "17.4 IP addresses",
+    "headings": [
+      "17.4 IP addresses"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 448,
+    "words": 387,
+    "section": "17.4 IP addresses",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1
+    }
+  },
+  {
+    "page": 449,
+    "words": 313,
+    "section": "17.5 Search engines",
+    "headings": [
+      "17.5 Search engines"
+    ],
+    "articles": [
+      "3"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 450,
+    "words": 405,
+    "section": "17.5 Search engines",
+    "headings": [],
+    "articles": [
+      "3"
+    ],
+    "terms": {
+      "controller": 4,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 451,
+    "words": 330,
+    "section": "17.5 Search engines",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 2,
+      "retention": 2
+    }
+  },
+  {
+    "page": 452,
+    "words": 354,
+    "section": "17.6 Social media platforms",
+    "headings": [
+      "17.6 Social media platforms"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 453,
+    "words": 317,
+    "section": "17.6 Social media platforms",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 4
+    }
+  },
+  {
+    "page": 454,
+    "words": 338,
+    "section": "17.6 Social media platforms",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 3
+    }
+  },
+  {
+    "page": 455,
+    "words": 322,
+    "section": "17.6 Social media platforms",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 3,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 456,
+    "words": 356,
+    "section": "17.6 Social media platforms",
+    "headings": [],
+    "articles": [
+      "26",
+      "6",
+      "9"
+    ],
+    "terms": {
+      "consent": 1,
+      "controller": 5,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 457,
+    "words": 367,
+    "section": "17.6 Social media platforms",
+    "headings": [],
+    "articles": [
+      "9"
+    ],
+    "terms": {
+      "consent": 1
+    }
+  },
+  {
+    "page": 458,
+    "words": 394,
+    "section": "17.6 Social media platforms",
+    "headings": [],
+    "articles": [
+      "9"
+    ],
+    "terms": {
+      "controller": 4
+    }
+  },
+  {
+    "page": 459,
+    "words": 384,
+    "section": "17.6 Social media platforms",
+    "headings": [],
+    "articles": [
+      "6",
+      "8"
+    ],
+    "terms": {
+      "consent": 3
+    }
+  },
+  {
+    "page": 460,
+    "words": 367,
+    "section": "17.7 Targeted online advertising",
+    "headings": [
+      "17.7 Targeted online advertising"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 461,
+    "words": 353,
+    "section": "17.7 Targeted online advertising",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 3
+    }
+  },
+  {
+    "page": 462,
+    "words": 345,
+    "section": "17.7 Targeted online advertising",
+    "headings": [],
+    "articles": [
+      "14"
+    ],
+    "terms": {
+      "controller": 3,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 463,
+    "words": 361,
+    "section": "17.7 Targeted online advertising",
+    "headings": [],
+    "articles": [
+      "6"
+    ],
+    "terms": {
+      "consent": 5,
+      "controller": 1
+    }
+  },
+  {
+    "page": 464,
+    "words": 417,
+    "section": "17.7 Targeted online advertising",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 3,
+      "controller": 5
+    }
+  },
+  {
+    "page": 465,
+    "words": 325,
+    "section": "17.7 Targeted online advertising",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 2
+    }
+  },
+  {
+    "page": 466,
+    "words": 385,
+    "section": "17.7 Targeted online advertising",
+    "headings": [],
+    "articles": [
+      "22",
+      "6"
+    ],
+    "terms": {
+      "consent": 1
+    }
+  },
+  {
+    "page": 467,
+    "words": 349,
+    "section": "17.8 Applications on mobile devices",
+    "headings": [
+      "17.8 Applications on mobile devices"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 468,
+    "words": 427,
+    "section": "17.8 Applications on mobile devices",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 2,
+      "controller": 4,
+      "transfer": 1
+    }
+  },
+  {
+    "page": 469,
+    "words": 365,
+    "section": "17.8 Applications on mobile devices",
+    "headings": [],
+    "articles": [
+      "12"
+    ],
+    "terms": {
+      "consent": 6,
+      "controller": 2,
+      "processor": 1,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 470,
+    "words": 340,
+    "section": "17.9 Internet of Things",
+    "headings": [
+      "17.9 Internet of Things"
+    ],
+    "articles": [],
+    "terms": {
+      "consent": 5,
+      "controller": 1
+    }
+  },
+  {
+    "page": 471,
+    "words": 295,
+    "section": "17.9 Internet of Things",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 2,
+      "processor": 1
+    }
+  },
+  {
+    "page": 472,
+    "words": 291,
+    "section": "17.9 Internet of Things",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 2,
+      "processor": 1,
+      "transparency": 2
+    }
+  },
+  {
+    "page": 473,
+    "words": 340,
+    "section": "17.9 Internet of Things",
+    "headings": [],
+    "articles": [
+      "6",
+      "9"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 474,
+    "words": 294,
+    "section": "17.9 Internet of Things",
+    "headings": [],
+    "articles": [
+      "8",
+      "9"
+    ],
+    "terms": {
+      "consent": 10,
+      "controller": 1,
+      "security": 3
+    }
+  },
+  {
+    "page": 475,
+    "words": 265,
+    "section": "17.9 Internet of Things",
+    "headings": [],
+    "articles": [
+      "9"
+    ],
+    "terms": {
+      "consent": 1,
+      "security": 2
+    }
+  },
+  {
+    "page": 476,
+    "words": 337,
+    "section": "17.10 Artificial Intelligence",
+    "headings": [
+      "17.10 Artificial Intelligence"
+    ],
+    "articles": [
+      "13"
+    ],
+    "terms": {
+      "consent": 1,
+      "controller": 2,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 477,
+    "words": 388,
+    "section": "17.10 Artificial Intelligence",
+    "headings": [],
+    "articles": [
+      "6",
+      "9"
+    ],
+    "terms": {
+      "consent": 2,
+      "controller": 1,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 478,
+    "words": 303,
+    "section": "17.10 Artificial Intelligence",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 1,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 479,
+    "words": 364,
+    "section": "17.11 Conclusion",
+    "headings": [
+      "17.11 Conclusion"
+    ],
+    "articles": [],
+    "terms": {
+      "transparency": 1,
+      "monitoring": 2
+    }
+  },
+  {
+    "page": 480,
+    "words": 399,
+    "section": "17.11 Conclusion",
+    "headings": [],
+    "articles": [
+      "28",
+      "29",
+      "3",
+      "49"
+    ],
+    "terms": {
+      "controller": 3,
+      "processor": 2,
+      "transfer": 1
+    }
+  },
+  {
+    "page": 481,
+    "words": 391,
+    "section": "17.11 Conclusion",
+    "headings": [],
+    "articles": [
+      "17",
+      "29",
+      "4"
+    ],
+    "terms": {
+      "consent": 1
+    }
+  },
+  {
+    "page": 482,
+    "words": 425,
+    "section": "17.11 Conclusion",
+    "headings": [],
+    "articles": [
+      "2",
+      "29"
+    ],
+    "terms": {
+      "transparency": 1
+    }
+  },
+  {
+    "page": 483,
+    "words": 385,
+    "section": "17.11 Conclusion",
+    "headings": [],
+    "articles": [
+      "1",
+      "12",
+      "25",
+      "29",
+      "7"
+    ],
+    "terms": {
+      "controller": 1,
+      "security": 2,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 484,
+    "words": 115,
+    "section": "17.11 Conclusion",
+    "headings": [],
+    "articles": [
+      "3"
+    ],
+    "terms": {}
+  },
+  {
+    "page": 485,
+    "words": 34,
+    "section": "18.1 Introduction",
+    "headings": [
+      "18.1 Introduction"
+    ],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 486,
+    "words": 376,
+    "section": "18.2 Roles of the parties",
+    "headings": [
+      "18.2 Roles of the parties"
+    ],
+    "articles": [],
+    "terms": {
+      "controller": 4,
+      "processor": 3
+    }
+  },
+  {
+    "page": 487,
+    "words": 369,
+    "section": "18.2 Roles of the parties",
+    "headings": [],
+    "articles": [
+      "29"
+    ],
+    "terms": {
+      "controller": 12,
+      "processor": 13
+    }
+  },
+  {
+    "page": 488,
+    "words": 311,
+    "section": "18.2 Roles of the parties",
+    "headings": [],
+    "articles": [
+      "27",
+      "28"
+    ],
+    "terms": {
+      "controller": 5,
+      "processor": 10
+    }
+  },
+  {
+    "page": 489,
+    "words": 323,
+    "section": "18.2 Roles of the parties",
+    "headings": [],
+    "articles": [
+      "10",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "9"
+    ],
+    "terms": {
+      "controller": 8,
+      "processor": 16,
+      "security": 1
+    }
+  },
+  {
+    "page": 490,
+    "words": 311,
+    "section": "18.2 Roles of the parties",
+    "headings": [],
+    "articles": [
+      "28",
+      "33",
+      "37",
+      "38",
+      "44",
+      "49"
+    ],
+    "terms": {
+      "controller": 4,
+      "processor": 7,
+      "breach": 1,
+      "transfer": 3,
+      "security": 1,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 491,
+    "words": 365,
+    "section": "18.2 Roles of the parties",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 3,
+      "processor": 6
+    }
+  },
+  {
+    "page": 492,
+    "words": 358,
+    "section": "18.3 Data protection obligations in an",
+    "headings": [
+      "18.3 Data protection obligations in an"
+    ],
+    "articles": [
+      "28"
+    ],
+    "terms": {
+      "controller": 4,
+      "processor": 4
+    }
+  },
+  {
+    "page": 493,
+    "words": 281,
+    "section": "18.3 Data protection obligations in an",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 3,
+      "processor": 2,
+      "breach": 1,
+      "transfer": 1,
+      "security": 2
+    }
+  },
+  {
+    "page": 494,
+    "words": 268,
+    "section": "18.3 Data protection obligations in an",
+    "headings": [],
+    "articles": [
+      "32"
+    ],
+    "terms": {
+      "controller": 5,
+      "processor": 3,
+      "breach": 1,
+      "security": 2,
+      "liability": 2
+    }
+  },
+  {
+    "page": 495,
+    "words": 291,
+    "section": "18.4 Oshoring and international data transfers",
+    "headings": [
+      "18.4 Oshoring and international data transfers"
+    ],
+    "articles": [
+      "28",
+      "44"
+    ],
+    "terms": {
+      "controller": 7,
+      "processor": 8,
+      "breach": 1,
+      "transfer": 2
+    }
+  },
+  {
+    "page": 496,
+    "words": 392,
+    "section": "18.4 Oshoring and international data transfers",
+    "headings": [],
+    "articles": [
+      "45",
+      "46"
+    ],
+    "terms": {
+      "controller": 2,
+      "processor": 1,
+      "transfer": 5,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 497,
+    "words": 290,
+    "section": "18.4 Oshoring and international data transfers",
+    "headings": [],
+    "articles": [
+      "46"
+    ],
+    "terms": {
+      "controller": 8,
+      "processor": 11,
+      "transfer": 10
+    }
+  },
+  {
+    "page": 498,
+    "words": 391,
+    "section": "18.4 Oshoring and international data transfers",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 2,
+      "processor": 14,
+      "breach": 1,
+      "transfer": 2,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 499,
+    "words": 201,
+    "section": "18.5 Conclusion",
+    "headings": [
+      "18.5 Conclusion"
+    ],
+    "articles": [
+      "29"
+    ],
+    "terms": {
+      "controller": 5,
+      "processor": 7,
+      "transfer": 1
+    }
+  },
+  {
+    "page": 500,
+    "words": 294,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 2
+    }
+  },
+  {
+    "page": 501,
+    "words": 327,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "breach": 1,
+      "transfer": 1
+    }
+  },
+  {
+    "page": 502,
+    "words": 328,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "transfer": 3,
+      "monitoring": 2
+    }
+  },
+  {
+    "page": 503,
+    "words": 297,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "processor": 1,
+      "breach": 1,
+      "transfer": 2
+    }
+  },
+  {
+    "page": 504,
+    "words": 342,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 1
+    }
+  },
+  {
+    "page": 505,
+    "words": 355,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 3
+    }
+  },
+  {
+    "page": 506,
+    "words": 368,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 1,
+      "monitoring": 1,
+      "liability": 1
+    }
+  },
+  {
+    "page": 507,
+    "words": 204,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 1
+    }
+  },
+  {
+    "page": 508,
+    "words": 0,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  },
+  {
+    "page": 509,
+    "words": 150,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [
+      "5"
+    ],
+    "terms": {
+      "controller": 2,
+      "processor": 1,
+      "adequacy": 1,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 510,
+    "words": 192,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [
+      "29"
+    ],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "breach": 1,
+      "transfer": 1,
+      "transparency": 2
+    }
+  },
+  {
+    "page": 511,
+    "words": 204,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [
+      "32"
+    ],
+    "terms": {
+      "consent": 1,
+      "controller": 1,
+      "transfer": 1,
+      "security": 3
+    }
+  },
+  {
+    "page": 512,
+    "words": 146,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 4,
+      "processor": 1,
+      "transfer": 1,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 513,
+    "words": 196,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "transfer": 1,
+      "security": 3,
+      "retention": 1,
+      "adequacy": 1
+    }
+  },
+  {
+    "page": 514,
+    "words": 167,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 6,
+      "processor": 2,
+      "transparency": 1,
+      "adequacy": 1,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 515,
+    "words": 154,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "transfer": 2,
+      "security": 1,
+      "retention": 2,
+      "transparency": 2,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 516,
+    "words": 353,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 1,
+      "retention": 1,
+      "employment": 1,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 517,
+    "words": 179,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [
+      "25"
+    ],
+    "terms": {
+      "consent": 1,
+      "controller": 1,
+      "breach": 1,
+      "security": 2,
+      "retention": 1,
+      "monitoring": 2,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 518,
+    "words": 168,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "security": 1
+    }
+  },
+  {
+    "page": 519,
+    "words": 193,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 2,
+      "security": 2,
+      "transparency": 1
+    }
+  },
+  {
+    "page": 520,
+    "words": 172,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "transfer": 1,
+      "security": 2,
+      "transparency": 2
+    }
+  },
+  {
+    "page": 521,
+    "words": 159,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 2,
+      "security": 2,
+      "transparency": 1,
+      "employment": 1,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 522,
+    "words": 186,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "security": 1,
+      "retention": 1,
+      "transparency": 2,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 523,
+    "words": 210,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 4,
+      "processor": 4,
+      "transfer": 1,
+      "security": 4
+    }
+  },
+  {
+    "page": 524,
+    "words": 164,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "processor": 1,
+      "breach": 1,
+      "security": 2
+    }
+  },
+  {
+    "page": 525,
+    "words": 191,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 1,
+      "processor": 1,
+      "breach": 1,
+      "transfer": 1,
+      "security": 1,
+      "employment": 1,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 526,
+    "words": 166,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "processor": 1,
+      "breach": 1,
+      "security": 1
+    }
+  },
+  {
+    "page": 527,
+    "words": 178,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "consent": 1,
+      "controller": 2,
+      "processor": 1,
+      "breach": 1,
+      "security": 4
+    }
+  },
+  {
+    "page": 528,
+    "words": 142,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "controller": 3,
+      "processor": 2,
+      "security": 1,
+      "transparency": 2,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 529,
+    "words": 203,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {
+      "transfer": 1,
+      "security": 1,
+      "transparency": 1,
+      "monitoring": 1
+    }
+  },
+  {
+    "page": 530,
+    "words": 98,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [
+      "29"
+    ],
+    "terms": {
+      "security": 1,
+      "employment": 1,
+      "supervision": 1
+    }
+  },
+  {
+    "page": 531,
+    "words": 0,
+    "section": "Contributors and index",
+    "headings": [],
+    "articles": [],
+    "terms": {}
+  }
+]

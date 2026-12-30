@@ -1,0 +1,18 @@
+A national transport authority is reviewing its historical privacy framework before combining public records with ticketing data. Its board needs to distinguish binding instruments, individual rights and policy objectives.
+A legal adviser is preparing a briefing for an international press association. The association is mapping which European institutions can legislate, investigate, interpret Union law or hear complaints against states.
+A telecom group revises a manual written before the GDPR. It operates consumer websites and supplies critical infrastructure. Counsel must distinguish current legal duties from earlier policy initiatives.
+A healthcare research consortium purchases datasets and outsources several operations. Its contracts use one label for each supplier, although decision-making and access vary between projects.
+A payroll company is reassessing its incident response and supplier chain after an audit. Its service contracts cover multiple employers, and the security team needs to decide who must take action at each stage.
+A subscription platform routes every customer request to one help desk. Some users dispute decisions while others want to leave or change providers. The team must separate overlapping rights and deadlines.
+An online marketplace stores account records, transaction logs and behavioural histories in a single warehouse. Its privacy lead asks each team to justify the fields it uses and the time it keeps them.
+An organisation uses a single agreement for several processing activities. The legal team is separating the operations so that each can be assessed against the conditions of the relevant basis.
+A customer service group buys prospect information and also collects details directly. A review finds that its website shows an identical notice at the same time for both acquisition routes.
+A European group is replacing legacy arrangements for overseas access. Its legal team distinguishes the lawfulness of the original operation from the protection available after disclosure.
+An international provider serves customers in several jurisdictions. Its local offices have different functions, and some activities are run entirely outside Europe. Counsel is assessing each operation separately.
+A compliance review begins before a new information system goes live. The board asks for evidence of the controls, decision owners and unresolved risks, including what would require escalation.
+A platform faces complaints in several countries. Its legal team needs to distinguish local complaint handling, cooperation between authorities and decisions with binding effects.
+A company faces an investigation and individual claims after several related events. Assume no special national rule changes the general framework. The team must distinguish penalties from civil recovery.
+A multinational is updating the employee handbook. HR wants one process across all offices, but staff representatives question how necessity and local safeguards have been assessed.
+A security team proposes extending existing observation measures to additional locations. Its review covers the objective, the intrusiveness of collection and the impact of errors on visitors.
+A retailer uses several agencies and channels to reach customers. The compliance lead wants separate decisions on collecting identifiers, selecting audiences and delivering promotions.
+A digital platform combines hosted services, behavioural data and automated recommendations. The assessment distinguishes what happens on the user’s device from the later uses of personal information.

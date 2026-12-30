@@ -1,0 +1,11 @@
+export interface Source { localUrl?:string; id:string; title:string; publisher:string; url:string; version:string; status:string; competencies:string[]; focus:string; priority:string; access:string; verifiedAt:string; review:string }
+export interface Competency {id:string;title:string;domain:number;min:number;max:number;sourceIds:string[];indicators:{id:string;text:string;sourceIds:string[]}[]}
+export interface Lesson {reading?:{chapter:number;title:string;page:number;url:string}[];id:string;competencyId:string;title:string;minutes:number;indicatorIds:string[];sourceIds:string[];intro:string;sections:{title:string;body:string;scenario:string;trap:string;locator:string}[];takeaway:string}
+export interface Question {id:string;version:number;pool:string;competencyId:string;domain:number;difficulty:string;prompt:string;options:{id:string;text:string;explanation:string}[];correctIds:string[];sourceIds:string[];locator:string;explanation:string}
+export interface Flashcard {id:string;competencyId:string;front:string;back:string;locator:string;sourceIds:string[]}
+export interface Attempt {id:string;questionId:string;questionVersion:number;competencyId:string;correct:boolean;selectedIds:string[];at:number;mode:string;prompt:string;selectedTexts:string[];explanation:string}
+export interface CardProgress {step:number;due:number;reviews:number}
+export interface Exam {id:string;form:string;stage:'first'|'break'|'second'|'done';questions:Question[];answers:Record<string,string[]>;flagged:string[];index:number;deadline:number;startedAt:number;completedAt?:number}
+export interface ExamResult {id:string;form:string;at:number;score:number;total:number;domains:{domain:number;correct:number;total:number}[]}
+export interface PracticeSession {id:string;kind:'practice'|'diagnostic'|'mistakes';questionIds:string[];index:number;answers:Record<string,string[]>;submitted:string[]}
+export interface StudyProgress {aigp?:Record<string,number>;schemaVersion:1;contentVersion:string;goalMinutes:number;examDate:string;completedLessons:string[];readSources:string[];attempts:Attempt[];cards:Record<string,CardProgress>;activity:Record<string,number>;diagnosticDone:boolean;activeExam:Exam|null;examResults:ExamResult[];session:PracticeSession|null}

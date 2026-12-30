@@ -1,0 +1,878 @@
+[
+  {
+    "id": "I.A",
+    "title": "Origins & fundamental rights",
+    "domain": 1,
+    "min": 1,
+    "max": 3,
+    "sourceIds": [
+      "charter",
+      "coe",
+      "oecd",
+      "history"
+    ],
+    "indicators": [
+      {
+        "id": "I.A.1",
+        "text": "Historical rationale for protecting personal data",
+        "sourceIds": [
+          "charter",
+          "coe",
+          "oecd",
+          "history"
+        ]
+      },
+      {
+        "id": "I.A.2",
+        "text": "Human-rights instruments, OECD Guidelines, Lisbon Treaty, Convention 108 and 108+",
+        "sourceIds": [
+          "charter",
+          "coe",
+          "oecd",
+          "history"
+        ]
+      },
+      {
+        "id": "I.A.3",
+        "text": "European harmonisation and Brexit",
+        "sourceIds": [
+          "charter",
+          "coe",
+          "oecd",
+          "history"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I.B",
+    "title": "European institutions",
+    "domain": 1,
+    "min": 1,
+    "max": 2,
+    "sourceIds": [
+      "charter",
+      "history"
+    ],
+    "indicators": [
+      {
+        "id": "I.B.1",
+        "text": "Roles of the Council of Europe, ECtHR, Parliament, Commission, European Council and CJEU",
+        "sourceIds": [
+          "charter",
+          "history"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "I.C",
+    "title": "The legislative framework",
+    "domain": 1,
+    "min": 5,
+    "max": 8,
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "coe",
+      "ai",
+      "nis"
+    ],
+    "indicators": [
+      {
+        "id": "I.C.1",
+        "text": "Convention 108, Directive 95/46, amended ePrivacy Directive and eCommerce Directive",
+        "sourceIds": [
+          "gdpr",
+          "eprivacy",
+          "coe",
+          "ai",
+          "nis"
+        ]
+      },
+      {
+        "id": "I.C.2",
+        "text": "GDPR and related legislation, NIS/NIS2 and AI Act",
+        "sourceIds": [
+          "gdpr",
+          "eprivacy",
+          "coe",
+          "ai",
+          "nis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "II.A",
+    "title": "Personal data & processing roles",
+    "domain": 2,
+    "min": 3,
+    "max": 5,
+    "sourceIds": [
+      "gdpr",
+      "roles"
+    ],
+    "indicators": [
+      {
+        "id": "II.A.1",
+        "text": "Personal data and special categories",
+        "sourceIds": [
+          "gdpr",
+          "roles"
+        ]
+      },
+      {
+        "id": "II.A.2",
+        "text": "Pseudonymous versus anonymous data",
+        "sourceIds": [
+          "gdpr",
+          "roles"
+        ]
+      },
+      {
+        "id": "II.A.3",
+        "text": "Principles of lawful processing",
+        "sourceIds": [
+          "gdpr",
+          "roles"
+        ]
+      },
+      {
+        "id": "II.A.4",
+        "text": "Controller and processor, including regulator guidance",
+        "sourceIds": [
+          "gdpr",
+          "roles"
+        ]
+      },
+      {
+        "id": "II.A.5",
+        "text": "Data subject",
+        "sourceIds": [
+          "gdpr",
+          "roles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "II.B",
+    "title": "Security & vendor management",
+    "domain": 2,
+    "min": 7,
+    "max": 11,
+    "sourceIds": [
+      "gdpr",
+      "roles",
+      "breach",
+      "nis"
+    ],
+    "indicators": [
+      {
+        "id": "II.B.1",
+        "text": "Appropriate technical and organisational security measures",
+        "sourceIds": [
+          "gdpr",
+          "roles",
+          "breach",
+          "nis"
+        ]
+      },
+      {
+        "id": "II.B.2",
+        "text": "Breach notification and risk thresholds",
+        "sourceIds": [
+          "gdpr",
+          "roles",
+          "breach",
+          "nis"
+        ]
+      },
+      {
+        "id": "II.B.3",
+        "text": "Effective vendor management",
+        "sourceIds": [
+          "gdpr",
+          "roles",
+          "breach",
+          "nis"
+        ]
+      },
+      {
+        "id": "II.B.4",
+        "text": "Third-party data sharing",
+        "sourceIds": [
+          "gdpr",
+          "roles",
+          "breach",
+          "nis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "II.C",
+    "title": "Data subject rights",
+    "domain": 2,
+    "min": 8,
+    "max": 12,
+    "sourceIds": [
+      "gdpr",
+      "access",
+      "consent",
+      "google",
+      "schufa"
+    ],
+    "indicators": [
+      {
+        "id": "II.C.1",
+        "text": "Access",
+        "sourceIds": [
+          "gdpr",
+          "access",
+          "consent",
+          "google",
+          "schufa"
+        ]
+      },
+      {
+        "id": "II.C.2",
+        "text": "Rectification",
+        "sourceIds": [
+          "gdpr",
+          "access",
+          "consent",
+          "google",
+          "schufa"
+        ]
+      },
+      {
+        "id": "II.C.3",
+        "text": "Erasure and right to be forgotten",
+        "sourceIds": [
+          "gdpr",
+          "access",
+          "consent",
+          "google",
+          "schufa"
+        ]
+      },
+      {
+        "id": "II.C.4",
+        "text": "Restriction and objection",
+        "sourceIds": [
+          "gdpr",
+          "access",
+          "consent",
+          "google",
+          "schufa"
+        ]
+      },
+      {
+        "id": "II.C.5",
+        "text": "Consent and withdrawal",
+        "sourceIds": [
+          "gdpr",
+          "access",
+          "consent",
+          "google",
+          "schufa"
+        ]
+      },
+      {
+        "id": "II.C.6",
+        "text": "Automated decisions and profiling",
+        "sourceIds": [
+          "gdpr",
+          "access",
+          "consent",
+          "google",
+          "schufa"
+        ]
+      },
+      {
+        "id": "II.C.7",
+        "text": "Portability",
+        "sourceIds": [
+          "gdpr",
+          "access",
+          "consent",
+          "google",
+          "schufa"
+        ]
+      },
+      {
+        "id": "II.C.8",
+        "text": "Restrictions on rights",
+        "sourceIds": [
+          "gdpr",
+          "access",
+          "consent",
+          "google",
+          "schufa"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "III.A",
+    "title": "Processing principles",
+    "domain": 3,
+    "min": 2,
+    "max": 4,
+    "sourceIds": [
+      "gdpr"
+    ],
+    "indicators": [
+      {
+        "id": "III.A.1",
+        "text": "Fairness, lawfulness, purpose limitation, proportionality, accuracy, retention, integrity and confidentiality",
+        "sourceIds": [
+          "gdpr"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "III.B",
+    "title": "Lawful bases",
+    "domain": 3,
+    "min": 3,
+    "max": 5,
+    "sourceIds": [
+      "gdpr",
+      "consent"
+    ],
+    "indicators": [
+      {
+        "id": "III.B.1",
+        "text": "Consent, contract, legal obligation, vital interests, public task and legitimate interests",
+        "sourceIds": [
+          "gdpr",
+          "consent"
+        ]
+      },
+      {
+        "id": "III.B.2",
+        "text": "Special-category processing conditions",
+        "sourceIds": [
+          "gdpr",
+          "consent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "III.C",
+    "title": "Transparency & notices",
+    "domain": 3,
+    "min": 4,
+    "max": 6,
+    "sourceIds": [
+      "gdpr",
+      "transparency"
+    ],
+    "indicators": [
+      {
+        "id": "III.C.1",
+        "text": "Transparency",
+        "sourceIds": [
+          "gdpr",
+          "transparency"
+        ]
+      },
+      {
+        "id": "III.C.2",
+        "text": "Privacy notice components",
+        "sourceIds": [
+          "gdpr",
+          "transparency"
+        ]
+      },
+      {
+        "id": "III.C.3",
+        "text": "Layered privacy notices",
+        "sourceIds": [
+          "gdpr",
+          "transparency"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "III.D",
+    "title": "International transfers",
+    "domain": 3,
+    "min": 4,
+    "max": 6,
+    "sourceIds": [
+      "gdpr",
+      "transfers",
+      "scc",
+      "adequacy",
+      "schrems1",
+      "schrems2"
+    ],
+    "indicators": [
+      {
+        "id": "III.D.1",
+        "text": "Rationale for transfer restrictions",
+        "sourceIds": [
+          "gdpr",
+          "transfers",
+          "scc",
+          "adequacy",
+          "schrems1",
+          "schrems2"
+        ]
+      },
+      {
+        "id": "III.D.2",
+        "text": "Adequacy",
+        "sourceIds": [
+          "gdpr",
+          "transfers",
+          "scc",
+          "adequacy",
+          "schrems1",
+          "schrems2"
+        ]
+      },
+      {
+        "id": "III.D.3",
+        "text": "Safe Harbor, Privacy Shield, Schrems and EU–US DPF",
+        "sourceIds": [
+          "gdpr",
+          "transfers",
+          "scc",
+          "adequacy",
+          "schrems1",
+          "schrems2"
+        ]
+      },
+      {
+        "id": "III.D.4",
+        "text": "SCCs and BCRs",
+        "sourceIds": [
+          "gdpr",
+          "transfers",
+          "scc",
+          "adequacy",
+          "schrems1",
+          "schrems2"
+        ]
+      },
+      {
+        "id": "III.D.5",
+        "text": "Codes of conduct and certification",
+        "sourceIds": [
+          "gdpr",
+          "transfers",
+          "scc",
+          "adequacy",
+          "schrems1",
+          "schrems2"
+        ]
+      },
+      {
+        "id": "III.D.6",
+        "text": "Derogations",
+        "sourceIds": [
+          "gdpr",
+          "transfers",
+          "scc",
+          "adequacy",
+          "schrems1",
+          "schrems2"
+        ]
+      },
+      {
+        "id": "III.D.7",
+        "text": "Transfer impact assessments",
+        "sourceIds": [
+          "gdpr",
+          "transfers",
+          "scc",
+          "adequacy",
+          "schrems1",
+          "schrems2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "IV.A",
+    "title": "Material & territorial scope",
+    "domain": 4,
+    "min": 2,
+    "max": 4,
+    "sourceIds": [
+      "gdpr",
+      "scope"
+    ],
+    "indicators": [
+      {
+        "id": "IV.A.1",
+        "text": "EU establishment and targeting without establishment",
+        "sourceIds": [
+          "gdpr",
+          "scope"
+        ]
+      },
+      {
+        "id": "IV.A.2",
+        "text": "Processing scope and exemptions",
+        "sourceIds": [
+          "gdpr",
+          "scope"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "IV.B",
+    "title": "Accountability in practice",
+    "domain": 4,
+    "min": 4,
+    "max": 8,
+    "sourceIds": [
+      "gdpr",
+      "roles",
+      "design"
+    ],
+    "indicators": [
+      {
+        "id": "IV.B.1",
+        "text": "Controller, joint-controller and processor accountability; design and default",
+        "sourceIds": [
+          "gdpr",
+          "roles",
+          "design"
+        ]
+      },
+      {
+        "id": "IV.B.2",
+        "text": "Documentation and regulator cooperation",
+        "sourceIds": [
+          "gdpr",
+          "roles",
+          "design"
+        ]
+      },
+      {
+        "id": "IV.B.3",
+        "text": "DPIA purpose and trigger criteria",
+        "sourceIds": [
+          "gdpr",
+          "roles",
+          "design"
+        ]
+      },
+      {
+        "id": "IV.B.4",
+        "text": "Mandatory DPOs",
+        "sourceIds": [
+          "gdpr",
+          "roles",
+          "design"
+        ]
+      },
+      {
+        "id": "IV.B.5",
+        "text": "Privacy auditing",
+        "sourceIds": [
+          "gdpr",
+          "roles",
+          "design"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "IV.C",
+    "title": "Supervision & enforcement",
+    "domain": 4,
+    "min": 1,
+    "max": 3,
+    "sourceIds": [
+      "gdpr",
+      "history"
+    ],
+    "indicators": [
+      {
+        "id": "IV.C.1",
+        "text": "EDPB and EDPS roles and powers",
+        "sourceIds": [
+          "gdpr",
+          "history"
+        ]
+      },
+      {
+        "id": "IV.C.2",
+        "text": "National supervisory authorities",
+        "sourceIds": [
+          "gdpr",
+          "history"
+        ]
+      },
+      {
+        "id": "IV.C.3",
+        "text": "Lead supervisory authority",
+        "sourceIds": [
+          "gdpr",
+          "history"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "IV.D",
+    "title": "Remedies, fines & compensation",
+    "domain": 4,
+    "min": 1,
+    "max": 3,
+    "sourceIds": [
+      "gdpr",
+      "damages"
+    ],
+    "indicators": [
+      {
+        "id": "IV.D.1",
+        "text": "Violation procedures and fines",
+        "sourceIds": [
+          "gdpr",
+          "damages"
+        ]
+      },
+      {
+        "id": "IV.D.2",
+        "text": "Representative and collective actions",
+        "sourceIds": [
+          "gdpr",
+          "damages"
+        ]
+      },
+      {
+        "id": "IV.D.3",
+        "text": "Compensation conditions and amounts",
+        "sourceIds": [
+          "gdpr",
+          "damages"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V.A",
+    "title": "Employment & workplace data",
+    "domain": 5,
+    "min": 3,
+    "max": 5,
+    "sourceIds": [
+      "gdpr",
+      "workplace",
+      "consent"
+    ],
+    "indicators": [
+      {
+        "id": "V.A.1",
+        "text": "Employee-data legal bases, retention and risks",
+        "sourceIds": [
+          "gdpr",
+          "workplace",
+          "consent"
+        ]
+      },
+      {
+        "id": "V.A.2",
+        "text": "Workplace monitoring and data loss prevention",
+        "sourceIds": [
+          "gdpr",
+          "workplace",
+          "consent"
+        ]
+      },
+      {
+        "id": "V.A.3",
+        "text": "BYOD benefits and risks",
+        "sourceIds": [
+          "gdpr",
+          "workplace",
+          "consent"
+        ]
+      },
+      {
+        "id": "V.A.4",
+        "text": "Works councils and whistleblowing",
+        "sourceIds": [
+          "gdpr",
+          "workplace",
+          "consent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V.B",
+    "title": "Surveillance & biometrics",
+    "domain": 5,
+    "min": 1,
+    "max": 3,
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "workplace"
+    ],
+    "indicators": [
+      {
+        "id": "V.B.1",
+        "text": "Public-authority surveillance",
+        "sourceIds": [
+          "gdpr",
+          "eprivacy",
+          "workplace"
+        ]
+      },
+      {
+        "id": "V.B.2",
+        "text": "Communications interception laws",
+        "sourceIds": [
+          "gdpr",
+          "eprivacy",
+          "workplace"
+        ]
+      },
+      {
+        "id": "V.B.3",
+        "text": "CCTV, geolocation, biometrics and facial recognition",
+        "sourceIds": [
+          "gdpr",
+          "eprivacy",
+          "workplace"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V.C",
+    "title": "Direct marketing",
+    "domain": 5,
+    "min": 2,
+    "max": 4,
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "consent",
+      "planet",
+      "cookies"
+    ],
+    "indicators": [
+      {
+        "id": "V.C.1",
+        "text": "Marketing processing compliance",
+        "sourceIds": [
+          "gdpr",
+          "eprivacy",
+          "consent",
+          "planet",
+          "cookies"
+        ]
+      },
+      {
+        "id": "V.C.2",
+        "text": "Online behavioural targeting",
+        "sourceIds": [
+          "gdpr",
+          "eprivacy",
+          "consent",
+          "planet",
+          "cookies"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "V.D",
+    "title": "Technology & communications",
+    "domain": 5,
+    "min": 2,
+    "max": 4,
+    "sourceIds": [
+      "gdpr",
+      "eprivacy",
+      "ai",
+      "aimodel",
+      "planet",
+      "google",
+      "design"
+    ],
+    "indicators": [
+      {
+        "id": "V.D.1",
+        "text": "Cloud computing",
+        "sourceIds": [
+          "gdpr",
+          "eprivacy",
+          "ai",
+          "aimodel",
+          "planet",
+          "google",
+          "design"
+        ]
+      },
+      {
+        "id": "V.D.2",
+        "text": "Cookies",
+        "sourceIds": [
+          "gdpr",
+          "eprivacy",
+          "ai",
+          "aimodel",
+          "planet",
+          "google",
+          "design"
+        ]
+      },
+      {
+        "id": "V.D.3",
+        "text": "Social media and deceptive design",
+        "sourceIds": [
+          "gdpr",
+          "eprivacy",
+          "ai",
+          "aimodel",
+          "planet",
+          "google",
+          "design"
+        ]
+      },
+      {
+        "id": "V.D.4",
+        "text": "Search engine marketing",
+        "sourceIds": [
+          "gdpr",
+          "eprivacy",
+          "ai",
+          "aimodel",
+          "planet",
+          "google",
+          "design"
+        ]
+      },
+      {
+        "id": "V.D.5",
+        "text": "AI and machine learning compliance and ethics",
+        "sourceIds": [
+          "gdpr",
+          "eprivacy",
+          "ai",
+          "aimodel",
+          "planet",
+          "google",
+          "design"
+        ]
+      }
+    ]
+  }
+]
